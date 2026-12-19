@@ -1,29 +1,29 @@
 window.WTI_DATA = {
   "meta": {
-    "generated_at": "2026-12-19T18:25:46.596623+00:00",
-    "issued_at": "2026-12-19T18:25:46.596623+00:00",
+    "generated_at": "2026-12-19T22:59:39.665651+00:00",
+    "issued_at": "2026-12-19T22:59:39.665651+00:00",
     "record_type": "assessment",
-    "main_index": 2.52,
+    "main_index": 2.33,
     "status": "STABLE",
     "countries_total": 195,
     "countries_active": 195,
     "coverage_ratio": 1.0,
     "version": "1.0.0",
-    "next_update": "2026-12-19T20:00:00+00:00",
+    "next_update": "2026-12-20T00:00:00+00:00",
     "publishable": true
   },
   "countries": {
     "DE": {
       "name": "Germany",
-      "index": 1.95,
-      "raw_score": 0.47,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - ABC News - Breaking News, Latest News and Videos",
+          "title": "Germany: Is Saxony-Anhalt's economy really struggling? - DW.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWi0wTFA0cDdiMDlkYXBtNzBWS2NMc042eWhlZ09uWFhycnVSS3dCcFpYMzBoRXEzd3Z5djB1dkY3djU3THpTWWJvSEN3cFJaV2ttal9yX29QRUEtQmV3T0dOYmpKTkZtLW53Yk1DMEVOcXh4Wlk0TDIxc2VJcTRlZW9DbmZ0MC1FVEY3Wkpqb0w5TXN6dlE1b3R5UFFReFZwM3JDTERVQmVfVTcwcU5IZ3lmd9IBuAFBVV95cUxNOFl4QklwMFRPNjRCbTAtZ29UTWRvbWZzVFBaV3pSOHVKX2dDclduTkFvWHJ0VEstS3BJQlctcExvUS1mcTVqR09uUWh1V3RjVkJjb3RPS2ZPejZka2REVXRzVEhVOU5DZ1h5UkwzQ19mY2pkd0xZRGZES3hYTDlaUzJRQThxN1RiMWVuUTVkb3RsaUYzQzktdXY0blZkLWg3anVoLUdtUzRDcFpZS0xpeHNQdjJOYWY2?oc=5",
-          "date": "Fri, 18 Dec 2026 12:38:24 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1Bwb1U4SjF3a2ZNclF1cEFIZGtQdC1pakdwOXJVcTJLWVhSaEYyckQtMUxWLU0zZWlNb05FMDA4SWZxNFBjdWM0Sm9TczUwX09sdVpidlc5elh0TUx0VGpMeHFISjFLRUhJNk5YTmtBa21KVE43QlNzZ0pmTnNlRGJGaTRmbFJmY2lfd25TcHh5MUhFdUc2N2h2b3PSAZwBQVVfeXFMTTJMVmpick5ULXFHb0xabVcwMDZtbWxfUEFuN1JLQm1BZllCZ1JUV2pTRDVuUzN2MndmWW8yR2U1bXBXdzJwSlpyUE5qc1FRWVdXdy1lc2JIaWJxU2w0ZEUtdklPbTBSTWRZM3BQeXFGM01RSHFucWswNzhuRWZTMXNjUWx5Nm41eUY2SUM4R0dwVXBJemQ2WE5ucUpE?oc=5",
+          "date": "Fri, 18 Dec 2026 09:04:47 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -32,13 +32,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - ABC Ne"
+          "llm_subject": "Germany: Is Saxony-Anhalt's economy really struggling? - DW.com"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - DC News Now",
+          "title": "Could Germany’s economy be about to turn a corner? - CGTN",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFM4RnNaTGhhTXpzNEpFa2ZVZjM5eUZTTXB1QzVQOFN0alF2NVR2UzhiX3VjTzVNOTl3a21wZV9zVkFvX203V2FyUVg4aU5mN2dMRUZrV29zNndKX0hEOUJXQm5JN3lIZXl4QkpsdkhjZmdEOWl3WGpOa2xPSWtGOHRGUXVyOFpkQjA0bzFLbGpBd0Rtc3N5LVU0d0xqUWUtYzQxRS1lS3YyUnFRYlZadHdlVXJxU3NLb0sxNi1yVkZmUC1UMXc?oc=5",
-          "date": "Fri, 18 Dec 2026 18:16:54 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFl2dHhwZzN6NXZDa2VfTExOem44WTc0RV9PaEdCRUMzZ3Q3ZUNBM2gwR2Y1SlMtM3JValMyd0E2S3dXaDJPVDM3Y2ZIX2lST2hOYmRrTFo3R014aVdXSHR6QU5CTDljNjhQc2Z6bE1UYzNmZHctMU1UZE8weGdpQ0UyOGZScDRUSXBYaVM3WDhqV2F4TzFud3VlSmFlX1YyMXA2QWcyMWV6T3VjZUE?oc=5",
+          "date": "Sat, 19 Dec 2026 12:58:26 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -47,13 +47,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - DC New"
+          "llm_subject": "Could Germany’s economy be about to turn a corner? - CGTN"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - Clinton Herald",
+          "title": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says - Bloomberg.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNkJ5X085MkRtOVJXNHZxWFNyRm5TY3htMWpoOUNnX0pFc1VlVFJBZ2lyMy1ZS2hTWEtpNXhfWXdseExsekdPVmItQ3k5QUZtV2NVR0puM3h2VEtfcEJab1pSSGpqOXZvOGR1RDF2UkxsQk1zMm96Q2NEcEhKa1hrd2VqNW1jUFpWYzJsVHZVaDB5bTAtTUJrN0JwM09Ieks4QzhDcVRsSUttdW5KekwwRFZ3Y1Z0dmNUWjM3N3dsc2NRMUxDa1RjSmt2UmVySllYNXZfemRtWGdoV3k2UXR5YllzUjRMTEd0TV9rMmxyb2QxdmpBWFVpTDJGYmNfMU0?oc=5",
-          "date": "Fri, 18 Dec 2026 18:16:54 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVRKX0lTSU9mQmRaS1hEdUpTM2ZaRWpiam1Ud2FoU0QxNms5MG1hc2E1VHRrei03T05lS2hwdlBsRlBTVGJRQ3F2b28zVFotUml5R1dyNDFfN3JjRTNnS0I0RC1JWldtTEdCMWRnWWhNZi1rNzl5MHl3Wm1VV1BTcHFpY29SV1hxd3NndzJ6RXVKcnhuSDhpQ0ZMaWtLSWZTRzFVSF80cERoTzhrNTBSR2Qzaw?oc=5",
+          "date": "Fri, 18 Dec 2026 10:00:00 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -62,13 +62,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Clinto"
+          "llm_subject": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says - Bloomberg.com"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - Audacy",
+          "title": "In hit to retailers, Germans keep wallets shut for Christmas | Daily Sabah - Daily Sabah",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTExyeXc2QlAzR3ZRczBydUg2MTZFbEh6WExsMlNoV3dTRXlGaG1tZDY2cGl4V2lGNDM1TDdTdE8xSVRPOVVPNHJVdzJzQ1pKZ3hJd0lvR1FQYjFFbFpYX3I4X0E4T3JCamkzdzNqdkVkMlNVT1BWbThCTDJJTDVvdElsajVsR0JzU3VVZTAzNGFRZndFQ0l1TzVta2VSdlJIUHpFbjRrV3IxTGlDS2JaT1JPaWpjcFRqUlJwLQ?oc=5",
-          "date": "Fri, 18 Dec 2026 14:54:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTU8wY1lxdHRWWW1CaXhsODZNODFIQW1ObGt3aXVRMnJia1p2MkdYdHZ5YVR3ZG5kZ3NfQmJfNTFFUkpEUVRTN1VVM0R5ZUJYX0tJSWxKRndLZ1o2Zi1XdWpWOFFRbVkxSmpRTHYxR0l3WHZ2YUx6ZURzYnFCVFB3NmhNSVRPSU0zbS1lRG9Ld1lfMmZ5SHpyZ3c0b281aWd5OHg1Yml30gGrAUFVX3lxTE4yeTA3cDJOTHBxSzd2TFBJY21zbFBqY0dJc0NOX0ZxRThrUXlROVdRWHJaSjBEU2M5Rm83Zi1hOFRYbXZhTHhEdWFOOERUMG5CYzlfc3hiQUgwYllJQ1VxOFJ0NWRXeTFBc1JHSjNDTkREVHNXN0F0VmZodGNDUEZZc0NMc1lKTFhwNGJGS2EtQUN5aElQY1puTFJGVUwwSE9HejgxQWdHak0tUQ?oc=5",
+          "date": "Fri, 18 Dec 2026 13:27:00 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -77,13 +77,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Audacy"
+          "llm_subject": "In hit to retailers, Germans keep wallets shut for Christmas | Daily Sabah - Dai"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - Post Register",
+          "title": "Wero grows in Germany as European payment systems plan links - dukagjini.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ1gtajgzWkVzTUZvZVFReHc3Y1dadnh2MGl2U2pDa05KX2ZWR3FKeG5DdDNnNDBiWXBTZDZFVXV4QzVzUnZCckFVUUIzaHNiVUI4U00xMDJJYnFqTjY3NFM4TnFVQXlaMlhPaGd2MFRIQ1VtTjZaaEdmTHdPVmc4U09GT2NhVVM1WHR0N3BjMFdsMGZvYVBVTGRCQXpQenk5b1VnVlVnYlVJZ3B4ZVJwME1MbkgtTzhyU3NFMW9EVkR0WTJFX1JvZDRiUWYxSUZaQ1JqVzRsSHNOMDNGQmFvV3BMZzRoN0xHejNV?oc=5",
-          "date": "Fri, 18 Dec 2026 18:16:54 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWtBbllLdEtHRzRLYkZBMHNlSklaUngxaGM4Q0dGczBxMXRoZklBTlNLUDJsbzg3cXVLdlhIT0RqSUJEUV9jOGxaMUFsWDNvbmQ5ajFWV1F3UFByc29LcVpYYzRLM3dpeWtINXh1LVpHbnZhREYwN2xfc19rNkVrSU01elQtTlVEMlZzU0M3V1J3eVFYdzZz?oc=5",
+          "date": "Sat, 19 Dec 2026 14:05:19 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -92,13 +92,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Post R"
+          "llm_subject": "Wero grows in Germany as European payment systems plan links - dukagjini.com"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - Idaho State Journal",
+          "title": "Germany is emerging from a multiyear slump, says Bundesbank - Financial Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU3I3YVN5aVcxXzdLbGhwQ19sc3hrTm42SnJkNEhYM2dtNXhmOTRrY3JNQlBENDJtRmU0ckZLbzNVWGFQc0tkMXQtQ2VVbGpDMkRYS21sLThZYW1UdGMwcnlzOFcyOE5RWDdEd1JXdnY1YlVlb1lCN3o1QTM3azBYTl9aZUdwS1BvSlFOOUt5Uk5vYllVUnRabnBHLU1KVTZXMDZWZUNPV19sYy04MWNyVGNVUUlCRXNGVzFmdjlkMVlIQUx1aVl4RnBpNy1NVVNOcW5feGthcGpGTjI3WnAtTlpkbnZ6N1FGenFfZEhDMjNVbUhlTTRJcDh2QU1RZw?oc=5",
-          "date": "Fri, 18 Dec 2026 14:54:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUpBSFBZT0V1eGVqRUgtbUdnbS1WaS1ab2JRM2pEbkJRYk5JdW9NamhNT1ZRaDllbjBuZlduUjBfQXRENEM2U3gtVFhiNk5IT0lBOU45aVh5UWdxMkVydzBMMHBGdUdaNXhlTHNQeWRWei1IWmNBQXVpZmZCZTc0TkUydzA?oc=5",
+          "date": "Fri, 18 Dec 2026 10:00:07 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -107,28 +107,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Idaho "
+          "llm_subject": "Germany is emerging from a multiyear slump, says Bundesbank - Financial Times"
         },
         {
-          "title": "'Failed on a large scale': How Anis Amri's Berlin Christmas market attack reshaped Germany's security - DW.com",
+          "title": "German economy in upswing, but inflation and deficits to rise, Bundesbank states - Anadolu Ajansı",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNempySW1mN1BzR1VZZ2FxMHpjcm8wNU5lb2lNLU5yUll6OV9yVEpza3dQN1kzcDhvcUpzVi0tTzJ3clRjWEFpWmRHVDJqU3BwRGNpM29jVXJUdFA5VlNqcTNKV01QbDlwenhFODlZZkRRS0dfZndzTkNBSVRZbFMzMEFQd0NJVDB4b3BFMXc4U25RaHRhLU15d1JhMmN6blNhUU1z0gGjAUFVX3lxTE5hTnl4eU1mVzV0MGhiUkMxZkRtaGhhUjJPeGloa1FqejczS1lTYkRhOTl1a2k1UHVJTDk4MmdNQ1EzWlhnbFlrUUUyUW1lb3hLZ3hDS2w5Q2RuUzJYU3pBaTZ3bFdFWHFFa3JkdzlIdFJZbXpKbUR0S3FEZ0xldjdEWjBJZFNQY29DeHpsX0pFNDhCeTg1MWVuNXgtbm1YWmtTUWM?oc=5",
-          "date": "Sat, 19 Dec 2026 02:39:36 GMT",
-          "source_country": "DE",
-          "country": "DE",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DE",
-          "llm_subject": "'Failed on a large scale': How Anis Amri's Berlin Christmas market attack reshap"
-        },
-        {
-          "title": "Germany to discuss maritime security with European and regional powers - European Interest",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEd1N2M2c3RIX2N4ZDBqT3VCVHVpc2NzZ0htNUF2U3JPWkt6Q3BRYUxFMmJBbXczTnNKZ0F2Z0pNQ0oyRkVCZDhOYzJncFVwNHpNcXliT1dqWTJVcjhLOHVwN25wN05jdUZVWGVwemJkRW9xUDZuS0dQbTFuVms2X2RhdXlIQzFCdm5VYzFqSFRta1Z0Sy1CQXFvZkJ5ODA0ZGJUZkRB?oc=5",
-          "date": "Fri, 18 Dec 2026 12:12:23 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdElUZWtKQlRzT2taRUJHaDVndGRMdzVzYnBZQ3l6dzREZTQ1clNFRDlodmlidlVBampuS3dkbzlwRDBGWDNiMzAtNUl4SGd3TVZwcURicHE5R3JVNFg2aldXalFkV3lKWTNlMGVQZklsTFdsU0dOblR6SUluN3F3MzRUN05GbmpnRFJpRm1rMWdRTUgyZHBXR08yaElXMVhRODF1NWlESE1pcGE4ajhjQUhqVjA?oc=5",
+          "date": "Fri, 18 Dec 2026 16:42:48 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -137,13 +122,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany to discuss maritime security with European and regional powers - Europea"
+          "llm_subject": "German economy in upswing, but inflation and deficits to rise, Bundesbank states"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - couriernews.com",
+          "title": "Egypt, Germany Seek Stronger Investment Ties amid Rising Global Economic Uncertainty - Sada Elbalad English",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOb05BdjFGVVZhRkJYWmJEcGJjbVlxamRTN3JvQ1hMeHlHcThwYWpmMmE0Y2tTNWFmamtuUDFwMFFWN2pDLUpzdnZ4UWtQTDc2Xzd4dGMzRVR6RGlGY2FLcW95M0l4cUJaNUs0bjFDRHlsTlFnTXNONVczVW1oYjI1TncyTlhfZ1dTeUxkemlYSkJPS2R0VVljdFIyQk9CU3Y0M0hkT0h6Vk5oVGxmV25yRjM0cEF5X18yM0NoRFZPclhnRXRmcTFEaXpOMjRGWmJyMm1ieFpfTHdlN2hNYzdxTWxUVUl6MGV0S0VmRXkyY0VFZnliVlE?oc=5",
-          "date": "Fri, 18 Dec 2026 21:12:01 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUFSblZxOHpNVUlEZC1ndWtNYmlhS18zUjNrT3dUQjVET0tJN0ZHQVdRelZHQU5jLVFEengtMndEczhSWjVHQkM1eDZqMHZaazE3d1JiVC1lc3R6bUxIcktfZThzTXRqd3QzR3o2OE1qNmFld2ZoWDhfTTZFUzItOEpYWHhpbFFiRDZWWjVqUmJvNHR0NHBxb0t3anBwWVBSLVE?oc=5",
+          "date": "Fri, 18 Dec 2026 22:50:35 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -152,13 +137,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - courie"
+          "llm_subject": "Egypt, Germany Seek Stronger Investment Ties amid Rising Global Economic Uncerta"
         },
         {
-          "title": "DW News. . It's been joked about as \"R2‑D2,\" but E4‑R4 might be the most unusual diplomatic table in Europe right now: four Western powers – Germany, France, Italy and the UK – talking maritime security with Turkey, Pakistan, Saudi Arabia and Egypt. They held their second meeting in Berlin with the next one planned in Egypt.\n#dwgermanpolitics - Facebook",
+          "title": "Turkmenistan to hold 11th economic commission meeting with Germany - Trend News Agency",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMGh0ellpMzBYYUZHQkJOb0dLb3Jncm9QSHdYeWxOUnNvZFhqTkhVNXlTbGpONU9CRzVmR0VuaWF0WDhUMFNVY0N1aGV4a01lR3FCOU1PdUhvMnRGemxQZjQyajlOU2JGeWZwbUVsRmk1eEJnWHhuMTN1bldhN2dhajhNeGNUd1VmeklaT1VBR3l1OWNXMGVKbXNNN3VvRDlMWWQybEhiVlVRR3JldjRFWXp1TlFObm8tVklQTlBMbVVlSzh4MklhWFl5OXYyYjZ4b2NYOVpkQ1RTQUkzSjAxQ3NlTQ?oc=5",
-          "date": "Fri, 18 Dec 2026 23:45:57 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4ycDFjR2pQcms0Ul9HRl85bm1PQ1RtMVlqNHFpR2dlTUl0Q0xZY19RN2xWVUhscEdiTm1ZNWppengtOHNHcEI0NWtWbi1TMHpOeGtfYTQ2SlhRNWJuQzZUNnp3?oc=5",
+          "date": "Sat, 19 Dec 2026 07:03:34 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -167,13 +152,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "DW News. . It's been joked about as \"R2‑D2,\" but E4‑R4 might be the most unusual"
+          "llm_subject": "Turkmenistan to hold 11th economic commission meeting with Germany - Trend News "
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - Henry Herald",
+          "title": "German States Vote to Explore a Ban on the Far-Right AfD Party - The New York Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeU5aSzlaVDJPWTh1azNhNXVPWXRnZTNZbDV6eHlpU1BZTzNQX3pocnRNSzVyeEtFTUJZVWM1VHZ0ZThXeDkyZTFCZTBtN0tzSUJyZTBWV1dLaF9VNU84dHpEYlhHUzJYT1VOaEhqT2I5X1Z5Yks0WWctV0Rkc2pjbnpiNDNPczR6Y2NKUFN6SXdCREJzWXNGc3l0bHltRzR3b2JXQ1cxYXgzZlRMRXVncHNhbGEtbnFNUXc0V0stcDliRm5xdzZhUWtYbWdZMzhUS1k1TzI1WHMzbkFhWnlYYl9PWndDSUtQYkFmY0FwTlZmWFJBS3FMaE13cw?oc=5",
-          "date": "Fri, 18 Dec 2026 11:46:02 GMT",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwVldCMzB0NnhTWGlqYVFVcEg3bXZEQVhrdnV0R3ZXS3RIZVFqRzNmZTdvcnNHLUc0VVFkbGZKNFJaVFB5RTFteXZxbXk4UmRobFQ0X2g1ZHExVmJUeUNjMFIxTW9KVFJkWTVOUzc0UHBYVDdDM0pjQTIxTkxEcTQ?oc=5",
+          "date": "Fri, 18 Dec 2026 18:49:15 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -182,13 +167,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Henry "
+          "llm_subject": "German States Vote to Explore a Ban on the Far-Right AfD Party - The New York Ti"
         },
         {
-          "title": "Exclusive: Low-profile Ukrainian drone company produces weapons in Germany - Newswav",
+          "title": "German Upper House Votes to Probe Legal Grounds for Banning Far-right AfD - Republic World",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGJ5bHVaRjFJT0c3V3lNN3gza1luY0t0Q3BCMjNfNWVsNVFTMmdTWU1PQWpEcWZSeUlIcG5fMmF0aXl4Y1VLZ3RQdXUwSWtsMjlJRkMzWVk1TVUxRk5WVzYzMFBfb205Vmt2bnd0amxHVjJfYXRuYUFESXpTUUhRNk1YWG10elFsd2V5SnZULVFJVWhCcm1CN3E2M3J6NDVoQkthR2VJWmI4UF9yZktzdXo4Y1c?oc=5",
-          "date": "Sat, 19 Dec 2026 05:56:01 GMT",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFNMSERsQXdNWUZSbmV1VUZTbzE5c2ZuZE1RS3JJOTcyUlA0Z05nYlZ6akNOeGFhVzdteG9lenVNV3BCeUhXX29KZ3BNblU1c1pBc3VTQi1EVnFFRGVDcjJ2VXZQQml3bEV0a2t0ZjFEMFV5UlA4NlM5S3hkbXhILW1ud0pwY0RKRWZfQXlMbFRCS244YlRORTBnVkl5OXVuMTg5QlRiNWxqRzMzZmtqUXN2eGhEdFV4QnhmWkdiV3dsNHpRVXVxOEdVX23SAdIBQVVfeXFMTTNabGVXZjdBQXdsbDdONXZvZHNPMDZyeGo1WnNKZFMxSk5Jalo3RVJXYnhzY1J5ZlBKdnNPYTRyYjRKTFlVaWlaTGFKYmdaVnV4QXIzQlZ0bDVOUVdfT0c3SVRaWTUycl96V01lX2g4NU9ZM1Z1TGQyc2MyalhDSTVXd29TdFZIa3p4TDljT1k2RG1nSnZEVGxWazY1OWJWQVNFRTczZkhwcFV2aE4wN0lvSUkzaGY0MTlOc0s1WVJLYnlhYVhPT0U0Y1J2eGlJd3FB?oc=5",
+          "date": "Sat, 19 Dec 2026 11:04:46 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -197,13 +182,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Exclusive: Low-profile Ukrainian drone company produces weapons in Germany - New"
+          "llm_subject": "German Upper House Votes to Probe Legal Grounds for Banning Far-right AfD - Repu"
         },
         {
-          "title": "Germany hosts European and regional powers to discuss maritime security - Cecil Daily",
+          "title": "Germany news: States to vote on AfD ban review, and lawmakers approve mandatory reserve training - DW.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZkV1UVhBeGFIRVgzZmNxdG83OXB6Z3BfU2NTSlIxa1d6bWdSb3RXQkhRTm5YNmhsbGZySUpXeUVEaEVDWlZTZ2pUNDBKQmoxYkowVXN2WnJWb0ZiQ1NFN09QTThWSERRRUNhclFNSHZMY002bkFvSW5TTlFMSHkyallvQW82QjNrdVg2aHY5YVZiUTVJdU96UVJHRGJmb0U4Znd5RF81UnFhQzRtNWxkM1JWV0FwSEJVSkREYXB6SFVISmdrY2dmSHEyeTQ1OTJka0RsdWktN1BBY3lLZ1NIS1paYV9kM044eHNlX1RONA?oc=5",
-          "date": "Fri, 18 Dec 2026 11:16:55 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0dXY2ktOElDd1RWSkxMVGRmdTRJNnNabUl1akRIb3dPZ0ZMYy1CcUFOajZNMzhjcG00dVhJQzI1YThvaVFQazVDRzlCQXlueFNrMGRkWFZGN2xCZVk5ZDh5eS1YQlc4dUhFeGNRa1pGYlZiRE9NbE5wZHl2NEVocnlhc0ZGem1pTUVmS0JnaW9pUHZPUGc?oc=5",
+          "date": "Sat, 19 Dec 2026 03:45:35 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -212,13 +197,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Cecil "
+          "llm_subject": "Germany news: States to vote on AfD ban review, and lawmakers approve mandatory "
         },
         {
-          "title": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats - ABC News - Breaking News, Latest News and Videos",
+          "title": "Araqchi Questions Outcome of Meeting over Germany’s Provocative Remarks - Tasnim",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZElGMjhNOEhJWXhvMHhaYzhPSFNDRlFqUUxnVVM2WURVYjl0LWtTMnk1QXRERllPalRLSF9RRERqZFROUkg1ZUJjdFdYUGtJV1FUcFZLV2VIVXEtN3plVS1nckYxbDZ0LVVlVEVkUWljV2NmNWFNeDIyeUFPRlBMSzYtTC1wUGEtVVFSVkhDcE5RaVdmOFZadzRkOXN3YXNRYkF3NFU0VkpFaGh6cHVhWmc1QlM5eWVxbzk0UzRR0gHDAUFVX3lxTE9HYzYtaEdlMTNnaVc0anVpbmdrTlBuZ2dyb0NEd0ZnN1FwWmlFZktxS0ZCWHczNnZremNubTNZNUNOQkVuUFJobjhuNVU2UXEyRXVGbTBlYVgwNlE4ODhWMGtsd2lwd1VpSHBIaU9LOGtVQUR5aV9hNm9heWU1Yk9ZUlFkMzllU05qWTBVdjBCOW82Qnp3eE5sbkg2NGtWUlpjbklMREpYMnRLeTJfSlZ4NldkdXlENGE3dEpwNDhzUkZJSQ?oc=5",
-          "date": "Fri, 18 Dec 2026 13:37:09 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVhBMDJ2Skp5VDhJaFdIR2ZBM3h6WFk5aHQwZHdsalFHYkl1ZC1HTDNyVjdRQmZSY0hwa29JOWh4bHNISnZvWE9qWW9ORlRqa2N2dWRrQTlJTVhpSjJoTmpRTDRLdEZJSThvbVpsa2xxeGxXZVI5QlVIN3hWalVVdmUyUTdPOU1ReWxHaWQwajA1YTBxYnloNVZKNVJKdjNfZG5XRzdoWjEwWmM0bl96U09XNnRrNVFWdFp6TkdneUJuZ9IBxwFBVV95cUxPVWM3TkFlblZpMTN5Y3VoNjZRa3FVakh2SmVSS191ZHpnLVpLcV9YTTBSZXFoOGpTNjV1aFVCbTJneEgwcmlLbDI4ZjZwWEtTZHYxM05PZGdmcTFhWW5HTUVfSllwUjdiLWcxUkh5akViMFpuaFZ3QkJOUEFZUGYzYU5ydXJoam9Jd3BNT191SEZBN0tmNFpFZWxGdG13OGU4Qjg0eWxVTXNfZkg3emVmSTZPZWFBd3RhX21vRDJGVnNkQ0xNVEJn?oc=5",
+          "date": "Sat, 19 Dec 2026 07:51:50 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -227,13 +212,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Germany approves sweeping intelligence overhaul amid rising Russian and extremis"
+          "llm_subject": "Araqchi Questions Outcome of Meeting over Germany’s Provocative Remarks - Tasnim"
         },
         {
-          "title": "Security of supply: How the German healthcare system remains capable of acting in the event of a crisis. - kpmg.com",
+          "title": "German states back commission to assess possible ban on far-right AfD - BBC",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY09McUZUQklGVWNnaXJ1bXNuRmNBRkdPT0lnLTl0amxoempWMzRRYWc1Wk5UekJMMmhMeWhwbkE5b2M1dnNGNVdyRUJfQ3lyeFhiNEJPM0FlZEZRWWZCbXdfN1l2UWtWczBUYzRya0dYN3VCWk1Ub09PdnhjNEFaZW4yMlNmby1XYUhULUl5UEo0cXZvQ3JiRWVRX1RmQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 15:58:59 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LUlltdmhMQXFmZGM3TzFQeGZmWExnSjRJb3NYNXNfdUV0ekxnbGVuYXc0ZF8xckhMdFk3bGRDUlNPSHd6ZTF3bVdNVDZRX0hra0tBYUxRY1NvN1E?oc=5",
+          "date": "Sat, 19 Dec 2026 10:16:49 GMT",
           "source_country": "DE",
           "country": "DE",
           "category": "neutral",
@@ -242,121 +227,31 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DE",
-          "llm_subject": "Security of supply: How the German healthcare system remains capable of acting i"
+          "llm_subject": "German states back commission to assess possible ban on far-right AfD - BBC"
+        },
+        {
+          "title": "Why Germany's Merz and India's Modi have a Gen Z problem - DW.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVB1U0c3ckdYUTJQbWVnRmNvRTI2QlktUXhUNlNVU29qOG9FOVozXy13TkZjeVhXODRfRGpVNWtoTXAyX0JOUGV6SFBVcjdLaVpydDZrRnV0OFNaTmFvUHVrX01HcUFQREg1V291YWJtVzNNM0ZnWEJydVI3LVdFemNLRm1McXZxQnNnQ3RFMkVCUmRKbUE?oc=5",
+          "date": "Sat, 19 Dec 2026 10:07:41 GMT",
+          "source_country": "DE",
+          "country": "DE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DE",
+          "llm_subject": "Why Germany's Merz and India's Modi have a Gen Z problem - DW.com"
         }
       ]
     },
     "GB": {
       "name": "United Kingdom",
-      "index": 1.69,
-      "raw_score": 0.33,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
-        {
-          "title": "The United Kingdom remains committed to ensuring that UN peacekeeping is an effective tool for maintaining international peace and security: UK statement at the UN Security Council - GOV.UK",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNOVFURnFZMGRGUzJvVzE3UzZ3NEdkaWc5dXAzSzJYTHNOdUxyYUpRRGpOT0NFQWUtcUd0NDdTak9NUXAtcVRYU0s2T2xKWmN3YW5WdnJRZ2VTdE9VMWF0MjJrNFBkeURHV05aeGt3ZWlrX1JTbzN3RnhEUU5MUG1ZamNOb0RaY3l4QTJ2YjRrakxvTHlXeWhuRjRYZFRSeFdNTDE1aUs3bkw4SFJ5NkVtSGhaSUhLX3o2STcxak9wVUZmSmk5ZDlUWHJMS0o4dzVUSVpjQWRhcHJ4UzF6c0s2MU9RVUxoQWZwTGZ5dmpYcFBNVk5WOGtZM1FYYWpNRG1CZWh4bkQtR3kxdDN2aE9Kc3lqWUI4cFd4?oc=5",
-          "date": "Thu, 17 Dec 2026 21:15:27 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "The United Kingdom remains committed to ensuring that UN peacekeeping is an effe"
-        },
-        {
-          "title": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council - GOV.UK",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQzVXd3hid0xUeV9PWU1zUzFMMjgzTVRZbW5ZOWx5QjVhNk1Jd3ZDTFJ1Q1pMMl81eWZ0VlpEYnJ3STVySGRmWkFNVzVFblJfenlhYXAyeENPM0pRSG5xN2VwVHh3ODBQZ2NhaHJ6NThKRnBDaHVSaUQybzNFMjZDSWI1LWk2RWpldUxPTUpJcVdWMy0yZnhIOXdEUFlPYmxBd2N0WHN6c2RvVTZFTnhPVktpUGNHT0c1TEFLUHpONUlDYkxVU2hIMDE0dkZ1cW1tRnV5MzFUNlVfRGJJNzF3YUpIOUtHRVZfTXNKOXNsZzZpWVhBTHlURURTSjVDYXlRbVZpMEd5MC1CdDVfa19YTmNQVlBJS0lu?oc=5",
-          "date": "Thu, 17 Dec 2026 15:49:46 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "The United Kingdom supports UNDOF's important work and welcomes the renewal of t"
-        },
-        {
-          "title": "OSCE, UK Train Tajik Border Security Instructors - Mirage News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU04wRFgwVGg1aEUtcWk2X0c0ZWM5NXdRbzRZaDEwSWFJZzZLOVVFOWJHM0o5NVFkZERVNEloMXJDc2c3eXhpXzhPaXN1Rjc3N1F4MnR4QkQ3cWsxcjMzTzRFbzJSV1h4LUowX2xHWjB1SkU4SkRzVWNnSk1NMDdZNDRyS0VYeDI2d2M4?oc=5",
-          "date": "Fri, 18 Dec 2026 10:14:00 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "border_security",
-          "weight": 5.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "OSCE, UK Train Tajik Border Security Instructors - Mirage News"
-        },
-        {
-          "title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council - GOV.UK",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMTY3Ty1HZTNzbmM5U1FvU1RvVHR3cnRKMzBpMFppbVZabVVmSlNCenRpQUswbXh4NFhFTXd2VTF1V2ZhUDktVDI1c1RjSk1RcFZ1U1F1cTZLMU1zWUJvdzhTRU1DSWFVell3M0JvT2RvU0hPRUREbUcxRHZxRGZQUUZyMEdJSEFUUkx1aklvQzVtVmcteUhranNCdjMtS3dhbGg1RUNlS1VYSGt1VXJTZ3hlSHNmLU44VnRpdFFvQXYwLVBFMDBfZTJpaHpEQkt1RlUxUnFfVlk5WGF2ZGYxMlFNT3RoM0ZjVUdwOV9tTlVRQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 18:13:14 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Exp"
-        },
-        {
-          "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council - GOV.UK",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMGNJM3g5YjlLalZuaXlOZk1mdl91SUQyc0tlRVVScU5HWExmNVlZb2RsRUpZUUpEbWhxeGtoMVdUWDJHb2YteUlyOUlYZXM0cHJ6R2FVTDFncHJIUXNocnFfa215SFlDRjROdDBadzBQUkNFeEx3clBiT0NqbUtpU19rTXNibUhhMk9pYVlTa1I3Tlp1SW1ybFgyQTA4WHVOdnJLaG5jc3ZUWERnNlUwZEVIY1A1V2swUW5iNnJqLTA3VWFCUHJ4cjZVbTN6Wk1IemhjMUNxdV9sQ2pjb2xyWmNvd2h6OThaREt2ZHJ4Mm5paF84UXozTTc5UU9YUXljMm1QRHhJTDZieFVuVDNXODcwbTM?oc=5",
-          "date": "Thu, 17 Dec 2026 17:25:01 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "We hope this can be a moment to reinvigorate the two-state solution and end the "
-        },
-        {
-          "title": "UK’s Burnham announces plan to replace House of Lords with elected senate - Al Jazeera",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGNxTzR1S0xObkFFTU1kTkd4WVl3RXFXSGp3aEVYT1ZGd0VDUXc3bUxSZmxDLTR6d0UtNkxuOUxGR01FYnhTQ002djMxS0dsLTBmemE5OV9jMUlXT3Q5LVBLZUNMM1ZrV3hKOUNBSXdUdlRHazhGTVA0c2VKVDY3ZXdsSl9nY1JOWlVOal9YamtVZTZNS19RR3ZBT3hsX1p0SUtvQ25rUkRvOEpfZUJaTW14czLSAboBQVVfeXFMTXhmMVBMQzNmTWlhTVlINTlzUVNNUGh1RGN5OGNkZUI2NE5zVEtaR3ZuTXNlLXg5MHJqbUZra29oZ1k1OW5GWDRYVHhCU2dwOFA5bXQzVVdsTGRpeDc0VlQyRzJUT2U1UVU5bjBmQzU0bUxVcUY5cnhXV3Vzenowc2xQWlhpYVRmRGlfMVBKZ0hDYXJTR2dUSnlVTWVfaGVJeFMtdy1HXzI3QXl0TjQ0QVhCU2NxMHN0TUVn?oc=5",
-          "date": "Thu, 17 Dec 2026 14:27:13 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "UK’s Burnham announces plan to replace House of Lords with elected senate - Al J"
-        },
-        {
-          "title": "Scrapping Lords will ensure Scots are 'properly represented', UK government says - BBC",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVTQ3bWIwNUpFOVlrYXNjck9kY1pjZTNvRmU2cG1naWxMRFBkckgtS3hHdzlueFlMRk1Qcl95SkxOaVVOMFZoQ0hyVVVTbEcxTXRfYUVJY09iNGc?oc=5",
-          "date": "Thu, 17 Dec 2026 17:10:05 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "Scrapping Lords will ensure Scots are 'properly represented', UK government says"
-        },
         {
           "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords - The Guardian",
           "translated_title": null,
@@ -371,21 +266,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "GB",
           "llm_subject": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords - The Guar"
-        },
-        {
-          "title": "Andy Burnham’s 10-year ‘Hope for Britain’ Plan – Thursday’s Politics News - https://politicsuk.com/",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zaWNlVzg4aHZDTEJsSzhQWllDcExUOWNsMkxRdjVEcC1XZXJsQWg3djJ5YXFvb2psSlBHNEZFQldFRHhhSFNBMmc5MXhnb3p6eFlGOXhGNkU5NDNaZDZqNmljRlFiZXp5dGpQYmRVOHowYW9uYkE?oc=5",
-          "date": "Thu, 17 Dec 2026 17:02:05 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "Andy Burnham’s 10-year ‘Hope for Britain’ Plan – Thursday’s Politics News - http"
         },
         {
           "title": "US politicians call for transparency on criteria for vote on Irish unity - BBC",
@@ -403,6 +283,21 @@ window.WTI_DATA = {
           "llm_subject": "US politicians call for transparency on criteria for vote on Irish unity - BBC"
         },
         {
+          "title": "🔴 Andy Burnham has vowed to let communities across the UK take back control \n\n#NewsForYou #AtAGlance - Facebook",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcExuamYyS3dxQmlnUkU4N0Y1dV9LSVdwQjNZMDgxeFFGWng5UC1yem5LWFQ5UU81QklfRTNyRFVwYjBDeUtCT1BlbnhGXzJrWEJsYmo3eGxfNFcyYjF0RjRJcDVkRmdXOVRxWFJWQ0JMZEhnX1BBR25ld05PUFgxNWc0R0xCS0MyNE82N1h1LTJoVHN1bE5lRnBKOE95UFNkY2ozTFNhRHhaNmJiRlNDVHdtTzhDcTFab01UaWU0MlRVLUxRQ2RHTGI2cWVqbGpqdGFIT0x1a1g0cVM0Wnl0REFrZ2pDRmM?oc=5",
+          "date": "Sat, 19 Dec 2026 19:32:18 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "🔴 Andy Burnham has vowed to let communities across the UK take back control \n\n#N"
+        },
+        {
           "title": "Andy Burnham should leave the House of Lords alone - The Times",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDY5MVQ1SWxUTmdLV3B6bDBEU2Q0UURIWGhlSFZaelN4YW91RjVVRHpBdlZjS3pXYjNPNldwd2d6d0ZuS2NYd1NXNWxlQl9raHBoTXljQWdjV1k0b3VnLW1aOXotYTBianlkQ09WVmlEY2ZrbkJFckphU3VNdTY2MTZFZTlLVEZZNU1LN3FSNkZta3pRcEFuY3BhMjJiVmhkV1Qw?oc=5",
@@ -418,51 +313,6 @@ window.WTI_DATA = {
           "llm_subject": "Andy Burnham should leave the House of Lords alone - The Times"
         },
         {
-          "title": "UK Prime Minister proposes abolishing centuries-old chamber of parliament - News24",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOU5XRkNpMlQzZFJkaXJZRlFaWEZIY2NOelVaVktoT3lPcnNxaFZCSGRvcXlDX2dQZnZoZERZZ0d5UnBvMkxCMVROVk5PSGZOT1h1bXRlSm9qTV8waVFqMzRrZ2wydjF3UzYzelVzTDAzV3VCM2NOSWNrZjkwdmtTQWN0VU9qLWFhNWZ4TzFFWHZYMXpIS0ZmcEtTb0IzcUN0ZkRjNDBZVGc0dGt6Q25wUHhKLS1ZRmxUYXFaY0EyWjF6TFNTVno0X1cwUXhud3NVR1JIVExmRHZOZW5sSUVGNkhOcWZ1YTFnU2tzbTRON21FdDVRZXlWWEVxM0NWVzlxRVhrZy1IVdIBjAJBVV95cUxNUzJhblMwNUI3UndzNTBPek9PNVB0bVVVWlN2Q3lWZUwyMV9QbFQ1cUtEU0FzWFJROFZJRC1wTmV5MElOSmY1SWl4TktESERoMWFRUDktX0xnSUUzV0h6Mmk1dzlBazF1elRrNzJUX3MxZW1GWU1temQ0ZWc5dzc5OWtmQWxRMWYtdWRiYmc5dUw2czJGOFk5RFhzeElsMXVyMzZ5TUloblB5UnlONF9RQ3VmUmFKVkVfUno3amNTWnRpbzhpTGItVTJBb0JsczEtZmVEajdnSjd4X0g3V0lDYmxRc0Zna3lVYWdreXUyRmh6Ukw0Vnh2RXVYVlNzcTJaSVVLcFdrekNYTHRx?oc=5",
-          "date": "Thu, 17 Dec 2026 22:22:11 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "UK Prime Minister proposes abolishing centuries-old chamber of parliament - News"
-        },
-        {
-          "title": "Economic Review - A strengthening world economy supports a return to UK growth - Legal 500",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWllaX2ljN2NpZ0dFR2J2VnBJWWdLaElKdHpnWF9BTWVyX0Q0cUp3Q0tiRFMybko0VlZLejgwdXdDOS1UUGdyUU1uS2VsSmdxYWlSc0RJZzB0MTlBUWQwTVdRVHRDNVJNREN5eHRWU3lMTlhEM29BWjhfUmpOU3hiNlEtYjl0ZzNfc3JUNzY2R3ZzdEh6R2lHcG1kVlRPN3IzbEx4Snd1bnZmeENLdkZ4OW1ETkFYUWw3NTZYUlAyN0RzYXBrbm9aU29JbVNXd0hZd1d4cg?oc=5",
-          "date": "Thu, 17 Dec 2026 17:03:47 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "Economic Review - A strengthening world economy supports a return to UK growth -"
-        },
-        {
-          "title": "AI, learning and skills at heart of Andy Burnham’s Hope for Britain vision - Personnel Today",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VbTFTcy1fR2ZBazRFTTV4Rzh1cXJIbFljTDhvMXZGRW40QW1kRk8taTNrM1RuNkZrNldGYllJenBHVTg5dmJsY00xYjNhOE9ya2F4U3NndDZuOVNHc3ppSnBUdS1ENkZUaktRSTFsY3gxZkZiVUVZWlpjZVc?oc=5",
-          "date": "Thu, 17 Dec 2026 17:37:44 GMT",
-          "source_country": "GB",
-          "country": "GB",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "GB",
-          "llm_subject": "AI, learning and skills at heart of Andy Burnham’s Hope for Britain vision - Per"
-        },
-        {
           "title": "The Royals Seem Concerned About the Huge Change Coming to Britain. Honestly, Good. - Slate",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnFyU0dUaHFPeW91T2pvUVZkSkZlbGRqODEtYnVHclgySGRmdUJFWmZLMVBTX3JlY3FJM2Y2bTBzb2NjYW04M2RxOFVwbFphb0N0R0E0ZDNUaTE3NXZEUkhLSXRRUVppclNNcEJyc0FpZFFGU2pxd0lZNUtLa2hfbXExWjRsNFU0REdYdk9LTGxjZlBONnc?oc=5",
@@ -476,35 +326,185 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "GB",
           "llm_subject": "The Royals Seem Concerned About the Huge Change Coming to Britain. Honestly, Goo"
+        },
+        {
+          "title": "Duke Senior Named Marshall Scholar for Graduate Study in United Kingdom - Duke Today",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3RGOEM5RGUycE15d21LX01vTW91a284Q0JRdUlxb1plRndVODV5ZGIzMmFCSmVsSVBkNm45dEpzQVliWVdod0VaTUUyZDFYVnRkd0M4MVVITlp6cFBtSFhLOEdMZ3hPc3JTWnphSXV6V1VrMzVGNHB5MDVKMGRNQ192ZXBiRTJyYmwyejlrVkNZMmRRS01RYWdxVQ?oc=5",
+          "date": "Fri, 18 Dec 2026 19:45:25 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "Duke Senior Named Marshall Scholar for Graduate Study in United Kingdom - Duke T"
+        },
+        {
+          "title": "UK plans to abolish 700-year-old House of Lords: What happens next? - Al Jazeera",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT2lLelkwVm1ZeHlWaEZLRmJSMGFVdG5MX3B6VHg3WnpYd2tlSm0tUkRnU2k4OEREcFVvZmJRZTE2RXJiVXRFdGtwcWtMV09LUVZxdVFEcE1qNHdCdTNlZ2dEbFMxaDNjYUNfeXFWeGpteUlqeWp4LVI2VzRERFlYcHUzTE1YdWJYY0YwVWxHZWhFeDR3MklSbm9qbGF2SVNabnliVWpJRjdPQTTSAbABQVVfeXFMUHRiaVEwN3dnbkJNc1NXSWIzUjhadUVSY2Y1QkpyWlQwNElUeTBZT3dtT3VuTzFVc1JOVXYzdzB3Q2xzR0hhekZjQUx3RFMxQmVJczJJNERUWVh2ZEVWVzVXZFJBTU5ySFdaa2ZmSDBNRXg4aVNIa096cDVPOC1kdnNoeFVrN1pLdVVjQW1BV1R2QjNCUzlnQUxnVy1ZWXF1OEh3T3VzaHRHVG9qWXotZ3g?oc=5",
+          "date": "Fri, 18 Dec 2026 10:16:25 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "UK plans to abolish 700-year-old House of Lords: What happens next? - Al Jazeera"
+        },
+        {
+          "title": "Foreign Nationals Crime Data: What It Shows, and Can the UK Deport Offenders? - Diplomacy and Law",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OZGNTZlo2V2NjRl82b1EwNnUwaXRybDMyVE1FYm1LSVg5TjZRMEJuUHBwM29KZkRYLUlSOWJlODkzeE5wNjVDTUpjd01xT1BrMkVERXpuRzJTeE9aZlJheTFSRnhNemxYenVGWGs4TWlKQ1k?oc=5",
+          "date": "Sat, 19 Dec 2026 14:26:48 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "Foreign Nationals Crime Data: What It Shows, and Can the UK Deport Offenders? - "
+        },
+        {
+          "title": "Royal experts explain Prince Harry, Meghan's planned move back to UK - ABC News - Breaking News, Latest News and Videos",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVdQX083Uk9aMlQteWJ2c192c1ZPelhRbFdJd29VVTQ5a0ZsQ0VBRHEwWEJIQkhpV1pjTWE0NThRUXBOS0VyTjE1TzVXYlQ2dUNQbTFTVWE2d2lWeXBSOWpqV19vTVFMbUhJaGJ5M3hHTEdlanJFMXhlQzJSbWNtaFhTY3VRLW1TREVUVE91b2hjU0k0NWVYZXEzcDdyQktmTFBoeDFHSXNTWTd1OGhz0gG0AUFVX3lxTE9oNGNPY0dSRk5Lb0tkeE1NdGNMRTJ0NHVEaDBhNjFsaEhFV0hqQU9MTElBT1pIbC1jbWRSWlNZdXpwanhMWXJNYi1SeU5QT2pWSXJwX0VfOHJvZzZoRzB2Vm41bVpiTnRGSlpDNmxfWkl5djEzQm1tck9lb3c1VWlRSXdOYUdCSURvdElKbjlYNUZmNVpaTFR0N1dGaHJXc0VGelU3b0dTTzBkbW5WcEJUNXdLbg?oc=5",
+          "date": "Fri, 18 Dec 2026 00:35:59 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "Royal experts explain Prince Harry, Meghan's planned move back to UK - ABC News "
+        },
+        {
+          "title": "In the year 1016, the United Kingdom took the first step in creating the pillar of its modern democracy, and today it seemed to have its days numbered - MARCA",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeVNlUTdCQ0pteG5wWUM5MEZQRXUwLVRud3pNUVRnTjZUd0M2REN4SFNVdDJacWducHRrVkt5bUZQcktOSmwwbEx6ODQ4RHFWTF8zcU45UUxjVVJ3dGtScl92aG1iVTVNWkV2aUJFY1VIaXk3SWw1N0JneldLY2JtOU9TYjhwRERhTkJaM0tsR0tQekQtc2pVWE5IaENFTHVUemI2ZGpBbl9Wc3NhbGd4czZyMlZmbF85TWRZdjZoNWZkaGhQbkJueDZFdExQd3RNdjhUNU9ZVFRKRVd3Y1I0OF9DX1VYb1RVZV9hMkN4aFdQSGY4SHo5bWZUMzlYOTVPS2ZQQ2pnOXN0Um8tYmlYMUczQS1mQUMwdlRsd1JaMGp0d29hMmphUnhhS0E1REI40gGwAkFVX3lxTE5RdzU3VjNMd2JSMl9yalliZnlxVWdkTmpoTHRYTTZkbDBRSEx2ZGZSeDVhaDRvaWQzdEo2cGJWa0N4dVFNOXlmVUhNRjZ5cUlQdnQyeHRvUEtrTkdmZnc3bmlCdDNiNG90MS1xTDkxVHFaVTlvV3RubjNMdzh3VTdySE5jdVRiNDd4ZzBxUXhiSFBzaWo3Nkc1REp6UGJqaExUMjEycFNobm9EYUlvaXZLQnhRNEhTWnNxWVk0N2JvWGZHX3lnVnpkRjZWNF8xV01RXzJnT3ItQjNWQV9IeXhHTkhOcjdxZ0pIemVVSGQtZTctMkViMy1wWWZPTnJ0UGtuWXV1MU03X3FNeW9iYWlFMGowVHcyQ2ZVUWpHdHkzZzgxcnB1b1lHUzdJRWFhb3I?oc=5",
+          "date": "Fri, 18 Dec 2026 22:10:28 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "In the year 1016, the United Kingdom took the first step in creating the pillar "
+        },
+        {
+          "title": "Prince Harry, Meghan Markle to remain 'non-working royals' in UK, King Charles III confirms - ABC News - Breaking News, Latest News and Videos",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXZQclRyQzVoSkE0bFV4T1Z0WlNvemZaTzFfYTJEQXpzR0kxMWVvUWFXNW1NTkxrbl9LTWtzbW9jYnVNRTVBcnV1SzFMS0p1Y3JpeGllbjFoaTdHSXl4SW1BRFZRMldkd2xtZWZOa1IwNE5KaWxxRVlUS0dNSnF1M0NVY3RTWFdsYTAwc0tlLUZtUkYxemJNQ2o1bVhabTlGN2lrZtIBqgFBVV95cUxQd1BBZ3RlQ2hYTjhKaG8wLU9JR1ZOcjJVQW04VG5oN2d2RnkyS2VNb0RPUFNKci01anVIeE42bGszR3hUNUNEQ1lFVjdtcTU5YTlVNlYyNUg3LVF4Tjd6eWZjMUxVTjczQU9sWU5sV2d1SHVhNlRERURGT2UzdUtncWY0U2VjUmd4QXoyWHFtQ2NNelFwRzItTDhoNGhDalZZQ21WbGdhcDUtZw?oc=5",
+          "date": "Fri, 18 Dec 2026 02:45:35 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "Prince Harry, Meghan Markle to remain 'non-working royals' in UK, King Charles I"
+        },
+        {
+          "title": "What is GDP and how fast is the UK economy growing? - BBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QakFPU2xybEpxakRQalQzdU1HUGNEN1pnWnkwS1hJRjhjNHYtUlRZenZYb184VjBhTGdhTV9UdnFuR2RUZ0c4aFNjUFB2WXZoQjlxQ0plZ0xuZw?oc=5",
+          "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "What is GDP and how fast is the UK economy growing? - BBC"
+        },
+        {
+          "title": "UK Economy May Actually Be Much Bigger After Stats Overhaul - Bloomberg",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2RBZDdiSV9pSjNtSmdHbVZHQ04zYi1JeHFza3JlNVlhdm8zVTlrN3hhX1hqN1ZtM2xiXzFyZmp6WUdFXzVyb0ptb2tqR2ZyYUhvUnZOSk00Q1JKU1Q1SW0wZjdBMG93am94R1VwN2ZHWWFvVXR3UEd4Qnd6ZzRMMFhlNVQ0YVZ2NW9aTEowR0xWd2Q2Ty1CZWZYOWRSMnFZTnQyVU9jSzI5U1Izc1dV?oc=5",
+          "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "UK Economy May Actually Be Much Bigger After Stats Overhaul - Bloomberg"
+        },
+        {
+          "title": "Britain’s Unexpected Resilience - Haver Analytics",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVTGVMOUNCRmdIS2hoVS15a0U5eFNwZ0RISmJxZnRkc2ZtV1VSemo2NWVPREhZWGp5YUhWTEtzUVdmWTE5WngwT09DSWJqdzNyVDFhVUp4V3VhcnhSZ1ZSTzA1czhfZEo2eEVyU2c2SQ?oc=5",
+          "date": "Thu, 03 Dec 2026 15:04:37 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "Britain’s Unexpected Resilience - Haver Analytics"
+        },
+        {
+          "title": "UK Industry Fast Facts - IBISWorld Reports",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IMzd1Rm1YNFRvbVdfTThDeDBPREx4QzdDT0NHdkJFOXJxcnZTb2hRWGNqRm5BTEtpbFUyYUNZZ1Q3ak1velVUNmNkOS1FQUxQRkpHaWROUkgtUDlsSmRkbHduOW1VN1BZSnVpMkRTQQ?oc=5",
+          "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "source_country": "GB",
+          "country": "GB",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "GB",
+          "llm_subject": "UK Industry Fast Facts - IBISWorld Reports"
         }
       ]
     },
     "JP": {
       "name": "Japan",
-      "index": 1.0,
-      "raw_score": 0.0,
+      "index": 1.69,
+      "raw_score": 0.33,
       "status": "STABLE",
       "events": [
         {
-          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis' - BBC",
+          "title": "Asia’s care economy: counted at the border, and nowhere else - Devpolicy Blog from the Development Policy Centre",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBVnhyVEJjVE1takwwanc1NDNpeTA0RjVEMC16eWtTcXBraW90RzRWYjZtZENDa0R5bnd6N0xhM3F2dkFtcGpHUU9kdG1EbFpVbWV3d2lGa0JFZUU?oc=5",
-          "date": "Sat, 19 Dec 2026 03:10:23 GMT",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdGZFUm9oTmdVaWtOT05STlV0dkdGX295dl94OWllSVZRY0pnWXY3NG1uUi1VU21ZeTRfbEhrRGVROXZJS2ZjSDRIU21Ya1hxRzRsYUtkSnQyUEo2MEJQaXlscWU1MXVDdWM4RkFrUmwxUThaYkFhMHh6ZE00NmxFS0dZUE1CSWM?oc=5",
+          "date": "Sat, 19 Dec 2026 19:09:34 GMT",
           "source_country": "JP",
           "country": "JP",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "border_security",
+          "weight": 5.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan approves major defence spending boost in response to 'strong sense of cris"
+          "llm_subject": "Asia’s care economy: counted at the border, and nowhere else - Devpolicy Blog fr"
         },
         {
-          "title": "Japan approves sweeping overhaul of its security policy - The Japan Times",
+          "title": "BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda - Japan Wire by Kyodo News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5",
-          "date": "Sat, 19 Dec 2026 01:23:40 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETjU5QzBzX1RRSTZlUDVkamg5Y19IQ1NRcVd3UEREQXQ5YWhBcUIzUzFOZGxvWThNY3BWNzFDTWtEYUJ1bU9TN1dHcmxGTHFyRG9wWmd6eF9jQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 06:35:00 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -513,13 +513,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan approves sweeping overhaul of its security policy - The Japan Times"
+          "llm_subject": "BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief U"
         },
         {
-          "title": "Japan adopts security strategy to boost the country's defense capability and weapons industry - Los Angeles Times",
+          "title": "Bank of Japan raises rate to 1.5% as companies pass higher costs on to shoppers - CEO Economy",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWWpnNldTTXNETm9VUlVmRUU0aTJvald4TV9XeEZXREpCemdNS1l3R0V0bWplSklLWjUxTW82aTJLOVUxY2w1MVM1dVJnYlpSNEVXUG5iVklEc3ZQU09rdi1URUEwTjRXbjdvbzhxRW9fMDVnVHRnZXNfVDQ4MDJPUU1uUzlqc2hPeTBqckR6REoyb0FXMzBVOW1zS0Z4UXluU1J0UHZJbm5lblV1WU9Hclk3YTg0aHplbUt1NC1peTBxbzlkNndJa2REdDIwLTZrMHZlRg?oc=5",
-          "date": "Fri, 18 Dec 2026 16:10:13 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0ZvQUhKMWNETjloTzdiMnhSNUlNRmF3LXh0MThKUmlqbGxwMU5WejNQN1E2X3VnSEk2NkNSRGRvcktkWkdqaExpUVJIYnFSZVlMTUR1R29TOU5kWjh1Ukl1WUpFaVNtQWg5Vk1QeWRHMFB3dXExU0xXNXM4ak9HLTJzWGs2TUpYUHc?oc=5",
+          "date": "Sat, 19 Dec 2026 07:33:01 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -528,13 +528,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan adopts security strategy to boost the country's defense capability and wea"
+          "llm_subject": "Bank of Japan raises rate to 1.5% as companies pass higher costs on to shoppers "
         },
         {
-          "title": "Japan Politics - WV News",
+          "title": "Higher interest rates to weigh on Japan's economy over long term: expert - 巴士的報",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNmtHSnh1QW5Ya2E4WVBVUlROTHhzOVJUVC1uM2xQbmRBT0JISG1JRVNDMFhqT0YwZW5JTU41SXJpWFdPSHBwbjlVdnhUTXNpcm1kX2ZHOXpuamhmX3dIYktvTVF6anNkcENrVDdyZ290eFJEa1RaQ3liblgtZVBmTkxqUHZyTk0wdG4teVFTa0JnOTNrTVFFekZWb3Y0cHB2SUE?oc=5",
-          "date": "Fri, 18 Dec 2026 11:05:30 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnFCTmhwVWVxVXhMZEpFUEt0aFlZblV1bnU0QXJxd1B0b2pKdDgtMk1NaExPZWpnM0tJeDdpZV91OUpLaGpOTU1hOFF3ZllabGpkLWQ5d2hBaE1nZ2dqaV9GUTJaR1BLNl9UQWpyYjJKVjlScWw2WmxRTWlXWHZxSWFJVFFEeXRONkpudHdBMndSVXJKb01HOUx6NU5PenVJWGhneHVoMllfUFd0TjlUMTNhUThmZjY4RjB6MUtlSQ?oc=5",
+          "date": "Sat, 19 Dec 2026 03:28:00 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -543,13 +543,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan Politics - WV News"
+          "llm_subject": "Higher interest rates to weigh on Japan's economy over long term: expert - 巴士的報"
         },
         {
-          "title": "Zelenskyy Thanks Japan for Additional Ukraine Aid - jiji press",
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 - BBC",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54TFpnMHJXLTliMzh1cEw4M0hza3NUdkxuemdtcVV6LTV4OFotYndnZm9VMDNtTDlYSzFyLVo1ekZHRE5RWVVfUEpLZTBqNEVKU285OGR3RzJJdWdqTHRZ?oc=5",
-          "date": "Sat, 19 Dec 2026 14:02:58 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTWlBLV93QjY4Yk9Na05Qb3o3elozQThwbGJqelFGcmR4NkNlZkVqVGVxNzFmZWVKRi1wc2I5YUk4WlBhYmlud1lxTDRnVl9BaHFXLTFET29MQWc?oc=5",
+          "date": "Fri, 18 Dec 2026 08:12:12 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -558,13 +558,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Zelenskyy Thanks Japan for Additional Ukraine Aid - jiji press"
+          "llm_subject": "Japan lifts interest rate again, ending the year with most hikes since 1989 - BB"
         },
         {
-          "title": "Japan shelves nuclear-armed US vessel exemptions in security documents - Nikkei Asia",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVotSnUwd2V4emZZU1JBbXBrMDJkZDVQd3NsUG1RbS1XZGFoU0haUWtWcFZMSGxuLTIzcHN2WktZU2RDRmVvS2ZJdVpkM0xGZTB0WmlDR3JkVm9ZMVhyNlhtbm5PZV9waFI2RGYwbkg5SGpNSlRaaU52NURFMjlNdGZtQ1E4SFBGanRiOVZQaHduVUcwTEtVbEtRX2VPTDdWSWdMdUNUMkM2VTZpbDdJcQ?oc=5",
-          "date": "Thu, 17 Dec 2026 16:16:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
+          "date": "Thu, 17 Dec 2026 23:38:20 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -573,13 +573,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan shelves nuclear-armed US vessel exemptions in security documents - Nikkei "
+          "llm_subject": "Japan raises rates to fresh 31-year high as core inflation surges to highest in "
         },
         {
-          "title": "Japan drops controversial plan to alter strict nuclear weapons ban - ABC News & Headlines – Australian Broadcasting Corporation",
+          "title": "Japan’s central bank raises its benchmark interest rate to around 1.5% - AP News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjdCZHg4T3FQbWllS3lYMnNqWkdLeTBJTVl4eDI1RExxREZDanlKbHRiSTlxX2FQZFBGeEkyU19sXzAyVzQzZUEzUGw4S0lfTDRBVzhYblhOcXFNQ3JlcUVUWGZtcjhVZ2wxZTItRVZGbEFoQUZyeW5HOFItT3FxNVVfdlFDZlhSZWVnVTNrZ0tRc0k?oc=5",
-          "date": "Thu, 17 Dec 2026 19:28:12 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5",
+          "date": "Fri, 18 Dec 2026 07:43:00 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -588,13 +588,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan drops controversial plan to alter strict nuclear weapons ban - ABC News & "
+          "llm_subject": "Japan’s central bank raises its benchmark interest rate to around 1.5% - AP News"
         },
         {
-          "title": "LDP drops plan to start Upper House debates on seat cut bill Monday - The Japan Times",
+          "title": "Japan hikes interest rates to highest level since 1995 - Al Jazeera",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTlnWUJpUlM4c3lBRFl1dS1WclNua011anNYcW9XQjNhTEoxRDBlaW5QRldXemUxMUY4eUVKdjBlYlJSMWwwUVRPLTd4amtXMVJzTTFwM2FXNVFCQWJMcW5TS0dZcHdJR3N0N1lfemY5SFVtRzhzbXpaNmtNcWF5OFRHZXF2MElxM0dCOFhWeUpubG5DR29sa3N3?oc=5",
-          "date": "Sat, 19 Dec 2026 00:58:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmlOY0lRTWRtSkhyenlFQ25JcVgzTm80Y1N4bVhmNzhUOFF4OEdJYnAzcDY3ZUNibzFJRFA5RWFCUlppWnNWOERrQzk0blFvTmdXMVNub2s2anAtYWpPdUh6aVplV2htanlubW04bVJ0Q0tQZVk4cUNZcEdMRzF5c002OENQSlVUTkg3R19paC1JM0FzRDc5TF8zeW8yRnVI0gGmAUFVX3lxTE5RSFFYWXNTZFEzQUlHX0RleDg2VkdnUkc3QTN3MksyT25uTWVxZGtjZEJJU0xiVV9wUHFfN3FkaTIwX0JMWlhkeEFnc3RqRFkxbHlxQW1SazFEaEJ0U0NXSlFGdWpyRklrXzBndjFsQ2lhZDh2OFN6S2dxTE50Y1NsR2kzWks2bUpiWExTcno1dTV1OHRkWWVnZ0N3Sjl1Y2lEMjlkR2c?oc=5",
+          "date": "Fri, 18 Dec 2026 15:34:01 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -603,13 +603,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "LDP drops plan to start Upper House debates on seat cut bill Monday - The Japan "
+          "llm_subject": "Japan hikes interest rates to highest level since 1995 - Al Jazeera"
         },
         {
-          "title": "U.S. Views Japan’s New Security Documents Positively - jiji press",
+          "title": "Japan Declares Its Deflationary Days Over - The New York Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtOFRUaDRPY0lfM19oMGVWZFZfYl9DYnEyTkxnaV9hblJWdDFac3FKMUN6OVNJWGpZR2t1bkt1c3lHRTdnVUNPaHlWSUNmdlBqNG1JMlJpOXFOUTg2ejlz?oc=5",
-          "date": "Sat, 19 Dec 2026 08:52:20 GMT",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vYzczX09jU29feHdoTm5IUEo0SDlocXcxM3ExT3dic2I5MHE0ZGJTaFowb2FkZmlWS01FbTJWaXMxb1B5b2RXOVFwZzJVU3dMMDBCZXBNc04tR1J0YWVjRTNMVDlkV3ZXS25KVWZFTjBvYTVQTkJuZEdfVQ?oc=5",
+          "date": "Fri, 18 Dec 2026 07:50:00 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -618,13 +618,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "U.S. Views Japan’s New Security Documents Positively - jiji press"
+          "llm_subject": "Japan Declares Its Deflationary Days Over - The New York Times"
         },
         {
-          "title": "Key takeaways from Philippine VP Sara Duterte’s impeachment trial - The Japan Times",
+          "title": "BOJ faces tough road ahead navigating hawkish Fed and weak yen - The Japan Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2RDbkdUSHdxM1VYXzBlT0pxN19yRTVUZUFDNWZENU1WM0ZMdTFrN1RwTktnVXVRb3Y5bGU0T2NfX3R4SndhaV90bV9KOUdKZHMxVzlZTGtuNmRDcDd3RThfUjFIRW1kdUFUZ2Q5Y1lscWdOQ2NhVXVVdEgyQ2xoUndTVkJQZzN4WDBQTWtha25VZTZKeTJXdGJQU0Y4ZzlVUzk3LXFn?oc=5",
-          "date": "Fri, 18 Dec 2026 02:45:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV1lvZi1leGhwWlJydmpKNkVmbC12QlFOem5xa2t1ellrZXRqMHhQVmN4NHAxZ2taSmRBTUMzU0tYSVVqX2RwdVp4ajJHMTA3cWVyVnZQM19HMm5PUkhDOU5WcDBUNXA5NGY5SmtvQ18zZkl5bmZiTGI3cUctQ014cktiV25KOHBpanl5c1I4eEVwS1k?oc=5",
+          "date": "Sat, 19 Dec 2026 00:21:00 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -633,13 +633,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Key takeaways from Philippine VP Sara Duterte’s impeachment trial - The Japan Ti"
+          "llm_subject": "BOJ faces tough road ahead navigating hawkish Fed and weak yen - The Japan Times"
         },
         {
-          "title": "Age check rules for online games proposed by government panel - The Japan Times",
+          "title": "Bank of Japan hikes rates to 31-year high, first time since Bubble Economy - Qazinform",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUJqWHVESXd0b2Q2R3RfaTYyTWEybUFkYU1GMlFMMTVaVnkwWTBxUTAxZldzbHNudVhJVVB1WnAyai0xX3p5dzFLdDktOWw0VFpPZjNXcE9UVnpRMnFsV0t0OVdxRXZHV01FenRfS25qRjI5RnVjUFFqWlBsUE9pcXJRckwyWXItbTdN?oc=5",
-          "date": "Fri, 18 Dec 2026 06:12:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTR1Zk9PdjRaeXRscXpQa2ZiWHVfUm1rZlFvVm5QQUF0c1VhdEV5NjFmRVdYNGVEN2N0ZXBROVFSd0t4OHBMbDNCTjcxQmZwbTNoVXBfLXJ5c1pKdXBmcWZNSWw5WlJzWFZIS2hwUlFCRTFhTGVYTGtxU1A2aml0NTJBRHlQeE9EZ2ZJeVBtck9zdkRHWThaLVpEWlU3anU1VzJSTzFTeDFIenPSAasBQVVfeXFMT0Fsc2twM1d3M2ZPSE9PQzlQZERsRHJiY2otMW9pNWh4ZURhVG1fQkRlVEliOGE4YnFnTmhnMTExQmFRZDZocTRYYVJpNm1kNXk5dnE4OWRRWEZmLW5kdG9zbENTLVg1elIzZUIxU3dfd29RNFVFZGpnc0M2c0RjcENlLUE3ZGlBNjFCaEVOY0pfNlFoVFQwM0o5TDJGMTBaY0Vlb2xiSjV0aXJV?oc=5",
+          "date": "Sat, 19 Dec 2026 07:36:13 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -648,13 +648,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Age check rules for online games proposed by government panel - The Japan Times"
+          "llm_subject": "Bank of Japan hikes rates to 31-year high, first time since Bubble Economy - Qaz"
         },
         {
-          "title": "Japan Approves 3 Revised Key Documents Outlining Security, Defense Policies - The Japan News",
+          "title": "Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation | Daily Sabah - Daily Sabah",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3lJdmZ5WU9qMGV4czFUc0x0OWpEZmw4aXp4MXJhbENMblBpYUxCbGNKdUh6WElwWXNocnRfWUhrYjFPNk9nSzJ2bllaRm5IMy1ndTl5ZnEyZHlTS3JBSFNKUjBsaW1DNl8ySzhrY01hTTNzRFhlNUNKT281TlhRUTR3OA?oc=5",
-          "date": "Fri, 18 Dec 2026 07:51:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5",
+          "date": "Fri, 18 Dec 2026 09:03:00 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -663,13 +663,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan Approves 3 Revised Key Documents Outlining Security, Defense Policies - Th"
+          "llm_subject": "Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation | Dail"
         },
         {
-          "title": "Japan Reaffirms 3 Nonnuclear Principles in New Security Documents - jiji press",
+          "title": "Japan Eyes 1-T.-Yen Defense Equipment Transfers in FY 2035 - Nippon.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VTFNNdHN0cDEzRExubExDcEdfOUhjaldmZU1lYzZ5bXhld3Q4a2lVWE9KUTdiYWNlVThBUEM2ZHN0U3ZaVGMxbkRfajdYbTkzZ2Y0RXJPa3MyRUxMNWhR?oc=5",
-          "date": "Fri, 18 Dec 2026 18:27:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XWWtDc2FXQUdwZTBXLXlQVnRSMmpCMkZSTW95dVFUcGVKZ2xnX2xDQkNCcUxPUThkNmZMVDZDdm9yZjBVS29jLWJUbXRYY2FwMjI1Wg?oc=5",
+          "date": "Fri, 18 Dec 2026 12:39:44 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -678,13 +678,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan Reaffirms 3 Nonnuclear Principles in New Security Documents - jiji press"
+          "llm_subject": "Japan Eyes 1-T.-Yen Defense Equipment Transfers in FY 2035 - Nippon.com"
         },
         {
-          "title": "Japan Weighs Nuclear Submarines in Security Documents for 1st Time - jiji press",
+          "title": "Bank of Japan raises rates amid inflation pressure and yen weakness - Financial Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobU1WbFNyMTZqR3ZKOUlfSjh2MDRyWnhlMGZ5S3E3T3NWQlE0cXl2dWJuMW9nMmNWSG5ObVBnZVVpQnhRN0VhcmF0S3pqMV9kOUQzMWRzQlhJQzloLXFV?oc=5",
-          "date": "Fri, 18 Dec 2026 10:42:08 GMT",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9icUd4MTJnV3NDQUZEN1I5V3VwcTFMSXJaaURLNXJDTzIxOEQzdTdiQnlCamNVQzFmaFgtWHcyYm9ldm5uY2JCWHdXZ3VXOWN0N3F1SFFVSTVOeUxCOFUzTTdtUndDYU03X0F2U0l5MTc?oc=5",
+          "date": "Fri, 18 Dec 2026 09:38:35 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -693,13 +693,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan Weighs Nuclear Submarines in Security Documents for 1st Time - jiji press"
+          "llm_subject": "Bank of Japan raises rates amid inflation pressure and yen weakness - Financial "
         },
         {
-          "title": "Japan to Tighten Lithium-Ion Battery Disposal Rules - jiji press",
+          "title": "Japan economy minister Kiuchi: Hopes BoJ will keep cooperating and communicating closely with government, aim for stable and sustainable 2% inflation - Forex Factory",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oaVY2NXRwZEVHU29LV3dYR3hVVlptYmI5YU9hbmZTX2FMRG10TS1OTDlta0IzQTZ2czYwblRCdTNqVXgzcTc2Wm1zMnRLdlVNdFJLV2dPYlo2TkdlQjNJ?oc=5",
-          "date": "Fri, 18 Dec 2026 13:29:45 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWx2TXdyVkREcVlXQm9XQVV5VmZEcnZTd2NSZkhySWNKeXBja01QQ1ktUF9kMjVwYXM4VEl1OHNVWjR4NDRjQV9KbENsbTBCcHV4MWdvNk5XZklYY1Nha1ZVbEQ3dGxUSGkwTFRIUFB6dVB6ejRsQmtEOXNYZEEtdGJNaU9mYUgtUWdFN204WDVxMG80X1HSAZsBQVVfeXFMTl9CbkNwdkZPR2IzUzV5UUpUbmhuNmR3ZEE2dzgwZ1NDRkVwblduYThRbDl4OG9KemZ6OUZyQzVwZHNjQ0tRQVVSQXdKeXJYRmhWZWJBMVhTd1RNYkI4ZU8xbXBLZXZxZlpFcGdaR205YTUydnVLT2hVZGRMLUJNSWdGNHNnQzc3LWJFa0E5b2xDZm4wZi1iUmxsVUU?oc=5",
+          "date": "Thu, 17 Dec 2026 23:56:40 GMT",
           "source_country": "JP",
           "country": "JP",
           "category": "neutral",
@@ -708,31 +708,16 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "JP",
-          "llm_subject": "Japan to Tighten Lithium-Ion Battery Disposal Rules - jiji press"
+          "llm_subject": "Japan economy minister Kiuchi: Hopes BoJ will keep cooperating and communicating"
         }
       ]
     },
     "SY": {
       "name": "Syria",
-      "index": 3.87,
-      "raw_score": 1.6,
+      "index": 2.75,
+      "raw_score": 0.9,
       "status": "STABLE",
       "events": [
-        {
-          "title": "Syria's economic hardship dampens year-end celebrations - VOA - Voice of America English News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTIwUlpUbUdNRlI3ZGI3ekJITC1XVzFoeXdFT0NVc24tSWJ0ekFXcEctLXptUTllMjJFeWNhY2tYWTl4RFpNM01oSG5CT29wUTR4MzcyeVI5LUlUWU16ZmJKRnctQkZuNkNreGNfMXJpTWU1MkJvcFVod19GOXh5WEx3VHhaQVpHeVdCdExMemZzenZ4Vk1MVWZn0gGcAUFVX3lxTE4xSlJkWklMb3pScjRra2NzT01aWE1TVTBwWmJZSG82RkRkcVdZM1pTd0ZmcnB0dGNBWVFHR1VzY3hlZ2lEbzgzRUZha3dkbWlOXzR5d1NKMElvUTlzaVZTZlo4MTZTbkVDbWxtaUM1U3B2OHhWdUdhUUtTV2E2d1J0RURNSjV1S21qT3FncFlyQ2lBMmRmTkZzSkRXSA?oc=5",
-          "date": "Thu, 17 Dec 2026 20:54:32 GMT",
-          "source_country": "SY",
-          "country": "SY",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SY",
-          "llm_subject": "Syria's economic hardship dampens year-end celebrations - VOA - Voice of America"
-        },
         {
           "title": "How did economic liberalization under Bashar al-Assad affect inequality in Syria? - Britannica",
           "translated_title": null,
@@ -747,6 +732,36 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SY",
           "llm_subject": "How did economic liberalization under Bashar al-Assad affect inequality in Syria"
+        },
+        {
+          "title": "Syria’s Sharaa calls on government to alleviate poverty - The New Arab",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0VnY3FaQ0VZT2FwcGZWWU5EVTBDSE1PSlB5Nkhhc0tQRlZKb0JqWmhWUk5LYWZTRXhYVFdHY2tuMUZ2WTlYcEtOZmZRdGVELVVQcTFURFlsWjJXVGZQR0pScTF1cXFkMTJoN29GeUdRS0pvUHQ4UGk5MERWS00xd1Yzb9IBiAFBVV95cUxNcWpDQmMtUEwxUjNLLW1rRDVnWklfVzU1bmx4MkxuQld6eGNNczVJek9YUklSaTBHWnJ5aUNRNUlwWmNaVkRUblBYLXB1V1ZpS2I0djd0bGpEWUNlZVNwUHgzOGowai1RNEtVVktYQk5qdzNZRHZqWkxBZ1pEc1pZRXZ4VExKRUU3?oc=5",
+          "date": "Sat, 19 Dec 2026 15:00:00 GMT",
+          "source_country": "SY",
+          "country": "SY",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SY",
+          "llm_subject": "Syria’s Sharaa calls on government to alleviate poverty - The New Arab"
+        },
+        {
+          "title": "Shafaq News..Syrian pound rallies, but cheaper goods may take time - شفق نيوز",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGlyaTRmRXpuaF90dW5uamdtV2lUa0tybUJpSlRObHEya3l2Z1BDR0lYdWtVd1BLY3VEcmdYNEpjN0RkaGJSUHVpV25UbzFjX2NtWDNqQzdzMXJiNmUzMG85bGRJTnFCaTFCMnRhOTJ6Um9qU3ZadGNJTXk4emp1d0dsbVNGSzQ?oc=5",
+          "date": "Sat, 19 Dec 2026 22:35:51 GMT",
+          "source_country": "SY",
+          "country": "SY",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SY",
+          "llm_subject": "Shafaq News..Syrian pound rallies, but cheaper goods may take time - شفق نيوز"
         },
         {
           "title": "Syria's troubled economy: Can people afford to live? | DW News - Modern Ghana",
@@ -764,25 +779,10 @@ window.WTI_DATA = {
           "llm_subject": "Syria's troubled economy: Can people afford to live? | DW News - Modern Ghana"
         },
         {
-          "title": "U.S. lawmakers urge Trump to end remaining Syria sanctions - Howl.link",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxbUxhcUtpREVzTFFXMVQ5UlFKa3VNWF9VYUFrVTZfSHNVUlBJMUdldS1GRFhYcWpOQmlr?oc=5",
-          "date": "Sat, 19 Dec 2026 08:48:15 GMT",
-          "source_country": "SY",
-          "country": "SY",
-          "category": "diplomatic_tensions",
-          "weight": 2.5,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SY",
-          "llm_subject": "U.S. lawmakers urge Trump to end remaining Syria sanctions - Howl.link"
-        },
-        {
           "title": "US says 300 individuals, entities remain under Syria-related sanctions - Rudaw",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnVDUGlMTmhtTFNrMTEta0ZXVTlOM2gzUnBqcThlMzAzZjBJOVhXemRwaFh4Vjl1bl9IQ2xaUnVMOFRoU1VJcnJnM0k3YjZ0eW9JRE5lZmNFSE5lVW1HSHFXRVZTb0pqdm95S3E4ZGl2UjNVYXNFVDFyU2FXRTNuSVcxenc1SHM1bk9SWldIdlEzeThGWmJmZ0Roem8xRjNZWmpGWkE4WmhROUcyRTJXTE5IOW1yOWdJRG9XYWZUUWR3UQ?oc=5",
-          "date": "Sat, 19 Dec 2026 08:59:49 GMT",
+          "date": "Sat, 19 Dec 2026 09:59:49 GMT",
           "source_country": "SY",
           "country": "SY",
           "category": "diplomatic_tensions",
@@ -807,6 +807,51 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SY",
           "llm_subject": "How HTS turned its jihadist war economy into the Syrian state - thecradle.co"
+        },
+        {
+          "title": "When Connectivity Isn’t Prosperity - Carnegie Endowment for International Peace",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUR2eE53VXZkc190Q2xuR2JlOFpsLVhBaUdrMERuY1cyc19LVGw5MXJwY2JVV0ZCME9fQ1NTSE1Wam1pckM3U2t2anlPSE5vNTNRMzdhUjZkZjlWRkhoOTlDS0dqeGZySnhpY203VWthelU2MUZBd1J3QWljT24wekRjZkZjV3lXRnFvYmYyRjE4N00?oc=5",
+          "date": "Fri, 18 Dec 2026 15:14:07 GMT",
+          "source_country": "SY",
+          "country": "SY",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SY",
+          "llm_subject": "When Connectivity Isn’t Prosperity - Carnegie Endowment for International Peace"
+        },
+        {
+          "title": "Syrian crossings chief, Lebanese economy minister discuss boosting economic ties - سانا",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYbFlfcTRHS2tTdEphd1Nkbk04R0Fha2dkMWlWOElSOVRJQlRndjA2YzFXYjEtRUpEd2RsS0stamJSOEhiODh2Q1E0Vzc?oc=5",
+          "date": "Sat, 19 Dec 2026 19:16:15 GMT",
+          "source_country": "SY",
+          "country": "SY",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SY",
+          "llm_subject": "Syrian crossings chief, Lebanese economy minister discuss boosting economic ties"
+        },
+        {
+          "title": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt - Daily News Egypt",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR09SOXN5NW8xeGh4SnlFcl9vQ3lIT2JCdnlHV2JMb05pd3padFZLT1Exc28zbGxjbnVwQTNha0dwMGQ1TUVPVzhZdW1iZ29KLTVuNHNPNURFUkN0bVhPTDBUaVJtV2JVb0dvYVJVdnpXNzN0Q0o4Wlh6UTgtZnRiTi1PdHBSNmVpV0dTa3JmY2RsZWREbG1Kdno3ME0ta3pmX21nTmoxMlhxNDhBWDZXSzJjSQ?oc=5",
+          "date": "Sat, 19 Dec 2026 16:04:28 GMT",
+          "source_country": "SY",
+          "country": "SY",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SY",
+          "llm_subject": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt -"
         },
         {
           "title": "Syrian, Lebanese economy ministers discuss trade, investment cooperation - سانا",
@@ -839,6 +884,21 @@ window.WTI_DATA = {
           "llm_subject": "Syria vows swift administrative reforms to deliver faster relief to citizens - A"
         },
         {
+          "title": "How Can University Research Support Syria’s Recovery? - Enab Baladi - Enab Baladi",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRExOR0JjZlhaUjhsOHdEU2N0a3FCMnY3RUhmZHQ5S3I3V1ZZOEZidDhpSlMweS10b2JUOFBNTk1HdGZoYnhUTzBZalk5cXdGQWFMYVRmVjVOcjNZWlBVWEZidWwzNk9qYTkzYmZTcXVEcGRrWEFrZGp5WlFPazBBSTE2SHJNUS1IRmpLbVExSnNvbVhEM0VBTU9kZm5CSVNBbGfSAacBQVVfeXFMUFFCTWx0QkUzbVhXV25tSW9lWTJFXzBJdXdhb2xDYUp2dEFBSWhUaFVCS1NOeTViRHlhUU1ZNm5tQk1QNV9MUy14RTctaXlCZHkwZE9MU3hqZ3BNZk9uYTJNTFZVRXlXN0l5RlhWdWNQN2VsV1NwZEdqZTdYcWt0VDZWVUJURkNad0pjRlBTVW0yb0NaWFVwNF9RY2hUalpXUGJQekN2NGM?oc=5",
+          "date": "Fri, 18 Dec 2026 10:19:51 GMT",
+          "source_country": "SY",
+          "country": "SY",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SY",
+          "llm_subject": "How Can University Research Support Syria’s Recovery? - Enab Baladi - Enab Balad"
+        },
+        {
           "title": "Policy and Politics of the Syrian Refugee Crisis: From Securitization to Integration - E-International Relations",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSDlNX01OeGJTQXlzdXh0QUd0VERSbkx0LVpoU3piUDM5QThpQjFEZVVOdHNmMGdnT2s3T2ZyQVpQMTJWeDA4T0YwMnpwTHg2TGFxZVV2ZHlhUW1Hbkprc1NWUmdwOTltY1Yzaw?oc=5",
@@ -869,10 +929,10 @@ window.WTI_DATA = {
           "llm_subject": "Shafaq News..Dollar rises in Baghdad, Erbil markets - شفق نيوز"
         },
         {
-          "title": "How Can University Research Support Syria’s Recovery? - Enab Baladi - Enab Baladi",
+          "title": "UNIDO launches industrial recovery fund for Syria, Sudan and Palestine - سانا",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRExOR0JjZlhaUjhsOHdEU2N0a3FCMnY3RUhmZHQ5S3I3V1ZZOEZidDhpSlMweS10b2JUOFBNTk1HdGZoYnhUTzBZalk5cXdGQWFMYVRmVjVOcjNZWlBVWEZidWwzNk9qYTkzYmZTcXVEcGRrWEFrZGp5WlFPazBBSTE2SHJNUS1IRmpLbVExSnNvbVhEM0VBTU9kZm5CSVNBbGfSAacBQVVfeXFMUFFCTWx0QkUzbVhXV25tSW9lWTJFXzBJdXdhb2xDYUp2dEFBSWhUaFVCS1NOeTViRHlhUU1ZNm5tQk1QNV9MUy14RTctaXlCZHkwZE9MU3hqZ3BNZk9uYTJNTFZVRXlXN0l5RlhWdWNQN2VsV1NwZEdqZTdYcWt0VDZWVUJURkNad0pjRlBTVW0yb0NaWFVwNF9RY2hUalpXUGJQekN2NGM?oc=5",
-          "date": "Fri, 18 Dec 2026 10:19:51 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jbUl5T21mMjZucTVFcGhSay1ZN0VIWkJUVzVLMl9GazFXZWpKVGtQMjRfZFZZZHlHaUhxNzIwMmNZR3NHMi1BQWp6R24?oc=5",
+          "date": "Sat, 19 Dec 2026 20:42:33 GMT",
           "source_country": "SY",
           "country": "SY",
           "category": "neutral",
@@ -881,67 +941,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SY",
-          "llm_subject": "How Can University Research Support Syria’s Recovery? - Enab Baladi - Enab Balad"
-        },
-        {
-          "title": "Syrian government seeks to translate economic recovery into improved living conditions - سانا",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0MWJuTGlQVmFCNEN6QTNRalB6eWc3aVRzb2hILUMteUZtQlFsck9iWVFtbnV3Vzk2b1g1a0FFT2hXN1M3T0lfMGlRQ3g?oc=5",
-          "date": "Fri, 18 Dec 2026 08:05:57 GMT",
-          "source_country": "SY",
-          "country": "SY",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SY",
-          "llm_subject": "Syrian government seeks to translate economic recovery into improved living cond"
-        },
-        {
-          "title": "President al-Sharaa prioritises poverty reduction, middle-class growth and production - سانا",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzb0NXdGtEWm5GeGhEUTQyZjU2aWM1RTVnYmZnX0F3NDFtRHo4eVlTa0NOOUFLN3E1cDhwMzg2dHp6TGREcFlBZw?oc=5",
-          "date": "Fri, 18 Dec 2026 20:54:53 GMT",
-          "source_country": "SY",
-          "country": "SY",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SY",
-          "llm_subject": "President al-Sharaa prioritises poverty reduction, middle-class growth and produ"
-        },
-        {
-          "title": "Shafaq News..Dollar edges higher in Baghdad, Erbil markets - شفق نيوز",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVFfLWpYVWZYbFBiQ2VVUkVaaUlya05vc1ZBclpiSHFKNl9QNU82VFFIbzF3SkYtdHBhckxsTjloVDJwLVFZbFlrdFB5ZXoyX2FEQ0Z4SC1MYm9jbUdpU2VsemE3SjB2RTNEbmNUdjI0MXJtMWZWZ0JjTmdHU1JBQk9B?oc=5",
-          "date": "Thu, 17 Dec 2026 14:25:45 GMT",
-          "source_country": "SY",
-          "country": "SY",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SY",
-          "llm_subject": "Shafaq News..Dollar edges higher in Baghdad, Erbil markets - شفق نيوز"
-        },
-        {
-          "title": "Israel and the New Syria: From Operational Response Toward Sustainable Security - The Washington Institute",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZzZDTVZ5MTZuTkZSU1N5VU1XangwTGdOZ25TZFVFRHlQWktVa2JJZzRQZ2lPZDFxRFVfT3pzVTZnNUZxaWNteXBrRmRRczRsMlZpbTVTN2hTUEs5ZlBfVlBHWmp3VWpXTklMU3pfY1B0TFlpZlNqZzBITXoxYUxiSW14aDliZXpvOVl1N2paVDR5ZUtuMGp6SElrUHdkdi1jc2FtSUxFLUFGc1IzdW9BNF9xbWlQZUR5aEJKSTB3?oc=5",
-          "date": "Thu, 17 Dec 2026 21:05:40 GMT",
-          "source_country": "SY",
-          "country": "SY",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SY",
-          "llm_subject": "Israel and the New Syria: From Operational Response Toward Sustainable Security "
+          "llm_subject": "UNIDO launches industrial recovery fund for Syria, Sudan and Palestine - سانا"
         }
       ]
     },
@@ -982,21 +982,6 @@ window.WTI_DATA = {
           "llm_subject": "Fidan calls for coordinated action on mounting regional conflicts | Daily Sabah "
         },
         {
-          "title": "'Turkey, Ukraine should pursue joint tech production' - Yeni Safak English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjV6NEVrLWZ4OW55eXoxcWh4Ykl5QmdDVDZrUVhEVnhWSEVBakNfQWtaQUxfZ2lLaWdvQXJVOUhpWFJwWklmQ1NoZmdwOHJ1V3diNC15eFZvZFoya055NV9UZkRibHFzQnJMMFpNblpNQ0tSa0IxOGxZT2FxTzBvOVFIbDZRNC0xdGcxUERWWmM0WUwwdlE?oc=5",
-          "date": "Sat, 19 Dec 2026 05:16:06 GMT",
-          "source_country": "TR",
-          "country": "TR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TR",
-          "llm_subject": "'Turkey, Ukraine should pursue joint tech production' - Yeni Safak English"
-        },
-        {
           "title": "Turkey Considers Ending Temporary Protection for Syrians - Enab Baladi - Enab Baladi",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFVkYlF2UEpRNU95LWpHeVdHLWJwd0Q4bWtBVjRNeW83N0ZJaGxxcVhiRGRYN1JUeTNkNTd6T09UM0haX094SWRTNXlhOFREVURNX3VmV1VQb1JjNFltYjRSZmVDOW14R0FjczRnV0tBeERpeXo0R1FSZ0ZINVhZSEdUUjZsaUxCQU5Jbno2b0F1OVo4bWtfUUhoUXN4OEJBbjk4LVZ5RnnSAa4BQVVfeXFMTzlQcTZ4d3BWT2JKZi1qd1IteG51d1BpZjRHVTFqYjFvbVNWZUlUcklMSkRNY256SS10cGZ3RDlRX2I3a0JTMnY0eUZmZkNQUU82TTIyaEV3M2RHQnNrU0tHaklTbl9kVzZaRW9HcHlSeTJQYVV3ZjYzOElnWFB5dTF1OF9KcTBMTWVmWnV2WkhFTjc5ZWtVanNWZ0V4ZktQVHB1N3pldVpqVFBjSEhR?oc=5",
@@ -1012,22 +997,7 @@ window.WTI_DATA = {
           "llm_subject": "Turkey Considers Ending Temporary Protection for Syrians - Enab Baladi - Enab Ba"
         },
         {
-          "title": "Turkey Has Big Ambitions, But Can It Support Them At Home? - tovima.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaXBpZUdtaHBqbWxfM1U1ejU4ZUdwUVNrcU55SVl3d1VIa2lOU0NFZFVuQU5IN0lqaHJDeWtjNk50REt5TmdtWER3LUZ1dWtlUkY3SWVQbWpvdU5vajRCdG0wMDVwb0NXcnFKc2dEbUFkMHotRVI4Mi1xSmVibTFqY1pfQVJHaU9McFd1Nk1hbUtQZ2M?oc=5",
-          "date": "Thu, 17 Dec 2026 16:13:02 GMT",
-          "source_country": "TR",
-          "country": "TR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TR",
-          "llm_subject": "Turkey Has Big Ambitions, But Can It Support Them At Home? - tovima.com"
-        },
-        {
-          "title": "Albania and Turkey Target $2 Billion in Trade as Strategic Ties Deepen - Tirana Times",
+          "title": "Albania and Türkiye Target $2 Billion in Trade as Strategic Ties Deepen - Tirana Times",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2REeE5Xa3d0cllmb29MQ1JnckpuVzZNLVJ3N1NmQWhPTnA0NzVmaGVyR1JtTEhFeUx3VUYyWVh5cW92TkFFNWpnTHdaUVRBc09YdWRpaXp4U2hPS0RrZzJZcTZJZTh0VVNvaERuaE5qMmFNUnBqWlpJMEw2S19wblpic3BYTGRJandqSURpQk9kbmtxRzc0SkIyaFFmOEk?oc=5",
           "date": "Sat, 19 Dec 2026 12:52:50 GMT",
@@ -1039,7 +1009,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TR",
-          "llm_subject": "Albania and Turkey Target $2 Billion in Trade as Strategic Ties Deepen - Tirana "
+          "llm_subject": "Albania and Türkiye Target $2 Billion in Trade as Strategic Ties Deepen - Tirana"
         },
         {
           "title": "Turkish foreign minister meets North Macedonia's European affairs minister | Politics News - Yeni Safak English",
@@ -1087,10 +1057,10 @@ window.WTI_DATA = {
           "llm_subject": "The obstacle to a solution is not just one name - BirGün Gazetesi"
         },
         {
-          "title": "Türkiye and Switzerland Compare Notes on Somalia as Both Envoys Navigate a Crowded Diplomatic Field - FTL Somalia",
+          "title": "US welcomes Japan's revised security documents, praises Takaichi's leadership role - Türkiye Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFd1OUV5MHFzZUVxdXk2QUR0UFBpR0Fad2YwajBFX0t5dmV1V1hTeFNHMXkwNUdRWmRKZXVIaEJFbm9lc2V6djJ4NnVEaGhZTnNWMTdNbWhrUGdUdjQ0Y3ZYSEdyaDNPQVVLcnFSNGNjRTdiY1VCVG9yNlZrQnM5TG5EcmpFbm0wYnBSdUpfeVRnRGN2RTdGREJHQjhEc0J1R3BudnRnQ1JGQ2daekVyZVFhTFAxenRHN1R0eTNtRjA?oc=5",
-          "date": "Sat, 19 Dec 2026 00:13:43 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdkgwaEVZN2dxeEJjLS1ubngydnhuMkswZmU4WDdPQXhsNTNDdDNJSFJLQ1JhbjJ3Q0NPU0paZHZUd3M4OE5Nb1NRU3YyNmFmN0RlaTFYNE9hN1RaRFFVSUNVSHpMTG1kdld4aDFpZ29CVWNQZ2tXYTJXb3FsMVFZWEh2ZUNOT1l1cG4tYjVybFhyRVJlMjBMd0VEczBpRXBFN3Jqa3cyWnQ1VDgwbDZGcWFxLUlBengyRDRCVnJlSQ?oc=5",
+          "date": "Sat, 19 Dec 2026 17:51:59 GMT",
           "source_country": "TR",
           "country": "TR",
           "category": "neutral",
@@ -1099,7 +1069,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TR",
-          "llm_subject": "Türkiye and Switzerland Compare Notes on Somalia as Both Envoys Navigate a Crowd"
+          "llm_subject": "US welcomes Japan's revised security documents, praises Takaichi's leadership ro"
+        },
+        {
+          "title": "Analysis • Israel's push into Syria has hit a Turkish-American wall - Haaretz",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQ3RCbjJTNjAxelJrQ1ZwWkd6UjRwOWNNTFBMd2RPTjI0dWRFN3N5VjdEUHdEWWJiZFg2b1F0cmFMQ2hJRWRFbWd3d1lMOUxfaGVaSmZ4THFVeEpmcmNJZkRmc1QzZzNsVm5kckZWQXZVcHRYZ0N1S0xXWlRDdWs1bkMtZkcwYU1KY2l5SHo4WU56OXB3ek5zWG43SXJRek5ldUJ2VW9ORVVTUHdqQWdXZWFlMFB2VS1uN19qRlozZE5KbWptYW1HbFJtaFkzRGFQUWs0S19GcjQ1WXF4SGRtam42dVVXUGo4QXlRMVQ0R0pyclNqQTZkV0JlTDRYcnROVngxaWllVENQZnQ2YXNwZW16Z20wR2Y2VWw4b1FYd0RIZw?oc=5",
+          "date": "Fri, 18 Dec 2026 04:00:00 GMT",
+          "source_country": "TR",
+          "country": "TR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TR",
+          "llm_subject": "Analysis • Israel's push into Syria has hit a Turkish-American wall - Haaretz"
         },
         {
           "title": "Fidan says security of Europe and Middle East inseparable - Hürriyet Daily News",
@@ -1132,10 +1117,10 @@ window.WTI_DATA = {
           "llm_subject": "Turkish top security body reaffirms support for 'Terror-Free Türkiye' initiative"
         },
         {
-          "title": "Analysis • Israel's push into Syria has hit a Turkish-American wall - Haaretz",
+          "title": "The Black Sea: Türkiye’s key role - Table.Briefings",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQ3RCbjJTNjAxelJrQ1ZwWkd6UjRwOWNNTFBMd2RPTjI0dWRFN3N5VjdEUHdEWWJiZFg2b1F0cmFMQ2hJRWRFbWd3d1lMOUxfaGVaSmZ4THFVeEpmcmNJZkRmc1QzZzNsVm5kckZWQXZVcHRYZ0N1S0xXWlRDdWs1bkMtZkcwYU1KY2l5SHo4WU56OXB3ek5zWG43SXJRek5ldUJ2VW9ORVVTUHdqQWdXZWFlMFB2VS1uN19qRlozZE5KbWptYW1HbFJtaFkzRGFQUWs0S19GcjQ1WXF4SGRtam42dVVXUGo4QXlRMVQ0R0pyclNqQTZkV0JlTDRYcnROVngxaWllVENQZnQ2YXNwZW16Z20wR2Y2VWw4b1FYd0RIZw?oc=5",
-          "date": "Fri, 18 Dec 2026 04:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrQjZZQ1g1azd1cU5PVnl0N1NzZTl0NkRjN1RqYTdDd3h3TDJiSm1FZ2cwQXFzNWhoTFNTS01CdURieXhtY0IxeFBzcWlFS3ZpOExmUWVrdW00a0ZDR3Y1OEdKREtzSTNvS0tRenRJc2lteFJrbkJz?oc=5",
+          "date": "Fri, 18 Dec 2026 07:09:42 GMT",
           "source_country": "TR",
           "country": "TR",
           "category": "neutral",
@@ -1144,13 +1129,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TR",
-          "llm_subject": "Analysis • Israel's push into Syria has hit a Turkish-American wall - Haaretz"
+          "llm_subject": "The Black Sea: Türkiye’s key role - Table.Briefings"
         },
         {
-          "title": "Turkey Turns to Chinese Mass Surveillance Technology amid Crackdown on Erdoğan’s Opponents - Middle East Forum",
+          "title": "Syrian Interior Ministry delegation visits Ankara to boost security cooperation - سانا",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0YzazJSdlpzM2hLV29kVUlnS2k3djd0OG5HUEdWalkwNFFnaEI1OXo5NkNQUGJCdHVaTGV3S3kxd1FWWDZvcGZhZDVsbnROam0zdmt1cHplR0RCMHBKUmpUMFdndnlzMWpsYVBDQWFZLW9PaGxBLWhpQmVNUE52dXhxSVBPd2hDYnFXNHJ3cjJqTmk4MEloelBtNVI3MjhkTFBwVUVTemFfeGtJWTBSUHBXdWJxNm41STdmODlNWGQ2Zw?oc=5",
-          "date": "Thu, 17 Dec 2026 20:54:34 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jWEdaby1HUXREWmlNdTZkNWctWjFxeWNuY3Z4b1FsN3RfdnpmZFZ0c0JuTnU2ak9BYjRyVTlhZXNQcVJhSEpsRjFqOHQ?oc=5",
+          "date": "Sat, 19 Dec 2026 15:49:12 GMT",
           "source_country": "TR",
           "country": "TR",
           "category": "neutral",
@@ -1159,13 +1144,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TR",
-          "llm_subject": "Turkey Turns to Chinese Mass Surveillance Technology amid Crackdown on Erdoğan’s"
+          "llm_subject": "Syrian Interior Ministry delegation visits Ankara to boost security cooperation "
         },
         {
-          "title": "UN Security Council lets peacekeepers keep some Lebanon duties during final drawdown - Türkiye Today",
+          "title": "Turkey nears $12 billion in defense exports as global security role grows - ssbulten.com.tr",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbS1ubFB6VVVGenlIY19QT05WRTI3akJhUl9PV0dmMFV2T1RZQU92NEc2TldqOWhuczBZbzI3OXFkUHYycWg3czBRa3cyamh0OGUyQlBieW1IcWFCLUxKTUUyanZPbGZ0R0t0SlRXTFRQaHY3TV9zb2U2eHI4RE9oMXdzYUEzandpUHRScGdvNTlkeUZwUy1VRUszVy12eC1kY0Y5b05FZF9RWFpMUmp4blRsc0EtRVdIS21xYk4zTlVIRGF5WDdz?oc=5",
-          "date": "Fri, 18 Dec 2026 21:26:44 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRjFhTDRQZEtzYktDOW9EQ2Npd2lrYnBlSG5KU2k0UExHcE95MENpUWNFNG9DYzRtWk5FbGFJQVVjUFN0cG5XdEpONkllT2tLaW1UZkUyZm4wemhnd2RuWTZKYV9HWFR6WFloTnVJMHhhNGU1YW9UaHpXR3lWUkwyZXBuWml2aFZSdUpLbVc4SmtTRGxFVm5EelFCRy1ZaGhaOWI2ZnVsbkcwbmN0SE9fMTJYRThCNkFGY2dZUUJqYw?oc=5",
+          "date": "Sat, 19 Dec 2026 11:55:33 GMT",
           "source_country": "TR",
           "country": "TR",
           "category": "neutral",
@@ -1174,36 +1159,36 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TR",
-          "llm_subject": "UN Security Council lets peacekeepers keep some Lebanon duties during final draw"
+          "llm_subject": "Turkey nears $12 billion in defense exports as global security role grows - ssbu"
+        },
+        {
+          "title": "Wheat as a national security issue: how does Türkiye secure its food supply? - Aposto",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkliVFRwS1N1NkR1SkdFUHh3SmprSXVxVlJfNU80Sjk1RFdWd2czWnZHUDk1ZVZoQnFPMVJuUk54c08yQXkyR3VZQmxVbkkzUWowTmNCZG00SzJGajgxSkpvdzlqeW9hSDd6TGk5WHd5M3VhWHE0ZXFBQkFZQkc0d1hBSUhhMU1oY3ZNUWxyUzRqNHJBc0ow?oc=5",
+          "date": "Fri, 18 Dec 2026 14:34:05 GMT",
+          "source_country": "TR",
+          "country": "TR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TR",
+          "llm_subject": "Wheat as a national security issue: how does Türkiye secure its food supply? - A"
         }
       ]
     },
     "UA": {
       "name": "Ukraine",
-      "index": 4.06,
-      "raw_score": 1.73,
+      "index": 6.55,
+      "raw_score": 4.0,
       "status": "ELEVATED",
       "events": [
         {
-          "title": "New US Bill Seeks To Rein In SpaceX Over Ukraine Satellite Restrictions - Radio Free Europe/Radio Liberty",
+          "title": "Ukraine war live: Explosions heard as Kyiv ‘launches fresh strikes on Crimea Bridge’ - The Independent",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3gzTGlPNzk4Tm9FdmFYd3d5QU1Ma1BXVW1jZXNVQjhwb2FqM19ldmZZN2x6N3B3VFR6cUh1SENxQWJRMFZDVC1zelZhV0RXdVY1VndjRll0cmluYVhwSmZMSHBUNnR1NC1CbnlJaDVCWUEtd29taVltb1ZyOFFuSjN2eml0bXNSNEltTlRQM3NIbThzQk1v0gGaAUFVX3lxTE40SFR1S3RyUXozUlh2eUpLTnIyUlJhenF4ZVhzVV90YjhzRG85VEV6TTJSRGRjbUNxNVNUQlBuM0RDRDdBNVk3N215bDQ4TFNEVmNfQVVwTlJRTTVOclpURlpvWTB1YTZqRWdsNTROOWVhcDZBRFZBT0xfRTFRTXJRd1YxX1lBVDNHcEJCRkdVOTQySU5rS1NXQ2c?oc=5",
-          "date": "Sat, 19 Dec 2026 06:59:39 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "New US Bill Seeks To Rein In SpaceX Over Ukraine Satellite Restrictions - Radio "
-        },
-        {
-          "title": "Wartime Ukraine takes another big step toward future EU membership - Atlantic Council",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc?oc=5",
-          "date": "Thu, 17 Dec 2026 22:43:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5",
+          "date": "Fri, 18 Dec 2026 05:49:14 GMT",
           "source_country": "UA",
           "country": "UA",
           "category": "military_conflict",
@@ -1212,13 +1197,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "UA",
-          "llm_subject": "Wartime Ukraine takes another big step toward future EU membership - Atlantic Co"
+          "llm_subject": "Ukraine war live: Explosions heard as Kyiv ‘launches fresh strikes on Crimea Bri"
         },
         {
-          "title": "Ukraine Has Received the \"Green Light\" from the EU: When Does Kyiv Expect to Conclude Accession Negotiations? - www.unian.info",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general - BBC",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM1h3WDgwZkl1NGt2dW5MSDYtRmxZUUVHUzJpQ0NPWnJ6a2ZIeGRubm9BUktrQ3p1dFU5cjJnNTZKLWVmU2dQY3FQNmVwS05JVTdOMVRlMXJQb2R3LTBjYlYwN2VRRGNISzlqQ2UxWjF0QVdTTzBzLXdFSnFaclZtZkRYOVR6aFRXX1M5NVVVTHltaUZVRzRoUlVqSENOME1QdWc?oc=5",
-          "date": "Sat, 19 Dec 2026 07:16:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82TmJHXzViTmNjbGhwZEw5X1VNbXB6dzhaSGxQMmRZMk9tSHRLNEFoblNJQ0tGaWxpa0JIUzhEX3NzR0tEQ0ROREQ4a1pJQk5ZNmFISF91VUkyNDg?oc=5",
+          "date": "Sat, 19 Dec 2026 15:59:59 GMT",
           "source_country": "UA",
           "country": "UA",
           "category": "neutral",
@@ -1227,13 +1212,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "UA",
-          "llm_subject": "Ukraine Has Received the \"Green Light\" from the EU: When Does Kyiv Expect to Con"
+          "llm_subject": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior gener"
         },
         {
-          "title": "Zelenskyy Invites Eisenkot to Ukraine After 'Good First Conversation' - Haaretz",
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll - The Guardian",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxON2FvcmcwTklTZ1RKOWN0QV9CWFRpb1d1LTl3RW1rbVhEVk1jWWFtMy1UNkRuc2xuT3JZZ2NUUE0yM0drRHAzNW8zSHBia1Bad3BqSGdOQkpHckZ1dDYwR2FuUGdEOVBET0tnSzVuLW02eUV3LUxpWVp2bUxJYlBlem1waFpObUF1RXVSV2lybl92aU55UTJDM0ZiZmZUUUVFTEFrVEVOMXowS08xY3JpR3d5aWxZeFNQSWVKX0JQeHRYb2pHcVFXWUdyWlVmTjdJOTlrdzdnN0ZvR0IwVlJOQzlPajNVUkF2LS1pVXFMWTRtMzk1bzhIaG9yWE9fNGRBWGZLajBHMFdlT1pDNGFNandSS3BkUQ?oc=5",
-          "date": "Thu, 17 Dec 2026 22:22:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1RfbWkyT2V5S2o4UkkyaDIzUlFLd3ZaNGZqa0FCMGNPV3ZNeC05Ny1fUGI1dTBIUEJXaDZlMnRTMHAyY0tVbHBBZ25qb0sxQ0gzeEh5aEkxa1pWSWlfY2pJdktIbFpHQ0tRckF0RVJSN3VzRk9Oc3g0ZlBGbXJXai02ODladm1VZWNBN3VkZm5EYU9TMHdJcw?oc=5",
+          "date": "Sat, 19 Dec 2026 15:12:00 GMT",
           "source_country": "UA",
           "country": "UA",
           "category": "neutral",
@@ -1242,148 +1227,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "UA",
-          "llm_subject": "Zelenskyy Invites Eisenkot to Ukraine After 'Good First Conversation' - Haaretz"
+          "llm_subject": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll - T"
         },
         {
-          "title": "All negotiation clusters for Ukraine’s EU accession officially opened - UkrMedia News",
+          "title": "Ukraine war latest: Russia blamed for attack in NATO waters - as Kyiv gives car bomb update - Sky News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXZmQ3hCcHA3Z1RmclFYRGRJLU5iTS0zNDRuMGJUcTBkcUlPeXRIUTJicXVSZUpScHdkSks4dkNBSGw4SFdDNEJYTmk2WFo5dDJsanpudW5nTGVpVkJkTVpKLXRtUGNwY0dMQ3B6bDQxV3FYeVlYcnRRTnAtNmJWUnpB?oc=5",
-          "date": "Sat, 19 Dec 2026 11:00:55 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "All negotiation clusters for Ukraine’s EU accession officially opened - UkrMedia"
-        },
-        {
-          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - The Tribune-Democrat",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN0JMTEt1OXRyU2IwOWdnR1JhYUFuLW81S3FCUFdPMzZWUnNnQnlFUjQzUGtoUXJYS3N2cGc3NE90b0ZmcnFjMDdEdjhwbnZYN1RJQ3dEaDRVeko5OW5wNlVWQ0hzalprQnc3alg5T0ZOXzQ1VTNVbnI4ZXl6SUZkLXhtMUgwZjZfbUtEN1o5S3l0bS1fMy15SkE3b0hGRXRmbUg0Q25CUExtTjVDdHQ1YV9jU3F3clNvOVNLbHZ3OWpQNkhVX3NGbHZwam5aallYckNjSm1Gb19rS2lZa3hfVWZsYzZvNGFPLUNsbmhUcmxMX2o4OEo0?oc=5",
-          "date": "Sat, 19 Dec 2026 11:00:00 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - The "
-        },
-        {
-          "title": "House Democrats Seek to Freeze Federal Funding for Elon Musk’s SpaceX Over Ukraine - Law Commentary",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejdWdzg2bWcwNnVKVTlubk5KTU5fbHBYNm1fakRybU00dXVQZFdhUlk1Q29oX3RiLURNUjdzaXpFdnFZakJHUDljOHlRcjJsczQyTm15Y1lSV3E4OU9TSkFsOFJ5bkI5S3F0QkZldWVUeDk0WGFFeUtkTmpJOU9GaW13Y2pEdllOT3ZCSUpUUQ?oc=5",
-          "date": "Thu, 17 Dec 2026 16:05:00 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "House Democrats Seek to Freeze Federal Funding for Elon Musk’s SpaceX Over Ukrai"
-        },
-        {
-          "title": "Europe faces ‘major test’ as Trump pressures Ukraine to make concessions, expert warns - TVP World",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc28zT1hrSkUzT3FVc05CR1BQeWJESklOY2tvTU1nVXhFOTd0QWdHRlhsNXBPOVowcWt2LUl1YktESW9hRklJSVRtWE5fRWhpRFNvVGx0VVZVM21HaEczRjVQeS1ta3JIaTV3UGMyNkhGbmU2X2JCcS1mUlpoMGoyV1psZEZOdEpCaXN3SnlTUjg?oc=5",
-          "date": "Fri, 18 Dec 2026 08:56:09 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Europe faces ‘major test’ as Trump pressures Ukraine to make concessions, expert"
-        },
-        {
-          "title": "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns - The Kyiv Independent",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0FGb2JLRFJBbG1SZ0kxcnduSE84cmdQSkZoVTJoWF94Wm5vNW14UmFiRHJJN1Vibl8tenA4VTc3MXR5VUVmSnBRbEdrVUk0MTUxMWdEZG43cFVLb2dNMEZ6VjB2SlVsX3ZGSlgtX3ROeldkQmo1Y05PaEZISXd4Q3pCaW1GN1U?oc=5",
-          "date": "Fri, 18 Dec 2026 18:07:00 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns - The Kyiv Independent"
-        },
-        {
-          "title": "Council of Europe urges governments to maintain aid for Ukrainian refugees and scrap safe region policies - UkrMedia News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFFtRVJPb1NXc3A3YXBmWDVTd2VYUVc2OUZJeWVhN2tPNHJJVTN3TEVzSm1pQ0FXTWxyc0RQOGJKUklTenA2T1pSbXVRWEhITTlfTDdmVkZVYjliUWtDYTBqeVloUzliUElPYkd4M3ozcG9MZEV0WlJoeW9fc1Z1YktaQW94UQ?oc=5",
-          "date": "Sat, 19 Dec 2026 09:23:57 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "humanitarian_crisis",
-          "weight": 3.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Council of Europe urges governments to maintain aid for Ukrainian refugees and s"
-        },
-        {
-          "title": "Zelenskyy’s top political rival resigns as ambassador to UK - TVP World",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObjE0NGxsaTVGUGlTbW5NQlRETzFTM0JaOE1NYlg5ZHB1MFdiWTZVdk9QVW9aODZkdjFyVFpsWHlVNXdOR2EtaDZ2T3c4NTdMZ0VGT3R5b1RKR3hPRmg3WGNrUmxTX0xPMFVXam1ZdEpTUlBENERSWFVTdklMbGRlMHpWaUZzZDRRNENR?oc=5",
-          "date": "Fri, 18 Dec 2026 19:21:00 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Zelenskyy’s top political rival resigns as ambassador to UK - TVP World"
-        },
-        {
-          "title": "Ukraine proposes extending ceasefire beyond January 8, says Zelenskyy - UkrMedia News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSmNudEtHMWVBczY4bDh2bGNBQkE4TnhoNmtzYjN2VFdQU3Rfa1lFZkMtNTlFa2hBSmRWRmJ5YXVhYk5NNGk1VTlqQXk3Y3ZrNkg2MzVObE0wNmItRm1EUEs0aGd3MEVIeUo0VWI4RnI0WmZ2WTNUNExOOW9qdUJKU2psZlp2UQ?oc=5",
-          "date": "Fri, 18 Dec 2026 16:01:22 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Ukraine proposes extending ceasefire beyond January 8, says Zelenskyy - UkrMedia"
-        },
-        {
-          "title": "Ireland will tap US contacts to make case for Ukraine, Taoiseach tells Zelenskiy - The Irish Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWUNPNVY3NWN1SWdvLVBsVEgzZF9PRzdXVTdPMmpFTlVpNEY0TU5IdHY1bF9LU19hRkVvd191bDhkOVo0a0RCcTA2NC1oX1Jrd0Z5VHJZZmFRTE53Q1ZPSjk0RXFDRnAtTUsxMzJlTWpzVnlhLWlUQ3R4Wm1ybnNvSFFYREdfbVA3SlZXdUVhZ3BzbDZsbDdLQVVUb3U0MUtvc3c3Y2FlYkpLcVMtMnRMcmRvMjFiektiVEktUDdRVmNMOVp6cWc?oc=5",
-          "date": "Thu, 17 Dec 2026 15:34:32 GMT",
-          "source_country": "UA",
-          "country": "UA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "UA",
-          "llm_subject": "Ireland will tap US contacts to make case for Ukraine, Taoiseach tells Zelenskiy"
-        },
-        {
-          "title": "Ukraine: Deaths Following Russian Attacks - blue News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWcyRURyLTI4c0RCNjR5a0hnN3BsY2NkLUxXZGhtUGZMeEdmeW5TX1I3NDJNeEEtUU96QTZydjZXNzF6UDg5Z19USmtqT0R0Q3BFMFZfQnpKYmRmSl9aM3NOQl9YUUVCcHluc1ExSU9nSVJVakEyY0FRdTJRMTdILUxTVkpDeW5kX0E?oc=5",
-          "date": "Sat, 19 Dec 2026 08:44:24 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczVfOFFrdy1TNzJxNC1oVC1qU1RTa3ZZSTdGdjUwQXJEYzh5am8ySEpiaElhYXBCLUJmZU5ZV3ZqcEVRYmlZSmtnYnN0N1JfMV9lMVBuTnVmb0g0VmFPN255RE1PRG9GZnJsRXpnNVRsNG9tT0doVjBjQzNHbkVGVjZ1b1oyZXp6bi04ZUFiQ0o1OWgwdkVuTHJDSHdRbzdabHEtUEtKaW9IOUVkNW45Q1RKV1k?oc=5",
+          "date": "Sat, 19 Dec 2026 16:02:11 GMT",
           "source_country": "UA",
           "country": "UA",
           "category": "terrorism",
@@ -1392,13 +1242,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "UA",
-          "llm_subject": "Ukraine: Deaths Following Russian Attacks - blue News"
+          "llm_subject": "Ukraine war latest: Russia blamed for attack in NATO waters - as Kyiv gives car "
         },
         {
-          "title": "The EU Is Now Also Negotiating with Ukraine on Agriculture - blue News",
+          "title": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYU55aUFIcE5LQlFnWW9xQ29FRDFvZ2hkaldIUG44SUtjc1hKQzI4RnBvMnBLcS1zYXhYQk5pSXVKVzJsYUtibE5zZ0NUamY4OFVRUzJWc0JQcHV3WXA2QnoxRFVsdi0tNk1QN1VyTUtJS0ZLYWwzd1pGMHZGdWlaX2VRRGtfSzJjSU8xZF9IN2VzRlVpaVQ3UFhUaWZ4R0tCZlE?oc=5",
-          "date": "Fri, 18 Dec 2026 13:41:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXh4dG9HSk93SVNXc2hQNU5zTDcwNnM1UHFOY1BRNGU5YlBsc2M1cDBSSjRLdWpzUVFOWjVseTFKNG1CRmN6bllXb0R0bU5wb3otd2o5VnVOT3BXY1NPYXl5X2tuYnVnV0QyQzJqQl9Od1o4a0lMeHhrLXVrLWN6eDFMX3cwQVZtdnNkanhYalBIOWFjOUJKaUFvTUdYby1Oc1lrZkdaMmNXbWt5bFd5aXJtdzZ4eFlxTEtkeQ?oc=5",
+          "date": "Sat, 19 Dec 2026 14:38:50 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the"
+        },
+        {
+          "title": "Russia loses 1,718 soldiers and 21 artillery systems over past day - Українська правда",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HVkpYU3lrd21nX1MyUlM5V1JhV0RlanAxWXQyQjQ1SWFGbTh6b05kM1k0dnI3allVdE9lSEpVcjh2djVhdG9zWUxNWGNpWVlJUHl4WHkzTjlLU2p6ekVTOFdRZW7SAXBBVV95cUxOemstZGdWejhKTlYxeWNEcG8wdHExblQ5NFIwbEhWX0xDYTdZTlRJQVZTZnk4b0FMTXpPREFYdGNra2hDYUhkcjJUV0pqWnMyNFBSbHJmRXhyOFR1SFF2WkFuMUFmLTg5NWlmYXlCbU1J?oc=5",
+          "date": "Sat, 19 Dec 2026 04:52:00 GMT",
           "source_country": "UA",
           "country": "UA",
           "category": "neutral",
@@ -1407,7 +1272,142 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "UA",
-          "llm_subject": "The EU Is Now Also Negotiating with Ukraine on Agriculture - blue News"
+          "llm_subject": "Russia loses 1,718 soldiers and 21 artillery systems over past day - Українська "
+        },
+        {
+          "title": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Kyiv Post - Kyiv Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FY2hLdTlXa2x0NDFlQjJIcnQtUk9fUHpGc0otY2tITzRnNDg3dU9EVm1xVDAzWW9ydnBvVlhic0p3ME5PZmRIX1lmYVVHUQ?oc=5",
+          "date": "Fri, 18 Dec 2026 14:01:59 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Ukraine News Today: Breaking Updates & Live Coverage - December 18, 2026 from Ky"
+        },
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says - BBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
+          "date": "Sat, 19 Dec 2026 05:13:33 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Ukraine strikes Russian bridge to Crimea, Russia says - BBC"
+        },
+        {
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia - The Guardian",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTdLREhPRkstaFhTRTZ4UnpSVE5yUDV1RzRiS0dieV9TanhvTVY2MlJZU2ZzQU1rUWViLVE1dVV5SExxcWU4a2doN0hkRDM2ZnpRbk82cHltN2RnanFkdE8wZmo1LTRqdjhsdkdLVjEyRkwzLWJOeDM0M1FRQ0ZLa0hlNUN4OHZ0eXRBRGpZVWdvNUd1T1ZXeUp5UEgxa19kanVOanNFWDJZTU0?oc=5",
+          "date": "Fri, 18 Dec 2026 10:34:00 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia - The Guardia"
+        },
+        {
+          "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia - Al Jazeera",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWlIaVAxX2x4TElQbnhHTnd6V0tVampsUVNVQWhzZlh0RkdEUzA5cDFaTW1TWHRHREoxUlZEXy04SzYxSjI4YzhUa1NZcGt5RWJBc1U0d2FrYlU5OVM3c0MwRHRMYXFqRUh3WWQxdDJtZjBRaXRuSFFYMFJjVmJ0TUQtUHgyaUhBTHZ4M0JCVkxZb0ZWNlliOVA3Yy0ydjRUREZxaFRFVHd3UnFH0gGyAUFVX3lxTE8xbmFsR1BrQzV6NDhpWjZDQWY3blJyVzhQUU9Ba2t4am9VV3k3MXVFSHBKWDk4UWh4b1BtYU5OX3RUTlRmWnJtYWVKUVFtWVh6MzhWdTFJV2tDVWJYUkZwU0hVREgtSFZaRXp6Uk00bk12V194OUVmamVHWjZQakswRmVFZ3J4WDVPUXY3RXVPN2tzMFFXRUVrVHNDXzVDTkFrTUFyV0VORHZkTzZMTkFMeWc?oc=5",
+          "date": "Sat, 19 Dec 2026 13:27:04 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia - Al Jazeer"
+        },
+        {
+          "title": "Today's top news: Haiti, South America, Yemen, Ukraine - OCHA",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3dZTkU5YmZ3ZlpuN3puOUloQlRVb2hlN1NhajlCVHQwSVhTa2pUc3l0bFhvSWNoaFJZckpsa00xaTREVEQwYy15THNvS3Q4X21iR3dhWXlLNTlOc21ZMFFvWjV1Q2VjdXpMb0pIY3VnMEI5am9PUjA2MWVRZkpfbFhKOA?oc=5",
+          "date": "Fri, 18 Dec 2026 18:17:23 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Today's top news: Haiti, South America, Yemen, Ukraine - OCHA"
+        },
+        {
+          "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire - AP News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+          "date": "Fri, 18 Dec 2026 18:17:00 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended cease"
+        },
+        {
+          "title": "How Zelensky finally ran out of patience with Trump and his friendship with Putin - The Independent",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmxZSXJfQmJYU2pKYXByNGc2VDVqRWRmUktldVNYcWVmaUZNR1NqdUQyRl8xbEVrTXZ2ZHM2d19vQkhMdTRnVmUyWEdRMm1UUFdzeVFuY1FnNHVDUU5uRk9RcFh0RjhzVUd5VkdOSDFmQTMzRzJHQkpnZGpwem1sRjFGZVRqbHFTWHZ1Y1Rzb2kxcloyY0E?oc=5",
+          "date": "Sat, 19 Dec 2026 09:52:00 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "How Zelensky finally ran out of patience with Trump and his friendship with Puti"
+        },
+        {
+          "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+          "date": "Fri, 18 Dec 2026 11:40:47 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - R"
+        },
+        {
+          "title": "Total russian combat losses in Ukraine as of December 19, 2026 - Міністерство оборони України",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYkIxU2hJemZucVZSLUxWNWE4OFo5cUgzdGdMOTNwUVMxZFRyVTh0b0RoTVJrMTNvSWpOQ2JyMHBxak9hSUs2VllaOFJUNVFESTY4ZmJ3Qkl0bUJUYUxrb1R0NnQ2aGtPS0p5SUJ0dmxjM0dBaENpRDJsWWZycWViR0U1d2R1LVNtNHJtZGRxb1d4QQ?oc=5",
+          "date": "Sat, 19 Dec 2026 04:40:00 GMT",
+          "source_country": "UA",
+          "country": "UA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "UA",
+          "llm_subject": "Total russian combat losses in Ukraine as of December 19, 2026 - Міністерство об"
         }
       ]
     },
@@ -1418,10 +1418,25 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "US growth outlook brightens but risks are mounting - Deloitte",
+          "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC - CNN",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFBEcmNLaU5qVVl0UmxpTW4wVmRoLXRtQU4ybHI2RXpETXB6VU5KSWEzMnZMMndNeHBJbEVVU1FmcFdXTkc0MnFDMmZGWml1SEpCM01lcUcyaU5jbWxPQlYxeXRheGFaMVJvYmVqZ2RYOEpqX3dpeUhfNTEwRnpsM0xOUTdkaTAyNUlKbFl6S2g0WlNySmxGUy1sbm5vRDN1c1NBRWlxUlYzRVJfZE9FZjZ5OTJ1dw?oc=5",
-          "date": "Sat, 19 Dec 2026 00:03:05 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0?oc=5",
+          "date": "Sat, 19 Dec 2026 05:00:20 GMT",
+          "source_country": "US",
+          "country": "US",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "US",
+          "llm_subject": "Inside the Trump administration security scramble amid threats of an Iranian att"
+        },
+        {
+          "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+          "date": "Sat, 19 Dec 2026 15:58:27 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1430,13 +1445,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "US growth outlook brightens but risks are mounting - Deloitte"
+          "llm_subject": "Nvidia board consulted US national security officials before Huang's return - Re"
         },
         {
-          "title": "Inflation and how consumers feel about the economy remain the big focus this week - Bozeman Daily Chronicle",
+          "title": "Navy employees accused in scheme to sell US security clearances - Stars and Stripes",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX2p1S3V5Yk9DNHVwb2xUY2NEVmxuNWZ4cDN6S2lDMHIyU1BpdFhBMV9fZjYxQTBGNnh3LWNVWGdPS3JuQ19MUnVDTy1rbVMwQ3NYbEU3YWVvY0dEdVNQNXdMU0RnLVgteGpqSE1aNnlDRmFMeTd0S21hYl8xUVY0M3lUdU5LVVp5QlpZOE5IU3pmdFVfY2UwNk9RTlh5WUs3Zl9mTVhNdU95RlBLY2lrZlNRSzdGcjNwRlRidTFfNFFweU91aVk2N3djOENXQjJPdEpvZGpRSE43dFdLLUdDQWpqa3F4MDZHVDZ1NzRZYnlYMDhMSEUyaVhKZUt4eUVtYXJhV2ZtZGdQQUFMalhHZQ?oc=5",
-          "date": "Sat, 19 Dec 2026 09:00:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2pBTWt1c29YQUtHS3RhMW15VFRaMlRnTGVpNnZsNlRIYTREYi0ydHZNNEpzRXk4RXU4bjlCSFk3YUNiTjJEWTVwanRrb3cwZjVJcUcxNmFHTEFqX3F1OUJ6aWJhLXdDci1JMV90S05Tam5ud0pVUXV0QUNzQTJETXlrOVJlck82ejBmNmFNeE8xYzVXUDVZaGRnblUzbTRZRDJ0ag?oc=5",
+          "date": "Fri, 18 Dec 2026 16:24:58 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1445,43 +1460,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Inflation and how consumers feel about the economy remain the big focus this wee"
+          "llm_subject": "Navy employees accused in scheme to sell US security clearances - Stars and Stri"
         },
         {
-          "title": "The Return of the Economics of War - Intereconomics | Review of European Economic Policy",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported - The Guardian",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1NWZFd6eExIV1hfWmhqUDgxYlAwNHVreGEwME51MTR1QjFhS1VzcE4tbmUtYU9fckUtNUY2LWlMRXJMbmZqOU1fMjJ1WEcwclNGc3JTMnJzNm9oWkhxcnJYM1VhWU5mTTBvcFlIVGwzSVdSRXVvY3M1Q2F3U3RhM21ObVF1RFoxMkpaSHRXNHdkanlnelRzdG9WLWtucmNHRklpUVBZZFI?oc=5",
-          "date": "Fri, 18 Dec 2026 05:05:07 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGRtdU5OSi1fMDBzdG9wTm5KY0FfWHFuNncwbWFsYl9CanlZT0hCcDg5MTdjM1dOcWlXYndpR2lyVkJkUUdadHVsdElpSENySlVQSElYdDFGWnFrdWVDNVBsM3UtRmhFeTdoWlZtTUh2OXh3RmxKYlJQMVZzY0ZRTGFud1V0QXBoaDA2Z0VqNUJDZldCOTNWV3hTWTB3VkU?oc=5",
+          "date": "Sat, 19 Dec 2026 16:16:00 GMT",
           "source_country": "US",
           "country": "US",
-          "category": "military_conflict",
-          "weight": 8.0,
+          "category": "humanitarian_crisis",
+          "weight": 3.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "The Return of the Economics of War - Intereconomics | Review of European Economi"
+          "llm_subject": "Rubio says Somali refugees in US without permanent residence status can be depor"
         },
         {
-          "title": "Cuban GDP collapses as US piles on pressure - AFP.com",
+          "title": "Justice Department Charges 5 in Alleged Scheme to Sell US Security Clearances - U.S. News & World Report",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbzMyQWZVZFVzaGZyUUFWMXRYNWgwUDFQc2hHZ3hBRjVhVXcxZTFTaXAtZkQ3c01ab3Uza2RYRzN3QlZxRkctSkFJbUtZTW5HUUpZUGFJSUZBREk5NmpFcFVlRXlPY1RjM0NXSA?oc=5",
-          "date": "Fri, 18 Dec 2026 20:20:07 GMT",
-          "source_country": "US",
-          "country": "US",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "US",
-          "llm_subject": "Cuban GDP collapses as US piles on pressure - AFP.com"
-        },
-        {
-          "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "date": "Fri, 18 Dec 2026 12:20:53 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcUhwRHJlZElLMFpSalhBelU5U2NQbEJrXzFKSVM0WWJ4MC1qdXd0N2dybDhJSWQwanpwM2ZmcVFuUks3UVZodW91M1lpMXIzR01hYlJzS0J4SzdjNzNLb2Y5SkVfMDA2V29EOUdMQUg3SGdwSUZLdkNHdFZkTHEyVWxNZmcwems1SkRkWHVEc0w5Z09rM2REZEFPRldJVXp0UlpRRmxta2dXT2xFVk1sVVZVcktySk5IelA5d21kWV96b01TZ2hYR1BnRmMtSllXb1lqaXJWOHhNV2NobkplMmgyWQ?oc=5",
+          "date": "Fri, 18 Dec 2026 00:09:00 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1490,13 +1490,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "The U.S. economy may not be in a recession, but the housing market is - Axios"
+          "llm_subject": "Justice Department Charges 5 in Alleged Scheme to Sell US Security Clearances - "
         },
         {
-          "title": "Cuban economy buckles as US piles on pressure - France 24",
+          "title": "Sponsored Content: Building Embedded Security Into U.S. Weapon Systems From Day One - National Defense Magazine",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZnRuV29aOVctc2JLMjAxS0E5SWxjODM3SDlhUlZQeU04QWZRVHVYdnR4QkVncUNySk14X0JXWlUyYUhSLWZlQlVaNU51UFVONUR5bWpHV0FvaG9ncm11dFItcC0wNGE3UDlOaHVxY0p6UmlTeUk4YW1zamFxSWhmZU1yYzlPczRBb0lSbVJfY2NzZDhL?oc=5",
-          "date": "Fri, 18 Dec 2026 18:55:32 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSWVsMkUxaTVMNjk5QUhldjJINWRJaFJkaDBfcVc4cDFnRGZTemhrWGp3RmI4aDNTQVNsWDVXaGFoNndlU2tvRnpLVkVmc0h1YnBvbVpvZGN0Tld1SzhiUk5HbHpfcnFBQzJrbTlMTDJKaW1OSzdKV2RFOEJwc29NQVRsMHotRWNTTEpnNEh2MndBWHFqdmpza0VyeUlJOTJLVEZVaHBQMm1aNEd3WWptM1RUN2JhVHc4TElFeVNwX05sWmU2c2x0ak9uejhlMFNSRjl2UUdDSQ?oc=5",
+          "date": "Fri, 18 Dec 2026 16:09:46 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1505,13 +1505,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Cuban economy buckles as US piles on pressure - France 24"
+          "llm_subject": "Sponsored Content: Building Embedded Security Into U.S. Weapon Systems From Day "
         },
         {
-          "title": "Florida’s economy, global diplomacy, and protests at the G20 Summit - WMNF 88.5 FM",
+          "title": "Accelerating the transition to stronger cryptography - Microsoft",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RZUNONzBoYU52Zk52QzZJRFBvNG9lYU1NZEVtbk9oa3NjdkxhUlRUdWJOOTctUnNpdDh4UWN3a2NCd3U5dWVsQWZrSDFNTjNQQmdnamZhQWI2eXVEU0tMSkpGU0h0QXR5QWhDQXNjUTdaN3JLaHlFcExKUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 19:26:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2dmeTlzOGcyLTJDakkzWlhOVnVZYkRUd1dTQnFySDd4TjNBaDU0eTlEczNVRWJINV9Idlh4X0pIQndXbUhmcTF2eUd6aHlOWi14LTBsUVZnOXpFdmVta0NkVDRzU2ltcTFHNFhGYmRWa24zTzJFZnlVWkxnYndSdDFnQTQ4SUl0Zl8xX19xMVJadE5JR182YS1uS2oyUlUzdzZSRVFvNkJKNHdFMW9Z?oc=5",
+          "date": "Fri, 18 Dec 2026 17:00:00 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1520,13 +1520,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Florida’s economy, global diplomacy, and protests at the G20 Summit - WMNF 88.5 "
+          "llm_subject": "Accelerating the transition to stronger cryptography - Microsoft"
         },
         {
-          "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WTOP News",
+          "title": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence - CBS News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUQ1dUdXLTVlU0Y1S1hoVEQwcDNrZ3NmR0FEdUVpUVpJeXRUczJBenFjdGZ0YjhTSG5kczZBM29KbHN2TmxGOG92TC13Z05vc29wNTUzM045YmhoLWdTUzk3TTYzMWxsWnlHSG9aSlJvck1iSHVmODRNWEtaSVZxV1FlNnRZZi1Wa0dXYWt6ZXhaVFYwSnc1c1Qwb3llVGRTYmJydzBHLVRLRXhwUkV1b3A2c3Z5dFR2Mm9lZg?oc=5",
-          "date": "Sat, 19 Dec 2026 05:00:06 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMkF1THpyX0oxVGUwS3ZTdWdKWE0xVldHSS1aNkdqc1lRY2RJT3pOZU9Ud083RUY3Nl9pdVVUYnhIS1ota2FoSlR4c005OVM0Y0MzUG1TZXRqWG9lbDF0OHByRTFzVDJnUFlfNFdDenJ4dy1tT0FiQXFpUVBSbnhOOXJHSWQyaFlNY19tcmJzWWZNdVFjSVhXLWsyb3AwSE9IYnJuWnNLRVI4Z1dhdDNHUklQSkNWUmpOU0ZpekVjbExKaWZvTUQwSU1BWDJYZWxQaDFweA?oc=5",
+          "date": "Sat, 19 Dec 2026 00:41:00 GMT",
+          "source_country": "US",
+          "country": "US",
+          "category": "humanitarian_crisis",
+          "weight": 3.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "US",
+          "llm_subject": "Rubio clears way for DHS to deport Somali refugees who don't have permanent resi"
+        },
+        {
+          "title": "5 charged in alleged scheme selling fraudulent access to US security clearances - WJLA",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPZm5Ld084Yml4RTAySmp4dFlKVC15cWp0bTlDYlJ0UnJOaDZJcEdEVXZ2eDZURVNXSEJFRVk4M0g3RXo0U0lHdklDWlhleTZUdlREY2NaeXQta21uLXVXa2c2dEROdVcyc2twUHkyR0pSQ2NXcHFueDRWdHJha0gyQ0FucW9pV0FETDdvVFZyT1hLZjZuczZpWkRSRmh0YkREdkN5MWtEZ3JFU2ZrQmo5X1lsdjNmY3RrRkJZZHluS0hSYl95S1VGNW9rSVNfZEIyUFJZUWJrUzdHTjZ3V2UxdXdNT1p3WXdUWjJ4dEJQam1WazNyUEp2a2o1YjRtMnd0SVBHWFdRRk9Ua3p1WlVOeFBFOE90UU9zX0tqVmo2RllsM25iYnowaHQ0VDlLakZ3dzhqYjRiTnNFQTUyZG5vdVBqZWxDMzlf?oc=5",
+          "date": "Thu, 17 Dec 2026 23:16:52 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1535,13 +1550,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US"
+          "llm_subject": "5 charged in alleged scheme selling fraudulent access to US security clearances "
         },
         {
-          "title": "Why Congress should approve the IMF quota increase - Atlantic Council",
+          "title": "Why It’s So Hard to Spy on China - The Atlantic",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa2tHOHBMYU5rd2lRMnU1dnRFbzd6WEtYUlFmNnNiUS0zSTJWODBjUHVmOGNsVVotdFpma0pzcjRZMHdSbHNqMktaU1hLeTJwbkNfVWxNeHg3cmlxRnBHMGJfcTBpRGdtQk1SaWJLSkhEZkg4WHFsMzhzcXZscEh5RzJ3US1WZS1YR3laUkJ3TnpBaFBPdG93bUdDYm5wMW0yV3pGRGJn?oc=5",
-          "date": "Fri, 18 Dec 2026 20:19:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTZpRW56UnRnbDNqeE01bFdVRll1SVJNY2Z4LWxWbk9DSXZpS2hDRkNRd0NfWW45QWFHcUFzQVZ2ZzV3NEdqeUZHT3VfTWFoUV9RM3JZcHJYeW9kQ0ppWjdIa0NXR3dRMVJGMUlIcTJUNnFIODNFTFFVZmlWaEpZWkR6QjdXQzZFWjJZOVdzUTdnaW1ZeEE?oc=5",
+          "date": "Fri, 18 Dec 2026 14:11:16 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1550,28 +1565,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Why Congress should approve the IMF quota increase - Atlantic Council"
+          "llm_subject": "Why It’s So Hard to Spy on China - The Atlantic"
         },
         {
-          "title": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn - Iran International",
+          "title": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWTV6d0pIS0ZSVnhnclpOaFVyejh2Mm5oTE9wSHhZNVVRamExU2ZiUWtKUXA2Smp5ejlkVXp2dTFuTzhGaVRSeHRteExhZnp0Y2c?oc=5",
-          "date": "Sat, 19 Dec 2026 04:33:17 GMT",
-          "source_country": "US",
-          "country": "US",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "US",
-          "llm_subject": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn - Iran "
-        },
-        {
-          "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
-          "date": "Fri, 18 Dec 2026 22:31:09 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+          "date": "Fri, 18 Dec 2026 20:04:18 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1580,13 +1580,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "US government to extend Trump tariff refunds to small importers - Al Jazeera"
+          "llm_subject": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters"
         },
         {
-          "title": "U.S. Growth Forecast Looks Rosier, CBO Says - WSJ",
+          "title": "UN Security Council Backs Phased UNIFIL Exit From Lebanon - U.S. News & World Report",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1VEbnlzYWVCSl9ncjlXUi1IeV9Jam9BOXBGb3FpdnE2eTJmaW42ekl4MUVRbl9DTzRHSzBFT3ZFaWRqVDJkeFJ6RDQ4OXV1UDlLenoxaEZKTWlCVXZtZkVQWFdTaHpzS2dCSUM0alJ4NmY4eW1UbWNwYWRmQ3NQTWE5MGk?oc=5",
-          "date": "Fri, 18 Dec 2026 17:49:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcDctakpkVFBMbjBzeUEwYVgtNnNKSTlfaTQ0TzBSeHFjV1l6aHlOQjhRN1dUcGxIMDliMzEwLXZ5SFdvODRNajJNeGxDVEZfX0tOV1ZzcjFUR1l0bUxTV3paSl8wUTF5Tks3aHFLck9WbHRwUEZvb3NaTGZTc2tQc1lhMkYxWTl6ME9RT1J2RXVnYlg5MUM3UExCbHlVZG1iRElLcVBxQWI0dG02RnhZcQ?oc=5",
+          "date": "Fri, 18 Dec 2026 19:42:50 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1595,13 +1595,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "U.S. Growth Forecast Looks Rosier, CBO Says - WSJ"
+          "llm_subject": "UN Security Council Backs Phased UNIFIL Exit From Lebanon - U.S. News & World Re"
         },
         {
-          "title": "Financing the US current account deficit - Brookings",
+          "title": "Enlargement | The United States begins the expulsion of more than 4,440 Somali refugees for security reasons - Demócrata",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNG5JZUpkaXdsVDVuMl90Qms4eHZxd19TdGUxMDNSMmE1d240NUtEZnBKblBBLU9uejBrUjhCV0FYdk90cVZxRG9qb0xPS0xmdUtLTEM5ckhPMVFHSmVJNmZ1cG9PZTRvOE9ET2JxbFJfT2dvMWxYOHVGTlo1aU5pZ293?oc=5",
-          "date": "Thu, 17 Dec 2026 14:54:38 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZDlZVEEyLXh4UW5oRDF0dV85TW1pSERJbUxBY1VuRmJkTS1iOE4xRGVfQmowdy1DMVBoSV9ycjlybi02V1JjOVYzbXFiQy16UkRWRVUwY25KQkZKa1lISXlGUGRQMjRXT2l6R0tMWFpTWkJBcm8taUtyblRKUGVpNkMzbVh4dk1mWHBNaFVqWWZDTzFqWFRBUnpDTlBMS2dQcEtFNnI5SzVaQzEyYzZUeU1GVE5SMkt4RHJHckI2QXJjSVhZTWVESUNIYjgwX1dGMHIwVm9QWGE4ZnZ2OUpTWVAwZ9IB6AFBVV95cUxNRUFkZU4tRGEzekJBcmpEV1JjdUE4THhUTkdmSG1QNFJnSkd3QU1hQVI1d0RLbWpWUk1MY2Y5eXZpendUV0F0U3B6Y1p4dW93bmk4Q3pETmZ3QW1jbVRDZnlDdEd4a2ltM0I1VDYwMU1WUnpOSGlyUGNxOEYyYjk0N1I1ekp0MGM3QXZLcXU1Yng5ZTB1RlZYOEV4dC1WanpMUGt5OFdHTVRpMXZPOVVFTzQ4UXFHNHVBelM3VUxpM0c5cjhyaUJka2JtZnFLS19KeHhla2VIYTBETHQ0QVI0djV3QkY3Snly?oc=5",
+          "date": "Sat, 19 Dec 2026 16:18:37 GMT",
+          "source_country": "US",
+          "country": "US",
+          "category": "humanitarian_crisis",
+          "weight": 3.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "US",
+          "llm_subject": "Enlargement | The United States begins the expulsion of more than 4,440 Somali r"
+        },
+        {
+          "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold - Al Jazeera",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0RRM3pkV0ViLUxFZGZ1Z3ctNUZBdDMxUzhPRkpLcGxhZGItemRpUFBfMG1lRzhJTFNFZEpxcWVadnVUMEVJeURCYTRib3RScG53SFpudmxaQWw0X3dnR1dnMWwycGFRTUp5Z0htbDliX0VoWDNPNGt4TzVPVXdfeXBXMkJHTnhNTUFibFlwUWZfOUYyUVdtaTBvR2JsSHBFRm42a29HSkVQUnlRU0HSAbMBQVVfeXFMUEV3b3RWU1Fvd1hiOFdYXzNPeDYtTFFuN0MzdVVmZmVFenp2R2ZSMVVUbUxXSnk4TmZuWXZwOVZJODloMGIzWFlRSjgwd2M5NWEzWHE5TklXTWdtR1c1RzlnNlNPeGlISktXcmIzMmFybncyU1BlTy1IWTNrazc4S0ZXNlFzX2NfSE5KS2pCRVJxWEk4bzlxWWlEeVhya2d6SlgxWUJHeUdEdEo3ajFqbG5Fa1U?oc=5",
+          "date": "Fri, 18 Dec 2026 15:03:57 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1610,13 +1625,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Financing the US current account deficit - Brookings"
+          "llm_subject": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold - Al Jaz"
         },
         {
-          "title": "Beyond reopening Hormuz: The economics of resolution - Brookings",
+          "title": "Tucker Carlson says it was \"game over\" for the Trump administration when \"Marco Rubio and Mike Waltz are running national security in the United States\" - Media Matters for America",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOG9UM3VZMjhYbm56MWFPM3h2b193ei1KN3lKbFZub1JDckFzZW1FejEwY0Zvb2o5SHdLQnBOX0QxNFNsbGpoY190bm00SXN3djlLM1BIUjVhQXZRc3FmUkFJYmNkem1MR3JHLUtvRjFOaFVfaVJQQm1vOXlFYm5yeHFHNktRU3NUdVpTdkJEQU8?oc=5",
-          "date": "Thu, 17 Dec 2026 20:49:38 GMT",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa19Ocnh2V2tibzBzZ2lrTE5GNzJUM0s3UFFieXpEUXRYczlycXpqQTAzM1d1a0JpcGNxOG03YXhsd1pRUkFHdUJhTXBZUjc3dHptQTJEdXFBcmRDX2FPclJad054MVIyNGJScUxXaGtiZUhjeFFtRkZrQW5rUzFqck5FbWRKMXluSDdLcFAxeFZjUm9jYXhYS2RFMzVWd2h3cGNhMlViakFWVHJ0bGw4bU01Z0VfVDcwak1mWFZPYTFMbFRMWGc?oc=5",
+          "date": "Fri, 18 Dec 2026 21:28:58 GMT",
           "source_country": "US",
           "country": "US",
           "category": "neutral",
@@ -1625,22 +1640,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "US",
-          "llm_subject": "Beyond reopening Hormuz: The economics of resolution - Brookings"
-        },
-        {
-          "title": "U.S. Economic Development Administration announces $48.9 million investment for shipbuilding efforts in Pensacola - FOX10 News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY1NnNVBsUkt2V2t0S3JBMVVKT1hkcS1ERy1VWkQwVWtXdmMzalk4Q2pCZDdGakhGRklvV1I2bGVpcUhjRlFhNFNKWUpFSlZzQ3ZuVnJ4Qzh2eThyV2VPNUhMMXp3Sjk3cElnODYtR1lvRWtneExYbVYzWTlUSFpDSUE5WXZXMVJqMDRrb0RoVWlyQmlTOVJpdFQwRTlLYU1pcWxTbUEzamNKaHRONnZRelhPVU84U2ZpeDZRS3pMZGstTmdMRTN3SE9LcS02N1JRSWlfVg?oc=5",
-          "date": "Fri, 18 Dec 2026 22:59:00 GMT",
-          "source_country": "US",
-          "country": "US",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "US",
-          "llm_subject": "U.S. Economic Development Administration announces $48.9 million investment for "
+          "llm_subject": "Tucker Carlson says it was \"game over\" for the Trump administration when \"Marco "
         }
       ]
     },
@@ -2798,8 +2798,8 @@ window.WTI_DATA = {
     },
     "IR": {
       "name": "Iran",
-      "index": 5.62,
-      "raw_score": 3.0,
+      "index": 6.08,
+      "raw_score": 3.47,
       "status": "ELEVATED",
       "events": [
         {
@@ -2818,10 +2818,10 @@ window.WTI_DATA = {
           "llm_subject": "Inside the Trump administration security scramble amid threats of an Iranian att"
         },
         {
-          "title": "Iranian FM visits western Africa to build trade and security relations - Al Jazeera",
+          "title": "U.S. blockade on Iran is straining the Navy, sources say - NBC News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeVA2cW9GUWcycWpjMkxKU2IxQzNGTUtPTU1XSTluNGtWZGFKckVRWW9MV0o1elBZYnV6OGNXblVFczF2V3RqdzdmS3d2bGk1Zi1JUkdjWjNxY0lMY0VRRVN0dGZMUVVDZ1ktUEJLMDdZSTN0eEhaY003NVdHNXY0cEtEb0VEQVVkWmp0TDE4T3ZoNEhqWkpYMmM5RTViQkJ3dVJUVVFycUJLME9ueHJMTERXVnlWQWhVMXVEdGhWZlJhUENh0gHKAUFVX3lxTE12Q0ZJM0pFV29tcHdoaWxuR0VPSlRUOGh1Sm1nU3dxOE0yb2xvd0IyNkZvd2JoTGRfa0JIR0xyX2lKaWVacF9MRUQ1RmZfdlU4RG42RlhsUDU3dTFpRlgwaWoyREN5UEdSSEgzWmVRNjYtV1ZfMHFhTWR2aXhSeFNCbWdyODhNRlpkY0pqRGVXMnhtWjY4b3ViNlVnd3c1VW9xLUJxT0t0MHRIS2FTdzlENjRmUXpYcTJ6TWlKVEpQWTNuWWRPYlBMYnc?oc=5",
-          "date": "Thu, 17 Dec 2026 20:28:31 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
+          "date": "Sat, 19 Dec 2026 14:00:00 GMT",
           "source_country": "IR",
           "country": "IR",
           "category": "neutral",
@@ -2830,13 +2830,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IR",
-          "llm_subject": "Iranian FM visits western Africa to build trade and security relations - Al Jaze"
+          "llm_subject": "U.S. blockade on Iran is straining the Navy, sources say - NBC News"
         },
         {
-          "title": "Iran-Linked Hackers Target Israel With UEFI Wiper - BankInfoSecurity",
+          "title": "Senate Democrats plan investigation into Trump’s decision to start Iran war - NewsNation",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWWgyZFR0dllFTG02ZEN4aGt3cFNnekktWVdJT3FhRDI1eW9sOW12SUhidlRoa2ZWcEZSWTNPTmpQMzlsRkFCUzd2SFEtb2w3clMyUFY4RTRrR295UjVhS2dEZVZnbWRBUjk3U25vbWN3aFRoOEM5R01WbU9VMGg2MlNsRUtzUHowdVJqQ0l3?oc=5",
-          "date": "Sat, 19 Dec 2026 13:52:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmtEU3lhaXBNVVFtUUhDM1RIcWg5SFlwLTZSbWEtNmhKMk4wVDE3Y3JJOEY2OE53VXBBb0V5anRLLXVjTmJpQ29jN2hDY0xRYUx1VWQ1eDNzbDg5cEh4SllPaU1zMkFjcjlDdXRVNkNvcDVGc3hfR0NLSDJFX3laanJiT2NBU3kwS3ZOUi1PVHhtLWZfRTlSS2JOb9IBoAFBVV95cUxPLTFYcHgtbFFsMHFfdmVzVDBNeThDbVk2ZThGQ1JIMXI0Um9ZOURCalQ0dVFuTFFIeWRxVkJ3V0lUdHdXQmoxcWR4ZUJoeE1zUXpsQThFaTV0SHdKZU9VbUhQN3ZDTTJUS01vS2VxUGVKMXJxZWgxc01Pb2phZ29VLWdjRU9jNTFTZ0tYMk1vUEd6bnI0c0hFdXE0QU9Td0hL?oc=5",
+          "date": "Sat, 19 Dec 2026 14:56:35 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Senate Democrats plan investigation into Trump’s decision to start Iran war - Ne"
+        },
+        {
+          "title": "Trump Is Making Obama’s Failed Iran Bet With Putin | Opinion - Newsweek",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzFTQ1B1NHN1U1RlT19mbElSOTdqX1ZnSjJjSmpEMFBtTGRqTk56dUw5U2phWmx2dXZDdU42QjZKTGFTQVhUbUFGdWpYOWYxRzNtNktjM2JmMDNVNGE0cTQtS01lMWU1azM3OTFTbm0yMUg1N0lKTjlJWlpYTzItekdLalJsR1laNjhyMHFwM0NlLVJuQmc?oc=5",
+          "date": "Sat, 19 Dec 2026 10:00:00 GMT",
           "source_country": "IR",
           "country": "IR",
           "category": "neutral",
@@ -2845,7 +2860,142 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IR",
-          "llm_subject": "Iran-Linked Hackers Target Israel With UEFI Wiper - BankInfoSecurity"
+          "llm_subject": "Trump Is Making Obama’s Failed Iran Bet With Putin | Opinion - Newsweek"
+        },
+        {
+          "title": "Donald Trump pushed for earlier Gadi Eisenkot meeting, PM sought more time to prepare - The Jerusalem Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Xd1o0bGV6N2RxancxUXlRUXRnNjVJcy1IVGdrNkNIRndWemg3YUEzWDRlOVYyNzV3SUs0N1hMVzNHSFg1MzhDRFNuR1ZqU1pSZE9IQnlIMkI3c2FwbmJManpQbFhMMzM2M3BvR1M2WFNyb1JoejhYdjF5Yw?oc=5",
+          "date": "Sat, 19 Dec 2026 12:48:55 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Donald Trump pushed for earlier Gadi Eisenkot meeting, PM sought more time to pr"
+        },
+        {
+          "title": "Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’ - Yahoo",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTlZaMEZMRllPaWJ0WmZmanlEbW1MMHpaM0pOZHh4ZTVQOGhYMHJHUlJVOUxmbnlxRVlnZnI2bFlVeEVaR2oxNzdXSVctQnBlTlJUel9OVE9rUzRpdHVsUm15NHBkNEFXT2JMRFEtbnI1VDJfVEVzUFBUeE51NXRUVGpkV2ZmQWlsb0NJNE1rWG44UkM1OWM5RklUei0?oc=5",
+          "date": "Sat, 19 Dec 2026 02:37:00 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, F"
+        },
+        {
+          "title": "Alleged conman being used by Trump administration for US-Iran talks: report - The Independent",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVNZSEtrdTNCSFpjbEFrTFVqbWhmNkh0ekpMencyN0EyMHJLOUNiMjZ1RmgxdVJYN3V5d25Sa3NzOEtkNzZMT08zVzY2ZmwxV2NxVWZtS0p5QS1sNl9vaXd6UWNOY2VMamdxV1YzNmQ4VzFyX0VxUTF2OXNZajVFRVN1Wm4yUkJ3MGNIV2JkZ1ZuMFdmYXFjaldkUVZ6T0RpVEk4N3IzbG8tdWtOMmxTLTNDelJPa19Nb2tR?oc=5",
+          "date": "Fri, 18 Dec 2026 17:33:00 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Alleged conman being used by Trump administration for US-Iran talks: report - Th"
+        },
+        {
+          "title": "Enemy Seeks to Fuel Internal Divisions in Iran, President Warns - Tasnim",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmc2R08tV0lRMVJOcTBtLUhFc2RmbGI5cEc4dXZ4emhjcmdMSzQ2UGNkSF9zRzFaeHg5TzYxclVjRDFLUVJLRlFia0R4UjN4X09hNjBGS0lVTUJrazl5VGxFV05VM2oyMHJlSUk5Q1VVWWtZNGI0UUtPUXJCaFgtdFpQd1ROVE4zczZ6NGpMbW4zR0trU25halBvRjVjVVJZelRDYXUzRUZMMnVCQVA0cU4yMl9JZ9IBuwFBVV95cUxOQmNBa3BTQU5NbFFJdDgyWkRPMnF2TDhRYWo5bk9TdzhEMlFkZy1VbDl6TW50Q3ZfMnBKcXBDSE1JdjgwRnZmNF80LXRLbDJMbHFkU0Y5NEc3NGYzYU1fTW9XMDFwSV9OU2V1U1J5a0g2ejI0dWgwdUlQQzR4dEJUeVVWUHc1bzNlRnp3MmlZZE12UHV2bmFGdEJQZUhKU01TTThsS1pqeGNDV3ljTHNTd09zaXdVWmdEdUg0?oc=5",
+          "date": "Fri, 18 Dec 2026 07:49:59 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Enemy Seeks to Fuel Internal Divisions in Iran, President Warns - Tasnim"
+        },
+        {
+          "title": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran - Time Magazine",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSzl5MlJvUjh6elRVbFRwREdOR0NWZEhrR3NQbkI3dkF4LTg4ZHE5emFuYjRuSVhlVzR2QmJ6RGQ3a3BHSjg2UktfY0FMZ29Td2d1dFd4UFJxWU9ZVTZLZlBzZ0JUc01tc0VnUEJncWhxZ05acTNsYjRDcnBUUzhEU3AzYlFhOUZUUW5IVDRWbVRaNnUxOFFwd2U2WEtSS1FocEFHYWpoMkwzY2xWVU5lc2hWUXdUcm5nNF9mTFg4QlR3Z3hkOTdmQmZvWG5uTW1h?oc=5",
+          "date": "Sat, 19 Dec 2026 19:02:44 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "border_security",
+          "weight": 5.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America "
+        },
+        {
+          "title": "President Condemns Enemies’ Crimes, Its Attempts to Blame Iran for Insecurity - Tasnim",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElqTk95TU9vVE9uZU9WQk1lcW16WElRdmJrTVZIdGEwekJ6RXVfXzhhQU9GT3FTdWpCeFEwbEFfM0gzd2lGZ2xrcVhGZG12VlBad0hwUS0xTENxUmJiNFhtNjU5NldnWm0xdW5qWkVobE03R01COW5hVkViUnU3ZE1wY3JXR0d4NGhJSGNGbDV3cWw0QTdUTGZVNzg1b1JlS2ZjSURuY1lPdThnTlVnWDZTajZiLURnYm9mZ2k1VUVUd1dFZzdr0gHMAUFVX3lxTE81M1A0TUJUVTd0aVk4ekFoWC1MVURscjN2WDFOaFRBRUlRcWlNOFUyOTBtMXJmNEJTUE5KY0NiZDU5VS1mV2JPX1ZWSkxoRzByeTVVUVlTdjc5di1rUkQ0THZkZU1kemlLajBSS3hPZWJtdDBOc2ozbDZld0tLTXVJbjQ0Y2x5Q0Jrak12UzVNWE9IVERqRS1JaFdUVVhvUFhYYm9yV00zQUJBeW5qUzhwN2Mya21CSUdXeEJjNzVCalhMeFFIVEpQb3NkZQ?oc=5",
+          "date": "Sat, 19 Dec 2026 18:03:58 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "President Condemns Enemies’ Crimes, Its Attempts to Blame Iran for Insecurity - "
+        },
+        {
+          "title": "Top clerical body urges prosecution of those seeking to curb Khamenei's powers - Iran International",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zbk1IR1RsaGNrSjZhbFVpS0ZJSWM4VFhOMzBLamREYS1YQW9JaGtoNzdLVHA0b29EeVdDUlo5OGpON1RNRF9Mc3lxd2VMc3BkM1E?oc=5",
+          "date": "Sat, 19 Dec 2026 20:12:00 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Top clerical body urges prosecution of those seeking to curb Khamenei's powers -"
+        },
+        {
+          "title": "Iran’s Nuclear Deterrence: A Sign of Strength or Decline? - RealClearWorld",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXVkR3oxUVZ4SXNCYVNXcWxXOFNSZlFySVhNc01Gb1k4V2RvMFZVbl91M2VmM3ZvcEtYQkJoOE1OcmtScnpWeGkxSDJMcGRHMHh0TXJFVW1mV0NNekNEQ3Z5WTZhUkpaWVRNWHYxd1VWUVZTTGU5amJYVTF0c3oyRHJYeVZOSnpKMjlMLVV6TVY0Z0ZteDFoVU56dlpqcGdSV195MWJFMnlRMFgzT2xsa29vUV9ON1JXVmc?oc=5",
+          "date": "Sat, 19 Dec 2026 13:40:58 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Iran’s Nuclear Deterrence: A Sign of Strength or Decline? - RealClearWorld"
+        },
+        {
+          "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says - CNBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
+          "date": "Sat, 19 Dec 2026 12:20:21 GMT",
+          "source_country": "IR",
+          "country": "IR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IR",
+          "llm_subject": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says - CNB"
         },
         {
           "title": "Iran’s Security Reforms: A Wartime Measure or Permanent Redistribution of Power? - Arab Center Washington DC",
@@ -2863,10 +3013,10 @@ window.WTI_DATA = {
           "llm_subject": "Iran’s Security Reforms: A Wartime Measure or Permanent Redistribution of Power?"
         },
         {
-          "title": "U.S. blockade on Iran is straining the Navy, sources say - NBC News",
+          "title": "Democrats’ First 100 Days: Medicaid, Iran and Tariffs - La Voce di New York",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
-          "date": "Sat, 19 Dec 2026 14:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEs1MWR1SFJuR0s1QmROSEs1M0lIUjNDVF9vWHpsazg1S3YzVDZ2VmRHQ1QzbEtQcVEtc3pDT0FMOEdwT2dxZXE1QzE4WFBsMTFGdVpramk4NGNTMFZnTDRmd1lvWFJuUHFjWDQ0UXhBUGV1RGgzOWZ3TEtnc3JlSk9PelZWYUpJbTR0dnY3YThnS1ZFd2lqRm9BVVBlMzRBU0syZE1XSVg?oc=5",
+          "date": "Sat, 19 Dec 2026 19:37:29 GMT",
           "source_country": "IR",
           "country": "IR",
           "category": "neutral",
@@ -2875,157 +3025,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IR",
-          "llm_subject": "U.S. blockade on Iran is straining the Navy, sources say - NBC News"
-        },
-        {
-          "title": "Iran’s Nuclear Dilemma - Middle East Council on Global Affairs",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZNEFhYXNpYlJfcURYR2NtdXNvMWd0VURaLTRFRGwzYVlQTTlRUERoS3E4QTNiSW45SWlwQnA1dkJ0RGxfUUpsUGo4UC0zY1dnQVNybkEycm1xbmdGVU9GclNkTEJ5Zw?oc=5",
-          "date": "Fri, 18 Dec 2026 23:28:20 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Iran’s Nuclear Dilemma - Middle East Council on Global Affairs"
-        },
-        {
-          "title": "Iran deadlock, Gaza & shipping security: eight nations meet to tackle regional security - Al Arabiya English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcm5odl8ya3BOWmh1dzRRdkNUVHBqRk1ISVBDWjhtZFM2Q212UFJrX1pXNDhKZGVxOTZNUnNDMFNxS2VhRWpFVU5EUzQxVEtNTWYzZXFhcGJ1RXFnZlQ3TDZoNFJwSnhJTllsMXU4TXhmZ2tNb0VFd3Z3S2hpQnNSb0tQNTk4a0VlbXJtMnVLbFdVelhhRXNBZGpaSWVTLVI2WWtKb0ZPUFJIc3ZNNjY3RWRudlR4ZGgzMGhjMmdMNXNBUmozXzl3LVk2ZEI5elViVTV0SFM5WFhLN1hMM1FR0gHkAUFVX3lxTFA1QXQ3alR1T0xfaVp3eERNSFdiR082X0cwRlZ6SkNMRUtEVUtENDFadFpDMWpuc2hUR0NFOXFyRVdOMWNfaTdOb3pOdl9ubC1laGZWTnF5MEo2RnlUNFVBcVlIT2QwTWpLU1oxektJVHlqdk1haVBNTVNoeDZOdzFETGlESDhMYkdqLXd5eERGX2h1UFBwNE95NXVJNGVxZEpGWGNVOGdsSEhMcXlKa2YxVURiUUFJWURsbE8wYk1OMVQ4ckZBLVV2MUppQzl2RkJ3ZTRrTEhxbWFXR2tNZ3ZUQmtLMg?oc=5",
-          "date": "Sat, 19 Dec 2026 07:59:00 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Iran deadlock, Gaza & shipping security: eight nations meet to tackle regional s"
-        },
-        {
-          "title": "War on Iran has undermined US allies' security in West Asia - Mehr News Agency",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczA5WGVhLUk0bVBJdjBkcWtUbTBFQUpiXzBVZ2hoSm9nS0pKMEs0NWZRYWxKcTkwTkhsRnhJT0FDZzZVdWVSb01jOEptTnprUEdJb1lYMEpSMDQ5Rk8zNzI3ZGZMZXJXRVhoTXJPeXRlUk96eEExLWg0R0o4b0haSFJPelVKVUxjYjQ4SEZlZ1VCMDVCdkZZS3h3?oc=5",
-          "date": "Sat, 19 Dec 2026 12:14:00 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "War on Iran has undermined US allies' security in West Asia - Mehr News Agency"
-        },
-        {
-          "title": "Trump: NDAA needed to ‘finish the job’ in Iran - The Hill",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUJIWmgzZ2dVQ3JKalExRWJVb24wUjhFZEQtbXRCS0hhRDc3TkYzSWhzb2lxbThWem04MnFiWkZ1Y3h6VF9lUXc4NHVOakItblhLRTFDREx1VDJZeU96RWFGbUhWQzZxRVVfOEtZOXpuVjI3Vk5WXy1rVUdRSFFOY2JrRUh0d1cxSGlPNmtfcE45NXJ3RUFTVVhaY0hNTDRQQk9odDRoeVppNlY1VVE40gG0AUFVX3lxTFBuUlFlMjlVdmMycHkzSHZvNXY2SGJocW1SdGlzRW9IS0NsRHpjWGdBcmFVX0pUOU8zMDJCYzlURVN1cmFGdGNoWWcwbmJfeWRMcV9hdExSdXgyNF90Zmp6NzIzZmlMSnZWY3dYTmpER09wRXVDV1o5c2tRSkpsYUFNQkw3ME8zUVVlTWJNZTcyMXktVWowRlpwTVdNVW03djJZbDMwMlhWNk4wcWNCTGhrc2tzdQ?oc=5",
-          "date": "Sat, 19 Dec 2026 01:45:00 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Trump: NDAA needed to ‘finish the job’ in Iran - The Hill"
-        },
-        {
-          "title": "US National Security and Antisemitism, Issue 3 | Iran’s Cyberattacks, Tehran’s Campaign Against Bahrain, Iran’s Religious Diplomacy in Bosnia and Herzegovina, and the Campaign Against Pax Silica - Hudson Institute",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcVFVYTBjM3NNdGs4dzJYcDRIUXB4a1U5OGpEZ0p5Vkx2NUJfUm5MaklxMFp5d3hlS0ZOalRUSHZTcHdoN2l5MEl1ZElLS3BMM25UUWdXREFmY182Rzl6Q2RiUVloS0JieG5SQ0ljcC03NTlINU53eVRiTjdTS2N4RE9oenN6YXMxclhQZVZtdjBldnpBam5ITUtsU0RLX2pOTGFjZElLLUhuekFyLU1ocXRZa2h6YlFOWm1XY08yYXo0cTU0bzNITWV3SnVLM2Y5UG9semJUVFhZUkdRWjNxbVJWQVRzbGFjZjJxS3pPOFhMVGRZRjZkQ241cEExVkhLUVE?oc=5",
-          "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "US National Security and Antisemitism, Issue 3 | Iran’s Cyberattacks, Tehran’s C"
-        },
-        {
-          "title": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn - Iran International",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWTV6d0pIS0ZSVnhnclpOaFVyejh2Mm5oTE9wSHhZNVVRamExU2ZiUWtKUXA2Smp5ejlkVXp2dTFuTzhGaVRSeHRteExhZnp0Y2c?oc=5",
-          "date": "Sat, 19 Dec 2026 04:33:17 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn - Iran "
-        },
-        {
-          "title": "Gen. James Jones Rejects Monarchist Claims, Urges U.S. to Back Iran Resistance and Human Rights - National Council of Resistance of Iran - NCRI",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbTNCZm9NRTN2Z2ZkTkJubHA5T2R6SGE2SEEyNV9SaG9TRG5kWC1hZFRQaTFHQWlBRE9GM2JkcHRvSEhCaWJ3NERzMkhPQWlDWE51X25yeFhSTnR1djV0LTBUS2hUVkFIWWZwRlNEanZYMGtpY3NkRnZuVy0wOE5oWHF0TE5nMnVhYy1VMWptamtlY1V1bFZpcjYtVUpKM0czZXFMa19CME5SSDA3b2lITDAyNE9mMm1lTlhONUp1UDk1dUxPTi1PWUZ2NFFIVTV2YlRQS0tUZXlCZw?oc=5",
-          "date": "Fri, 18 Dec 2026 18:18:46 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Gen. James Jones Rejects Monarchist Claims, Urges U.S. to Back Iran Resistance a"
-        },
-        {
-          "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
-          "date": "Thu, 17 Dec 2026 18:40:11 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Iran hits at least eight oil tankers in a day, sources say - Reuters"
-        },
-        {
-          "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-          "date": "Fri, 18 Dec 2026 00:04:00 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Eight nations call for end to attacks on commercial shipping after talks in Berl"
-        },
-        {
-          "title": "Iraqi militia leader vows to defend Tehran amid Baghdad’s push to disarm factions - Iran International",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RVkt6OTBoY1pFcWNaMlpsdm5BdUZyM3Q1akhtSFBLUkF2QkdseTAzazdSYUNoTENUeDZHTWh1U3BOTTRCbTRCSGRDeGVHSm8wZWc?oc=5",
-          "date": "Fri, 18 Dec 2026 23:43:29 GMT",
-          "source_country": "IR",
-          "country": "IR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IR",
-          "llm_subject": "Iraqi militia leader vows to defend Tehran amid Baghdad’s push to disarm faction"
+          "llm_subject": "Democrats’ First 100 Days: Medicaid, Iran and Tariffs - La Voce di New York"
         }
       ]
     },
@@ -4407,15 +4407,15 @@ window.WTI_DATA = {
     },
     "SO": {
       "name": "Somalia",
-      "index": 5.55,
-      "raw_score": 2.93,
+      "index": 4.78,
+      "raw_score": 2.27,
       "status": "ELEVATED",
       "events": [
         {
-          "title": "Somalia: MPs push bill for 40% post-office pay - Garowe Online",
+          "title": "Somalia Among First to Get UN Climate Loss and Damage Funds - Garowe Online",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzMzRjM3Qm12dzJudG9XSEtHY0RzS2NTX2piUWx4U0g1N3hWcHllSlBaWnpSdnVkdExDdEF4MmpBempLNjRMaWZYb21LT1IzdDk3M1Z3ZE84V25kd2NBNHNWVWtDZnRwWURKZzg1UWxyVFkzVDhsZG90RXd5YjFCRW5lVmJKUld5S2Vsck11OGJnWnE0MnFCcmNZYlRVbFk?oc=5",
-          "date": "Sat, 19 Dec 2026 11:08:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnh5SmVwVUZVVnBwa01kRkhFWFZQZnBmSmMtdnRvUGRSYWJ1dXcxS3VKaVFqTjBkNE4xMjBsckZYOE1RMmcxX3JVSGxmWlNKQzFqZjdNRFRiNTFoMGt3THNBRmRUUEtqTnNLVUxJbEdjQ3htQ19qSGVONXZmekpVRlFDT21CTEhBdVhiUWFKVVdrUkc4UldJclVJNUFHdFNsWmVDWU5WWG50TFpEQTI5dERoUFFTcE9lOGM0?oc=5",
+          "date": "Sat, 19 Dec 2026 20:27:53 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "neutral",
@@ -4424,28 +4424,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Somalia: MPs push bill for 40% post-office pay - Garowe Online"
+          "llm_subject": "Somalia Among First to Get UN Climate Loss and Damage Funds - Garowe Online"
         },
         {
-          "title": "News: #Somali deputy speaker accuses #Ethiopia, #UAE and #Israel of interference as foreign minister says government shared evidence over Southwest conflict\n\nAddis Abeba — Somalia’s Second Deputy Speaker of the House of the People, Abdullahi Omar Abshirow, has accused the United Arab Emirates (UAE), Israel and Ethiopia of interfering in Somalia, while Foreign Minister Abdisalam Abdi Ali said the federal government had presented evidence to foreign diplomatic representatives concerning the recent conflict in Southwest State.\n\nAbshirow made the accusations on Thursday during a meeting in #Mogadishu with federal lawmakers and traditional elders from #Southwest_State, warning that foreign interference and the growing influence of #al_Shabab threatened Somalia’s security and territorial integrity.\n\nhttps://addisstandard.com/?p=62201 - Facebook",
+          "title": "Checkpoints, Construction Levies, and Zakat: Inside Al-Shabaab's Fiscal Inversion Against Somalia's State - FTL Somalia",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFp3VVZoMTJXNFlZOUFpYXpTN2pjX0tPMlFYc2w4TmZIQWpuZl85YzJzQmVRcUVMMVdyMVZhb0VySFFMT21PV1QzcmZsQ1lqMlVlV0F6NHI1Zm5yYUI1bDktQ2M0ZE1XaDBCSnpwX2VITEhVd1VES2hoMkQxWVVkYmxOc3pzMzQtYnVsTmZvVFFEd2lPcFFvSldyUjEtcC1naHlCc0plMExTVU9KTHJ4ajJISEhyS05EVF8wM1BmTGZEVHJaVHd5SjAxSzFLQ1l5NllFdlU1dXM5VmFKdlpr?oc=5",
-          "date": "Fri, 18 Dec 2026 09:52:29 GMT",
-          "source_country": "SO",
-          "country": "SO",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SO",
-          "llm_subject": "News: #Somali deputy speaker accuses #Ethiopia, #UAE and #Israel of interference"
-        },
-        {
-          "title": "Somalia's $20 Million Loss and Damage Payout: A Milestone, and a Fraction of What Is Needed - FTL Somalia",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVpRQTk2b2dQN1pwbW9wYUVWSEstWmFZbTVoS0w0TmY3eXZnZmcyM0IwZm5KNDEybzlQVTFYTGQxZlZIRDdncnVKbzl4cHhQbjJGSUYxY3JDY3hSZXJhdC1hMnRFeXVrbHJHMGJxeVJHNVdlWFBNcUlUVnBZcXFrZjZ4VWl5SE40YklUUFhmemI2VmR1bDI1R1ZFaWpHbzVjM3N3eEgzaVBZY3VOYXppVw?oc=5",
-          "date": "Fri, 18 Dec 2026 18:13:40 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnlORjE4M1BNVTJwbE9KaDBwMkRhOEdkeXdvbGdkT1B0RXlxLVdaa19GN3ZYQ1UyWjdrNlF1eURaNkMyRmt4bHdWa0dydlhhYU02MDhmNjVidk16SngyeTZfdzJkSDFmTjRKUkZBT0ExOFpjQWo1ZDZNX3Y1U1dUZGJOVzU1M0FZNVhjbExYejgyYlNpN1VlMFNMc0xEdF9Qdjk0Ujk3QmNDZUJnOGtTOFVKVjdXMjBPdWN3X2dZLS1fUQ?oc=5",
+          "date": "Sat, 19 Dec 2026 15:04:54 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "neutral",
@@ -4454,7 +4439,52 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Somalia's $20 Million Loss and Damage Payout: A Milestone, and a Fraction of Wha"
+          "llm_subject": "Checkpoints, Construction Levies, and Zakat: Inside Al-Shabaab's Fiscal Inversio"
+        },
+        {
+          "title": "Somalia: Jubaland Rejects Accusations Against Kenya Intelligence Chief - Garowe Online",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcW5jcVBvX2pwRVA1bGIxLVVzZGcybEFlYUpIQmdKNkM1WVFiY0pDNlZEWERqNzFmdDlIcHBhblFUTEd1aXp4c0R1R1VNbWl2LUQxdnJUQmFiUDZ4V1htNC1ETXNGdEVNUGRxQi1JNEVBY2xERnVWVnQ3ekhQTWFWOTJsS1F2MGthVWF2M25JZzVvNjljazVzM3lNWG5rM2VkZVR1UmhqaGxJRDI3YTktdUpjcE5mbFY1VXNEdGUzY2U?oc=5",
+          "date": "Sat, 19 Dec 2026 18:32:36 GMT",
+          "source_country": "SO",
+          "country": "SO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SO",
+          "llm_subject": "Somalia: Jubaland Rejects Accusations Against Kenya Intelligence Chief - Garowe "
+        },
+        {
+          "title": "Galmudug Lawmakers Pass Two Security Bills, Pledge Oversight Over Implementation - FTL Somalia",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW40Q3p4bmN0U1dINXhOYmtab0JuVWxCdXFNSG9sQjhkNVlJU085dGJsYmZBbXhvbFZiaGNod2pVbFU2Q2x5T1ZiN29fdTh2YjhncUdYOGhDRi1vbWw3c19DNGRRNkgxVzlkWmJGUnV6Z1BIWV9kRjhmVF82ck4xZVlnaDVxUXR5TUdyX3h0UnpHN2RiOUVPZHBienJxSjVoNmp1WHF3?oc=5",
+          "date": "Sat, 19 Dec 2026 21:29:54 GMT",
+          "source_country": "SO",
+          "country": "SO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SO",
+          "llm_subject": "Galmudug Lawmakers Pass Two Security Bills, Pledge Oversight Over Implementation"
+        },
+        {
+          "title": "Somalia moves to connect $13.4 billion mobile money market with banking system - Hiiraan Online",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRllsbkxZNGdVSnhpNlFJQlRpU005Z3l6QVhtc2tLMzNrYU83NDJzS01YWkZIVGZPd213YTRreTkzMlFHb2REcEp6cHp6YkRBbEgtVzFRY1kzazdUWUdySnVLdk5XU1RuMkJtLWdCZFNRZWFiMnpmZzhObGlTVV9GZjFVUzZtUlRacEJacER0SDhBQ2t0SGpLT2dyeGM5N2ZBeGdhSE9JMEdMVFpDbEVfamVyTkpONDlHWkE1R21jVXBCUzFvb2c?oc=5",
+          "date": "Fri, 18 Dec 2026 01:25:05 GMT",
+          "source_country": "SO",
+          "country": "SO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SO",
+          "llm_subject": "Somalia moves to connect $13.4 billion mobile money market with banking system -"
         },
         {
           "title": "Somalia: Bakaal warns Mogadishu of deeper diplomatic isolation - Garowe Online",
@@ -4472,10 +4502,10 @@ window.WTI_DATA = {
           "llm_subject": "Somalia: Bakaal warns Mogadishu of deeper diplomatic isolation - Garowe Online"
         },
         {
-          "title": "Somalia moves to connect $13.4 billion mobile money market with banking system - Hiiraan Online",
+          "title": "Somalia's $20 Million Loss and Damage Payout: A Milestone, and a Fraction of What Is Needed - FTL Somalia",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRllsbkxZNGdVSnhpNlFJQlRpU005Z3l6QVhtc2tLMzNrYU83NDJzS01YWkZIVGZPd213YTRreTkzMlFHb2REcEp6cHp6YkRBbEgtVzFRY1kzazdUWUdySnVLdk5XU1RuMkJtLWdCZFNRZWFiMnpmZzhObGlTVV9GZjFVUzZtUlRacEJacER0SDhBQ2t0SGpLT2dyeGM5N2ZBeGdhSE9JMEdMVFpDbEVfamVyTkpONDlHWkE1R21jVXBCUzFvb2c?oc=5",
-          "date": "Fri, 18 Dec 2026 01:25:05 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVpRQTk2b2dQN1pwbW9wYUVWSEstWmFZbTVoS0w0TmY3eXZnZmcyM0IwZm5KNDEybzlQVTFYTGQxZlZIRDdncnVKbzl4cHhQbjJGSUYxY3JDY3hSZXJhdC1hMnRFeXVrbHJHMGJxeVJHNVdlWFBNcUlUVnBZcXFrZjZ4VWl5SE40YklUUFhmemI2VmR1bDI1R1ZFaWpHbzVjM3N3eEgzaVBZY3VOYXppVw?oc=5",
+          "date": "Fri, 18 Dec 2026 18:13:40 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "neutral",
@@ -4484,7 +4514,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Somalia moves to connect $13.4 billion mobile money market with banking system -"
+          "llm_subject": "Somalia's $20 Million Loss and Damage Payout: A Milestone, and a Fraction of Wha"
         },
         {
           "title": "Breaking News: Mogadishu Prepares Anti-Kenya Protest Targeting Miraa Trade After House Speaker Accuses NIS Chief of Sheltering Al-Shabaab - FTL Somalia",
@@ -4517,25 +4547,10 @@ window.WTI_DATA = {
           "llm_subject": "Somalia Warns of Diverging River Levels and Heat Extremes as Deyr Window Narrows"
         },
         {
-          "title": "Somalia’s security situation - The World from PRX",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8waDRSM05JTGQyQi1TUDBLc3ljZWJYVUZldXYxMFVXM29OWHhGRGlLU2NaWWxjeDdMT3NIYkZQd1ZsUkRQZVRFVDNJMkVudmVCTmxlLURyT1hIQ2tsSExLVVN1REJjMzhULUdwTklndFZJYW9Bc2pz?oc=5",
-          "date": "Fri, 18 Dec 2026 23:19:45 GMT",
-          "source_country": "SO",
-          "country": "SO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SO",
-          "llm_subject": "Somalia’s security situation - The World from PRX"
-        },
-        {
-          "title": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence - CBS News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMkF1THpyX0oxVGUwS3ZTdWdKWE0xVldHSS1aNkdqc1lRY2RJT3pOZU9Ud083RUY3Nl9pdVVUYnhIS1ota2FoSlR4c005OVM0Y0MzUG1TZXRqWG9lbDF0OHByRTFzVDJnUFlfNFdDenJ4dy1tT0FiQXFpUVBSbnhOOXJHSWQyaFlNY19tcmJzWWZNdVFjSVhXLWsyb3AwSE9IYnJuWnNLRVI4Z1dhdDNHUklQSkNWUmpOU0ZpekVjbExKaWZvTUQwSU1BWDJYZWxQaDFweA?oc=5",
-          "date": "Sat, 19 Dec 2026 00:41:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5",
+          "date": "Sat, 19 Dec 2026 21:00:36 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "humanitarian_crisis",
@@ -4544,13 +4559,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Rubio clears way for DHS to deport Somali refugees who don't have permanent resi"
+          "llm_subject": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR"
         },
         {
-          "title": "Rubio determines Somali refugees without permanent residence can be deported - WTOP News",
+          "title": "Trump administration paves way to deport more than 4,000 Somali refugees - The Washington Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0ctVE12aEVxWFJGZXhIWS1DVTJMdmNjQUJQYldnbnBaejBDVWgzRl9ZNnpLbTdMUlF3YllOeUlWQ2F5X3M1Q0xYMzZZa3RoRHFuT0R5U1JoN1dQeFZnbUcyT21uNFdMdlJfSFVncTRqX1VySGNCaV9SRXUzOUZMOV96V2hRQ0Q2VllBdnFlMzlnc0t2MXdQTXpSWHBvM0RlSWRyZEViMkNlZGJSeFhZdHVtekNMSk1GUlRvRkZzQjdOVklSaUhUOGdNcVhKWWdVbDFMYzFFS21TWlpj?oc=5",
-          "date": "Sat, 19 Dec 2026 00:59:31 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdU91Z2o5Q0JueDQ4V1dLYVl1Z3VLbFV4VS16c1VYdC1SMEdidm5NY2Y1UW8yUVoyNE0zSkFOcjlEX1RBak9URzlDbU1kS0FIS3puU3VRejJpd2JVSTg4QjZfQVQweEU4TGZjeFhxWXExMjRZU3FQNDdPX0d6QTdFVE5VZlVSQ2ZJYXN0cHF5UFAtREJzSWt1ckJsWkxKWUswYUF6ZW5xX1p1dzYxTnJ1T182eDFPTFlsODNSVg?oc=5",
+          "date": "Sat, 19 Dec 2026 21:30:40 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "humanitarian_crisis",
@@ -4559,13 +4574,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Rubio determines Somali refugees without permanent residence can be deported - W"
+          "llm_subject": "Trump administration paves way to deport more than 4,000 Somali refugees - The W"
         },
         {
-          "title": "Rubio determines Somali refugees without permanent residence are a national security risk and can be deported - kare11.com",
+          "title": "Somali refugees without permanent residence can be deported, Rubio determines - PBS",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSEVXQjllWWxQa2RiOTRrdldEWE9wOHdJb0RTU0ozWjBzMGJHTHJlV2xkWmtFWWQtdFp0N1BEZi0tZWpVVVR0bmo4Sk5TcWkwZkpDV2ZTOE94eDM2ZW5FeXZybFRVMjhuWmUwcHB6ajNaMW5RWnJEeGwyVWxnREZrN3VBbW9sVm1SUktCTXBfSlRNU1dsSzFaOEFPYkNqTGlVM2JrLTZ5MXFKZGVXZG5qZVliVzA2bENpSk9hc0UwUVZVZHZtOEpwOHRGRnNEeXBVR29nSEtvLUdJZnZCdWhLa1FxaUVLdUVIQzBZQnpHYmZaNDM1N250amF6WjJ3a055YktiM0NScWFMY2NURU9RblNjbEVvWXQ1SGVsS05mSE1hZ2RuejlhQ3lGN2pBRjNEcDNF?oc=5",
-          "date": "Sat, 19 Dec 2026 00:35:09 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSmR3cndKLXY4WG9ZdTV6UDN3RDQyRjl5VUd3N2VSTjNGUlFqYUhSYVdWLVZZVW5KV21lQVVTeldaLVRKOVFtQ3BNOEhnYjdUNktxRmtNTUxFSEpDY3ZqT1VySlEzOFRNNEZ4MVNZUWstX3NPb2h0RVc2SUdaRExNSDJURFlsVXJMMDdGQ3d0NC1heEluSExzdzlVMEVhNUxrNHRKRmJoem1XUEhZai11aHgwSE4?oc=5",
+          "date": "Sat, 19 Dec 2026 00:31:58 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "humanitarian_crisis",
@@ -4574,43 +4589,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Rubio determines Somali refugees without permanent residence are a national secu"
+          "llm_subject": "Somali refugees without permanent residence can be deported, Rubio determines - "
         },
         {
-          "title": "Kenya rebukes Somali parliament speaker over Al-Shabaab claims against spy chief - Somali Guardian",
+          "title": "US says thousands of Somali refugees could be deported - BBC",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0JaYUNRSmtmTkxYblo4TFBwV3BTdm8zNzBPci1tSWtQYk1vQWRhcF9pZXltUEoxQTRZdTVuZHFUeVljc0VqMkdkY3BUaTU1a19MWXBzVHBpWGJFRFlyWG9faUpoQ0UzaFBxQ1pKWU5MdWVqS0FXV0FtZW5uTTdiaDVRblV6T2lxMGdrdnBBTTBFQ0pVeXBOaUo2NTdCam1oclNzNFRBbHdnZw?oc=5",
-          "date": "Sat, 19 Dec 2026 12:38:48 GMT",
-          "source_country": "SO",
-          "country": "SO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SO",
-          "llm_subject": "Kenya rebukes Somali parliament speaker over Al-Shabaab claims against spy chief"
-        },
-        {
-          "title": "Airstrike hits Al-Shabaab meeting in Somalia's Middle Shabelle - Garowe Online",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWnBIMVM2VjB0cThrRUlhYnhjbE5MNTA4SHpHNkRaZndvMkJSakpvSXZRRjI3LS1YVnFXelZlRE4zVm55Z2taQTg0alFvS1VTaUlBd29hTjBYdU45US14dHR3RzVPdnRfTFFtd1ZWNmk2U2E4akpPZGxGdmc5NlVnR00wN3ZSdzhSUF8ycXg5RUg0TzZmYWZtb3RPVDNyOE9UX20zZGl2ODd1MFNrcWFINDAxd19RUQ?oc=5",
-          "date": "Sat, 19 Dec 2026 08:14:39 GMT",
-          "source_country": "SO",
-          "country": "SO",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SO",
-          "llm_subject": "Airstrike hits Al-Shabaab meeting in Somalia's Middle Shabelle - Garowe Online"
-        },
-        {
-          "title": "Rubio clears way to deport thousands of Somali refugees, citing terror threats and welfare fraud - The Economic Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYWx2Ump3UG81TGY3T0c2WDBQTklmLVlyejZFdEF3UEFPWktpN3RwZVFTTnVNTndmSy1NZTZ6cVdXXzBoeEppd1Jlc1paZ016YkJLUkl0M2tsOVQ1VUhnSnJKTC13dmo5c0EwQTIxUmRaSFVoMEotNldGQUlFSUc5Z0t4QzNIa3FxQ0VNc3hHaGFhSnJ5RTFreE9qZGVxVzBOSW0tbi02S3lfSjRxektVNV82QWdkODB5X3dYRGRVZkJjS2NIbDFUdk1uaGxXLUp0aXNJWVVZNTJCVEhOYi1rUDN6VEg1QnZEMzdYSWFWVWl5VzZ1UjlRLTJYcmMtLUhsTTRMb0VKbEstYzTSAZACQVVfeXFMTVNjNXFfSEhYWUg3cHpCaXZYX2ExMlIwQ0NDSFViZU5VVmtZWVB0aFVlLUtySnQ2UW9nM2NDYjNoMm1QTnFGUldQMl9FVUFhS3UzeVRRd0RSVUdYeFN6SGRGN2ZCVzJlR0p6VExCVC1aSklDMTdDY0toZE1kcXJqS0ZxLXVlRy1mZnd5Tjhld3ZJR0ZrdVRHU1poY3hwLUdwQkFiZ21LVW9oWDhVZWRVN1ptUF9wOTRFa3pUdFNVX2U5TnVDb0RlRmpiN05wTV9yMGVKZ3pSMGZJWWZydHg2MDF0TDJFcVdtQ3NGdW8yeER6c21iNkZPS1d2WTlxZmJ1UkdobXZWYnBBZnZleVl3Ymg?oc=5",
-          "date": "Sat, 19 Dec 2026 04:53:37 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1ekpkQVNIZG5TS292NXNwbEhDX0ZnWmx1VEhNRmU0WlhQUXZvd2F4eG5lZWVSWk04MTZRR19vVXJXUHJrY1VxV085UDdSbXM3cFprNlVoZnBSM00?oc=5",
+          "date": "Sat, 19 Dec 2026 07:27:23 GMT",
           "source_country": "SO",
           "country": "SO",
           "category": "humanitarian_crisis",
@@ -4619,22 +4604,37 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Rubio clears way to deport thousands of Somali refugees, citing terror threats a"
+          "llm_subject": "US says thousands of Somali refugees could be deported - BBC"
         },
         {
-          "title": "Daily sniper fire heard at UK camp in Somalia's Baidoa - Garowe Online",
+          "title": "'BYE-BYE': White House says Rubio clears path for deporting thousands of Somali refugees - KOKH",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcFBkS3plTmZXdEZuaHgxNlVsNjFUeGNPN21fN0FhRGtsYXBCcVZuZEY4UlZ4V1I3dVB4XzZzTEdkSmRsdWV4eTFoSm9ocHBaaHBnVDJYUEx0blFNY2dmY1dfWnRta1o3MkhVOFdTZ3BrelBNWTJBT2VIQnBFZkpJci1YTjJrVFFSOGJRaVFQMUg2b2h4VGx3UEtqX0NsTXZZTm1zeVFyRU9GUkk?oc=5",
-          "date": "Sat, 19 Dec 2026 09:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOYkE0NU8xeFdQVTV3R09paDBRUE1KOHpZTVYwODQ0b3czX3ZUSWtyWEJCV2RubUZuY2JRaC1lMFJvMjZOX0NBTGlSTzVka2RQYzJ5NWo5UldMcmxJeTkxa2RUSVRzNmRoUF9hSFNES3FVdHRZRzBFZl90Nm9MbmFLTjI3SHJ4SzB2MHk3bWJ2U3A0dGc3QjFIY2I0SzNiZUItdGF2MWRMYm13M2dhN09ZWVNDc2UwYjhtTHVLSHk3ZU1xQ3pXejFaRVY5V2ZldmV3dDNPRUtldGtINEtORHdqa0RMQTlZQlQweTExd3J3S3lrX1lJVEpZQ0Z1V2gyZE5aMkZKR19BMGFnLVZNLTNHT0R0MnNiR1NCYjVENGFqdEc0ZlBDX1B5MnpHRmY3NHllUG5ucldJYjhaSUhwQ2Jwd3djblpUUQ?oc=5",
+          "date": "Sat, 19 Dec 2026 22:13:23 GMT",
           "source_country": "SO",
           "country": "SO",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "humanitarian_crisis",
+          "weight": 3.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SO",
-          "llm_subject": "Daily sniper fire heard at UK camp in Somalia's Baidoa - Garowe Online"
+          "llm_subject": "'BYE-BYE': White House says Rubio clears path for deporting thousands of Somali "
+        },
+        {
+          "title": "Trump administration clears way to begin deporting thousands of Somali refugees - CNN",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXFhX1pZcFljYXB5RzFhQi1DWWRRZzEzZEo1RVU4Y0xvanlQcjlJelV5d0RZeHBFNloyam0yYXRFaGg1d1paZzROTGhQVjljU01zb1ZfV0RoOEdpdjQ3aE1OWWNzQ21QUWdZdlhKOGVnNFlPdXMyemh5MUhUNy05bDlnLXBPM2dfNjIw?oc=5",
+          "date": "Sat, 19 Dec 2026 01:14:00 GMT",
+          "source_country": "SO",
+          "country": "SO",
+          "category": "humanitarian_crisis",
+          "weight": 3.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SO",
+          "llm_subject": "Trump administration clears way to begin deporting thousands of Somali refugees "
         }
       ]
     },
@@ -6078,15 +6078,15 @@ window.WTI_DATA = {
     },
     "EG": {
       "name": "Egypt",
-      "index": 3.03,
-      "raw_score": 1.07,
-      "status": "STABLE",
+      "index": 4.25,
+      "raw_score": 1.87,
+      "status": "ELEVATED",
       "events": [
         {
-          "title": "Araqchi Discusses Regional Developments with Egyptian, German FMs - Tasnim",
+          "title": "Egypt proposes European-style Middle East security bloc - The New Arab",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWENzY0lIcWRTcWhXcGQ5emNTQVpjQXRuX0ZZSmRRUFdSMjRRY2pDREdLdk1XNUJfUU9Ec1FTM1lubUVGX1RHbjZJZHdkWTEydHRMa0VKanFCT2E3ekJVSzRackhRaTZkbUdXeUt3TjlsOWtRQ0Uwd2ZKc0wxbW54Mmo3cVY4OHBUREd5NnpCYWRaektrRG5wdFJmaGl2aHlYZ2VWeFlReGNhX0Z5cHMzdXRkbGJnRGxa0gG-AUFVX3lxTE9yV05WOTZUX0dnWV82UHdhYVQ1ZWs3YmRpNklNc3l6WWoxUnAtYXJLZkhqQ2xscVVCU3F3UEZBUjNGelhfaWhYZHFIQTRodHlwTHR2WG02S1hPMWVOV2l3eUxKNC0tbW5laFd0eDdUbHo2R1hDQ3FvdHJSdVU2cFVBVHZQblBkY1NqR3VyRGc2ZVM2VE5MOENPUlZxV05iei1RNjV3T1d1SEJjazNrZzhRbHByRUE0dVNGeWw1cGc?oc=5",
-          "date": "Sat, 19 Dec 2026 07:51:50 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONUUxWUhSQTVNVmFGTG0wX1NJcWZKLWF2NEZuQ2ZjREJIVUtqMHUwTXR6d1BQb1g4bFRWMDJNYWNzOElHRERHcUxLZ2pHQjBRblRGenA2OFRJTUdxX28yUnVKa2RYQjVVMFF1N1Rvam1rMHM1emlVX3h5NFpkdlRjYkNJTXRpQktXUGphMNIBkgFBVV95cUxPN3htNUNseklmczI4MDk1RGt5c2pCNFRqZF83YW0wV3BWdWdicHgtdUhBdzNsRmhOZnkwaXhyUnZnNmk2NjhoTVRpaF83TVhySGg2cE0wWUFsVmFNQ29qVDY3elJ3b1huVkJIVnBKX2hpTjBVdmpCMERPNm1wVnY2d3BPdXJmSlJzSy1Tc2FSRkRudw?oc=5",
+          "date": "Sat, 19 Dec 2026 17:47:09 GMT",
           "source_country": "EG",
           "country": "EG",
           "category": "neutral",
@@ -6095,7 +6095,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "Araqchi Discusses Regional Developments with Egyptian, German FMs - Tasnim"
+          "llm_subject": "Egypt proposes European-style Middle East security bloc - The New Arab"
         },
         {
           "title": "Where Egypt, China and the Global South Stand After the G20 Summit - Modern Diplomacy",
@@ -6113,10 +6113,10 @@ window.WTI_DATA = {
           "llm_subject": "Where Egypt, China and the Global South Stand After the G20 Summit - Modern Dipl"
         },
         {
-          "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force - GV Wire",
+          "title": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt - Daily News Egypt",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0VpUXRBdHA5UHE4X25lRUczTl9LWmtEVzdBUDZEbFZQdFJIS1l3ZnNtbVVWMGR2VjBhd19jNGVfOWtfQXVyTmdoUW1ucFpoTHF1WHhSUWNGb2lHVlRyNzlSNGZlbC01M1NxTHA5SWNoY3dyV1J5Yk1uU2JRbnNMbTBNMUNqaDRhN01hTlNMVVBKUHIybmtON2U3Y1Fsd3pXS09DZ1Rn?oc=5",
-          "date": "Thu, 17 Dec 2026 17:06:06 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR09SOXN5NW8xeGh4SnlFcl9vQ3lIT2JCdnlHV2JMb05pd3padFZLT1Exc28zbGxjbnVwQTNha0dwMGQ1TUVPVzhZdW1iZ29KLTVuNHNPNURFUkN0bVhPTDBUaVJtV2JVb0dvYVJVdnpXNzN0Q0o4Wlh6UTgtZnRiTi1PdHBSNmVpV0dTa3JmY2RsZWREbG1Kdno3ME0ta3pmX21nTmoxMlhxNDhBWDZXSzJjSQ?oc=5",
+          "date": "Sat, 19 Dec 2026 16:04:28 GMT",
           "source_country": "EG",
           "country": "EG",
           "category": "neutral",
@@ -6125,22 +6125,67 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force - GV W"
+          "llm_subject": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt -"
         },
         {
-          "title": "What are Egypt's red lines in the Sudan war? - Tomorrow's Affairs",
+          "title": "Egypt, R4, E4 partners welcome multilateral defensive initiatives to safeguard maritime security in Red Sea, Arabian Gulf - Egypt Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZmJ4OEcxZ3FYRzdfZXFMckhrYzB6TVQwSFNRbVpzclZjbklKVV9JdVl6QTVpTjdvZ2M3NTVreUpveXcyRDVSNTBIX3BXVlVISFBxa21fWUFjdldOR25XMUVLbXV5dmpqYWdXRExvNk9aakdNUHpiUmxVU2c?oc=5",
-          "date": "Fri, 18 Dec 2026 15:18:26 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVVpYmFtNXVLYUxoRkdVQUtlSHFWeExmMGl2eTB6VEd1UlJSUFhKMWVVLUFsY3VMWllkNE9obEJ0TzVXb1NtREpoSFlxbVkxczVRTklGdUJ2cGpzb0NXb3VwLTVNaGQtRXpYTkl1U2lOV25fV0FqZHRkTW50UEhJR3dKLTE0Y3FlZHQ1SFZ6MDhQNGIzcG01MUM5dUJzdDBtSVlMR0VEUkxfQ2NWMUtqTkFlNmpmNFhHN1ZEbw?oc=5",
+          "date": "Fri, 18 Dec 2026 07:29:00 GMT",
           "source_country": "EG",
           "country": "EG",
-          "category": "military_conflict",
-          "weight": 8.0,
+          "category": "neutral",
+          "weight": 0.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "What are Egypt's red lines in the Sudan war? - Tomorrow's Affairs"
+          "llm_subject": "Egypt, R4, E4 partners welcome multilateral defensive initiatives to safeguard m"
+        },
+        {
+          "title": "Egypt condemns attack on Saudi power facility in Jazan - Egyptian Gazette",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFhzN0VuM2FPNWRKRUlfbVk2YzVwaHJ3Ylo0Z3dzQTROVWlQV1UzVnpteWtmYXZhLTV5dmhYbTh1c0p6bFgyMDhvQWtOUWFMSDhLQ0EtRnpYeHpzR1o3aktjQ2p1M3I3ZVNwTVNJc1QxbVB6cWk5MUVxMXRvb0NnVVNXUjNSSE92X2t3dXVXblh5bjVv?oc=5",
+          "date": "Sat, 19 Dec 2026 13:25:20 GMT",
+          "source_country": "EG",
+          "country": "EG",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "EG",
+          "llm_subject": "Egypt condemns attack on Saudi power facility in Jazan - Egyptian Gazette"
+        },
+        {
+          "title": "Egypt and Board of Peace agree to train new Gaza police - Egypt Independent",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDNDUXhEb09qamRVSlpDWlViZEhzaGU5UWxYOVJka2dSM1VWaEF1MjFwMGJhcHUwUHNtVS10TUhEVl83MWNGVUE2OXRPd3lJT2hMejBPSjlSSUNKTnZoQ1J2MXBCbUJ1SVQzUWtkOV9TQWxzWWdObDdMcy1sVWpIQnQ4cmxTS1BJSEJfdTFGTmw4UWM?oc=5",
+          "date": "Fri, 18 Dec 2026 05:02:12 GMT",
+          "source_country": "EG",
+          "country": "EG",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "EG",
+          "llm_subject": "Egypt and Board of Peace agree to train new Gaza police - Egypt Independent"
+        },
+        {
+          "title": "Who Will Police Gaza? Egypt to Train Israeli-Vetted Force under Trump Plan - Palestine Chronicle",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzNPbk5FRmZQUHNnbV9wZ2cwQ25WUWQzOWhNVWdNclA5Njh4dDNlS3NFUWZQQ0ZSOW9GeWNxdDVHRnRXLW15aF9ndGZ2MlJyLXR2VkNWeVV5Tll5THhWdENBeVVBNWpaSno2N0Y2LUVGVDVDVHZkTk96bWhqV2xUWUFseWtCTHFqSlhTUFFFZGRCRF94OHBfS0RtZG1MS3pkWmJPaDB5QU5Kbm80aWc?oc=5",
+          "date": "Fri, 18 Dec 2026 08:11:48 GMT",
+          "source_country": "EG",
+          "country": "EG",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "EG",
+          "llm_subject": "Who Will Police Gaza? Egypt to Train Israeli-Vetted Force under Trump Plan - Pal"
         },
         {
           "title": "From screens to networks of influence: How is Egypt countering the media of the terrorist Muslim Brotherhood in the battle for national security? - صوت الإمارات",
@@ -6158,10 +6203,25 @@ window.WTI_DATA = {
           "llm_subject": "From screens to networks of influence: How is Egypt countering the media of the "
         },
         {
-          "title": "Egypt to Train Gaza's New Police Under Trump's Board of Peace - Yahoo",
+          "title": "Egypt Condemns Attack on Electrical Load Distribution Station in Jazan Region - وكالة الأنباء السعودية",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVFNWmxTX1NqcFY0VjU2QmJoaS1mUWl1eE11M05rU2RZRU5NcmlwZ3o0ZnBlVW9YZUMyUUE4MWp6UlNNMlJlVlBVTElYVWt4anhURVU0Tnk0dEd5UE9rSjViYjJLSFhRNHNhaXM4ZnFPWURVeTNsNllrQ2hHSjNuSjFJOXdtaFhvVDNXOFlNVHI?oc=5",
-          "date": "Thu, 17 Dec 2026 21:21:55 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBva0IzUDFILXVVSExtSC1mN3U1d0EwdnprblZMZ2sxZ2pRM2loVUJPaVI4TF9Edmo5NC1IUklMM1V0WFhjamE2ZUZn?oc=5",
+          "date": "Sat, 19 Dec 2026 14:39:19 GMT",
+          "source_country": "EG",
+          "country": "EG",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "EG",
+          "llm_subject": "Egypt Condemns Attack on Electrical Load Distribution Station in Jazan Region - "
+        },
+        {
+          "title": "Egypt to train new Palestinian police for Gaza under peace deal - Egyptian Gazette",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG9oNzZYak0yVFdDbHNPTWxGYks0Q01EVjdaZGNLZVpJTGFiYWJaT2JjOGdoaUg5dV9NV1E3RFFXdkZMZVlwRlMyc3hDRHlpTTVMcU05TUFKZXZFeFRQal9DQndaU2V3dGpjMTZQbENReWhjbG1YVVpBbjR3M3puSXBMMGk2X0pCRmJsblZvZzhrS2s5ai1hUi1DbHIwOGZj?oc=5",
+          "date": "Sat, 19 Dec 2026 15:22:28 GMT",
           "source_country": "EG",
           "country": "EG",
           "category": "neutral",
@@ -6170,13 +6230,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "Egypt to Train Gaza's New Police Under Trump's Board of Peace - Yahoo"
+          "llm_subject": "Egypt to train new Palestinian police for Gaza under peace deal - Egyptian Gazet"
         },
         {
-          "title": "Book Review| On days of political change - Reviews - Books - Ahram Online",
+          "title": "E4-R4 ministers call for de-escalation, maritime security after Berlin talks - Egyptian Gazette",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1VfSjVSLUZXUWFnTU44NWdzMTBQWGtMWU5DRVRfMzY2NXJQVW9fTzR6Wi03djlmak5WWnZUVWRsRDdpdGRZVi15X1pwdlQ2SnpLMUxLZWdwU21TM1VIVy05a1pCMG1Ra2FzVmxwMy1ZTlU4Z0YxNmM1ZFI2Y3pDZlU5bDZoMEpXSGtyMDNiWG8zajMtdno0Sjd5dmtsUHdIWkhoSjluZlJCUEFXUnI4Tl9XdUdaQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 16:31:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOU1nc1d4V3JuWGkwS2hfZ0Q3RjhJWnREd1pELWwxTHktc3FFWk81RkhoUWZ3WXJkZFl4d2paZURtbE1GNmw4ZGtBS05uN0JTRHM3RWVESkVkSDdFbG1iTGdJMDR1Z1JrVnVwZEd1LVlVTUFtUG16Y0g4Qy1hR2xnc1ppY2VaeWl1NUU1QVRDRGtRRHdNdHA0dDVnLTM3Ni1YQlVzV3JxWWxCT0VNXy16Mw?oc=5",
+          "date": "Fri, 18 Dec 2026 17:48:21 GMT",
           "source_country": "EG",
           "country": "EG",
           "category": "neutral",
@@ -6185,13 +6245,43 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "Book Review| On days of political change - Reviews - Books - Ahram Online"
+          "llm_subject": "E4-R4 ministers call for de-escalation, maritime security after Berlin talks - E"
         },
         {
-          "title": "Egypt to help train Gaza police: Board of Peace - PressReader",
+          "title": "Egypt condemns attack on Saudi power distribution station in Jazan - Egypt Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnRMR3hzZm15V1NSVFVwdHU4NS1ha2l0VVlmQlJtZHdwT29DQW9IMWhSMTNnRDdUUlNncW5NMm9tYkZOZF9ndFdjWVE3RUhYNFk1aFZ3dUY1dXN4dzVzdzVBZjFPbjB6c09kaHZqdEZZNUd4eWxDYW9KX1l5MlZTMFdXcGY?oc=5",
-          "date": "Fri, 18 Dec 2026 23:02:15 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0NVZGd5dHlFNWVoS3JSWjN2Y2E0LVNOMXVNaERvbHRDcXh0RTJ5MktWMkdnZnRtRElISk4zSHQ2OUpJb2ktdjdfeHR1ek53a0ZtdXlUX3FSQW5SRUZyZWpEcGNQLUlTOFJMYk5EZWpjNTdfOGdacFlMa1I0WjBkaFlYMVVNNnhMMUdmNWROLXFVVWF2X1piS1V6eC1vUUxqVnVNU2lFZ1hSSXphZDlR?oc=5",
+          "date": "Sat, 19 Dec 2026 05:13:00 GMT",
+          "source_country": "EG",
+          "country": "EG",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "EG",
+          "llm_subject": "Egypt condemns attack on Saudi power distribution station in Jazan - Egypt Today"
+        },
+        {
+          "title": "Egypt Condemns Attack On Electrical Station in Saudi Arabia’s Jazan - Sada Elbalad English",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVFwNnR2dUotZ3poMGhiS2hHaVFpS1RMSGh1Q1JhTjRwUW9IUkVmYzc3SzBuV0JDTXpENU9tS01ZZUdNN1RtQXZIQ2pkdExyX2dGTVRMTnlhN3BuT2VyQVppdlBDTFdGVVZXWklQaWJvb2t4OGRDenBqS3lXRHBiTTYwWFQ0LTFwdk00?oc=5",
+          "date": "Sat, 19 Dec 2026 13:47:41 GMT",
+          "source_country": "EG",
+          "country": "EG",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "EG",
+          "llm_subject": "Egypt Condemns Attack On Electrical Station in Saudi Arabia’s Jazan - Sada Elbal"
+        },
+        {
+          "title": "FAO chief praises Egypt’s role in food security - Egyptian Gazette",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTXNnZzdGM1lONUJvY0swVEFoNE1IZUVJaDhlVVRQTW5laGJHLUowdlVHcktJN1Mya2R1UFFOc0pUVi1vaTFsZHJQT2tVZTcyOTNkWmFZNjU5LWpqaklrczhVU3UxbnZXakVVa0RqMV9uWmdYNGZsc0E5eHRBcE1rNlRpMWZsZTk3QXc?oc=5",
+          "date": "Fri, 18 Dec 2026 10:44:50 GMT",
           "source_country": "EG",
           "country": "EG",
           "category": "neutral",
@@ -6200,13 +6290,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "Egypt to help train Gaza police: Board of Peace - PressReader"
+          "llm_subject": "FAO chief praises Egypt’s role in food security - Egyptian Gazette"
         },
         {
-          "title": "New Israeli gov't should implement President Trump Gaza ceasefire plan: Egypt FM at R4 meeting in Berlin - Ahram Online",
+          "title": "Egypt to train Gaza police as Kushner cites 300,000 applicants - Türkiye Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0Q25TdWN2RldzR0k0SzdCZVNmMF80XzhIMTI2UU56dm1scS03YlZCbkU5dkNnRVFORWVuWG1HYVFHLVJnWkdnY1RoM0hhTC1ZcG4zdXpSdUU?oc=5",
-          "date": "Fri, 18 Dec 2026 15:57:51 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXFvWkxkLXJhSnBWVmc0WjlkODJSejVsd3pPR1Rtd3czcmxLOGdDcl8wUEtncEJ3TDVuRmtvZGU5T2Utd1lOUlI4R3lzcHF5RGJXeVdjQWdHeE9PMFdyZnlTWXFsVW8xWEJkaGtsSjdNR3NtTjNyWkJnbmlDc1lsS3dTRG83VExPYkEwU1hmbTRPWnl3RlBtT3oweEpYQURreFkycnBPSEo?oc=5",
+          "date": "Fri, 18 Dec 2026 08:57:46 GMT",
           "source_country": "EG",
           "country": "EG",
           "category": "neutral",
@@ -6215,97 +6305,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "EG",
-          "llm_subject": "New Israeli gov't should implement President Trump Gaza ceasefire plan: Egypt FM"
-        },
-        {
-          "title": "Whose Interests Does Sudan’s War Serve? Egypt’s Strategic Calculations - ENA English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JTmRWWWJCcHhBeVVzUmZBcWdKYlltNHp3cGxvQlQ5Wk9HWV9OVU9udFpZa3NfR19EOHFYazA2MUlFRnVqV3pSanlxUUdwYkhMQnJz?oc=5",
-          "date": "Thu, 17 Dec 2026 19:58:50 GMT",
-          "source_country": "EG",
-          "country": "EG",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "EG",
-          "llm_subject": "Whose Interests Does Sudan’s War Serve? Egypt’s Strategic Calculations - ENA Eng"
-        },
-        {
-          "title": "Egypt, Moldova hold first round of consular consultations - الهيئة العامة للاستعلامات",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcXBvVmRZOFA2N3NWaXd2X2g5SkFENXphZlV3TG1lWW9lSlNXRlNfNXJpTGdLRDNzUVNpRHVCQzBlQWJMWTVTZThsSkt6ZUxQckdmWDlKU2g4Y19RWjRUUFFoTUlmN2NFQzhPb25nalJpS1JHV1JBcE96em5tUmlmSWV6bHdfQlhmdjZSaDNoM2c2R1VDLTJFVFpmNUV2QQ?oc=5",
-          "date": "Fri, 18 Dec 2026 12:09:59 GMT",
-          "source_country": "EG",
-          "country": "EG",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "EG",
-          "llm_subject": "Egypt, Moldova hold first round of consular consultations - الهيئة العامة للاستع"
-        },
-        {
-          "title": "Egypt Undermining Peace Efforts in Sudan, Constraining Army’s Response to Ethiopian Initiative: Sudanese Journalist - ENA English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3UkU2ekZobFhtNFI5YXViRE43b1hoQUJISEtBTHpYRFJHQ3Q5T0p0RTktbWt4dDdRSExGUkgxWVNXSk90STJvdnhteHA2ZUNld2tJ?oc=5",
-          "date": "Fri, 18 Dec 2026 11:02:58 GMT",
-          "source_country": "EG",
-          "country": "EG",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "EG",
-          "llm_subject": "Egypt Undermining Peace Efforts in Sudan, Constraining Army’s Response to Ethiop"
-        },
-        {
-          "title": "Trump’s Peace Board, Egypt Sign Gaza Police Deal - Voice of Nigeria",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qaE9zUlROT3pvdnI4OGpKQ3BMS3VmQU1ycVVxQ2QxVVhod0JOcHY1N3NuSnpUZTV2OGVZQUVkRDBRektUdmMzT2lKZE1IdlFkWlhVMVFfZ21NNWI1amw0RlNWOEl6VHNVYVQ3RmhqN2JQWkNp?oc=5",
-          "date": "Fri, 18 Dec 2026 06:59:50 GMT",
-          "source_country": "EG",
-          "country": "EG",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "EG",
-          "llm_subject": "Trump’s Peace Board, Egypt Sign Gaza Police Deal - Voice of Nigeria"
-        },
-        {
-          "title": "African Development Bank approves $500mn loan to support Egypt’s economic reforms - IntelliNews",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0NmU29wbG81aDBBclBoTVV2T0RzX2NnbHhFT0pKVWJodFd1Vnl4c3hLczd6WDdMSWdlZTc0aWNpVDJkWFNmSGhyUzNPdnRJODhnakxrNEJrUjJaRWQ3bkVULTBnRWh6SHFzdklCaHhpN05kOERrMEI0UzhSZ2ZvVXFtdGJpUElLR0FJNGpJMVQ4SFVrVFF1LXNzcHdONVppQV8zN1Y0VW1qRzNG?oc=5",
-          "date": "Fri, 18 Dec 2026 20:21:40 GMT",
-          "source_country": "EG",
-          "country": "EG",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "EG",
-          "llm_subject": "African Development Bank approves $500mn loan to support Egypt’s economic reform"
-        },
-        {
-          "title": "Egyptian Expat Remittances Yield Growing Economic, Social Benefits - ASHARQ AL-AWSAT English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnpQYzhHZ0sxekRqSWtqdGNfSXpMRy12SzVCTWxfMXp2RmlZU051VUxtN2h5bHdYLXJQUWRWblZkQlEtd3VQY3VReU4wSEE2aWpiSmJYbnlySlYtOTMyZ2tWU1poNWhMNjBpMFRTYlozeEJtNGFLd0RGbXRvN0tTU25VN0N0dGthNXB5aThkYjRFMm8xQnRxMHhHZG5Sc1dLTVZvTEhFTGVla1JHNDhXZw?oc=5",
-          "date": "Fri, 18 Dec 2026 10:03:21 GMT",
-          "source_country": "EG",
-          "country": "EG",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "EG",
-          "llm_subject": "Egyptian Expat Remittances Yield Growing Economic, Social Benefits - ASHARQ AL-A"
+          "llm_subject": "Egypt to train Gaza police as Kushner cites 300,000 applicants - Türkiye Today"
         }
       ]
     },
@@ -9085,15 +9085,15 @@ window.WTI_DATA = {
     },
     "YE": {
       "name": "Yemen",
-      "index": 5.76,
-      "raw_score": 3.13,
+      "index": 5.69,
+      "raw_score": 3.07,
       "status": "ELEVATED",
       "events": [
         {
-          "title": "Today's top news: Security Council, Yemen, Sudan - DPPA",
+          "title": "More than a decade after its military intervention, Saudi Arabia is facing the consequences of its policy in Yemen - Atalayar",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQMWVlemNaSDVDYUNQa0otcEk2VHA5WVY0cS1SU0Rwek4zc1lPWFJPeWZVM0VtS21JMWVYNU82bG5SajBYTzU3bnhIZFdPSXZMYkw1cDR4RGlkeVUtWU9NbXVsV2tMZGRuNFFmMkJKQjJEWHMtRkxtS3VxaTA?oc=5",
-          "date": "Thu, 17 Dec 2026 22:50:58 GMT",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWkVuTzROa2YxLWEyNGdjbTdPVU56S3NVeFljdURqMUJYMWJid1NQSzNrQW9vU0s5VTVmcDV2MWRtMldVNDh6NmlhcWlnRzdxbGItX0UycF8wUEtBbHg5RGRldDJnYUVJN01oaGZQbnZmQl9UMllGMWlzY3NnU1ZuY25JWEJHdlhrRE8zTFJ4WDFJQnAtV3hqSTlpekFPMDVPREI2Y3Rkc0VuRVZfZWhGZGVRbXZabWxEWlJMQ3RrWVBDcGZmZXJKTUtUYjM4cHFpY0VvQUhKbXdQSEZER2VIcFRKanFzbXBXTU5VcHFLME9YbFNPLTNUVkdveC1fdFBaUWhuMA?oc=5",
+          "date": "Sat, 19 Dec 2026 18:43:16 GMT",
           "source_country": "YE",
           "country": "YE",
           "category": "neutral",
@@ -9102,28 +9102,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "YE",
-          "llm_subject": "Today's top news: Security Council, Yemen, Sudan - DPPA"
+          "llm_subject": "More than a decade after its military intervention, Saudi Arabia is facing the c"
         },
         {
-          "title": "Today's top news: Haiti, South America, Yemen, Ukraine - OCHA",
+          "title": "Fighting across Yemen’s Marib as government forces report strikes on Houthis - Modern Ghana",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3dZTkU5YmZ3ZlpuN3puOUloQlRVb2hlN1NhajlCVHQwSVhTa2pUc3l0bFhvSWNoaFJZckpsa00xaTREVEQwYy15THNvS3Q4X21iR3dhWXlLNTlOc21ZMFFvWjV1Q2VjdXpMb0pIY3VnMEI5am9PUjA2MWVRZkpfbFhKOA?oc=5",
-          "date": "Fri, 18 Dec 2026 18:17:23 GMT",
-          "source_country": "YE",
-          "country": "YE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "YE",
-          "llm_subject": "Today's top news: Haiti, South America, Yemen, Ukraine - OCHA"
-        },
-        {
-          "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news - WRAL",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnQxT1ZXbHQ5bjd6WElNazg3c04xWlQ2MHNSWk1zU1VZQmRhY2dPY0lQLS1DYWV4OVlmWUlpdW1qbzd1alF4TVdUTDF3cDRrZTFXbHI4X2tFVk41SlRBTVctSFFOaUttNXhpLXEyNlRRSlMzd1NGNTd2Q0M4U2Z0cUxpQTZJRWZSU2xlVW04REdHZlZtRlUzX2VST1dLTmFESU5OSkUzSnFUOVZ1UG9QV2J3UTlybnlPSm9rcVhReEhjUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 21:55:54 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmTXJaV09OampndHVnb3NDRUNwbG5ieWV1RTNpTzVTNWhqbnhNeDNPdE5kLUJUaVJHM2RtWmMtN1F5WlNHeUoybjFwcFB4amJwUEpkMG5fdkdoQlVSWGtWRHRERFpOOU3SAVxBVV95cUxPMGotLU82UE9TVUxZX3RsUFRDX01Scy1wd29OVFN4SHA4dE01UmpMdG9JSFFqcW84ZFhxYjVUaWNud19hbS16aVNLZUNmdXV4aUw0TXpZdUR3Q2lfdg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:00:00 GMT",
           "source_country": "YE",
           "country": "YE",
           "category": "military_conflict",
@@ -9132,52 +9117,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "YE",
-          "llm_subject": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other"
-        },
-        {
-          "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Japan Today",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNERUQlZKWjVxWU51Y3FWSFRLTGRoV2s5VGNNUWh2RHRLYk1hZHRjcWJIRmdLaEpmLWoxQXl4U0JSanlJQm00Q1FkRUdlaGVoVUM1QThKbDBPaGY3VC1ma1JmS3dtSU5tNWltUC1JdDEtNzBMZDJ4akY0Tl82R20tQThDN0tMaXVmWnJKYkdBOGZUcGlEdUxqZERnYk5CM29JcE56bHctdXFlMHNNY2VxeQ?oc=5",
-          "date": "Fri, 18 Dec 2026 20:10:00 GMT",
-          "source_country": "YE",
-          "country": "YE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "YE",
-          "llm_subject": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Japan "
-        },
-        {
-          "title": "World news today: Houthis claim Saudi strikes, 15 die off Lampedusa - DNE Africa",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rLUl0V01xUy1PcGtoc0hGbUJ5NTNManZncldpb2lCaGNVRjJDWS00T1J1aUkwUEZyaU1uc2p0d2FaU1FGUzJVX29Cb1JEaElfelpILTJVcWNhWmlUbGt2VGFzM3EwUWcycXZqZmRPbEhOa0ZkNGJ3?oc=5",
-          "date": "Fri, 18 Dec 2026 19:31:16 GMT",
-          "source_country": "YE",
-          "country": "YE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "YE",
-          "llm_subject": "World news today: Houthis claim Saudi strikes, 15 die off Lampedusa - DNE Africa"
-        },
-        {
-          "title": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, Democratic Republic of the Congo - OCHA",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHdOWGhIR3N1M0ZVSVhnZi1pSXhTcThkU3dDbUtFQnczWTRnMDRUa09KdXRZRnVLeUNOc3NiWGR0M1ZfVG5TUUo0amp0RnJXQmVDeVdVSjlYRVFsRFpjOEJUT0t4bC1OUUYzX2lkUzVtdFhORWYweG1vQy1ia1BuTXk0b1g1TWlUZDg5RlYyMGpkRHF5U09raUVVaHpjNUE4TkJxZlk4aFlQNHREXzlmU2pJdENGX0FEbFRuUg?oc=5",
-          "date": "Thu, 17 Dec 2026 18:12:21 GMT",
-          "source_country": "YE",
-          "country": "YE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "YE",
-          "llm_subject": "Today's top news: Yemen, Occupied Palestinian Territory, Somalia, South Sudan, D"
+          "llm_subject": "Fighting across Yemen’s Marib as government forces report strikes on Houthis - M"
         },
         {
           "title": "Mideast news: Iran-backed Houthi rebels say airstrike in Yemen kills 2 children | Politics and Government | News - Las Vegas Review-Journal",
@@ -9195,10 +9135,10 @@ window.WTI_DATA = {
           "llm_subject": "Mideast news: Iran-backed Houthi rebels say airstrike in Yemen kills 2 children "
         },
         {
-          "title": "UN Special Envoy for Yemen urges Iran to prevent further escalation amid Houthi conflict - ANI News",
+          "title": "The US bows down to Yemen again · Near East News - Yakın Doğu Haber",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYTB5LUV5MmdHdTZyNFloMlJRbTBueGhnZGR6eER6MUd6aXItcm0zUElaMEZRVjc2eUZhcEtveENuc090Zk84Q0lNNVNBdmE2R3pWY2RZR3AwZFFxcEJySG9lX3FHNjlELUJ0UC1UMXoxUC1OQVZSYjdScEdzN1gyWnM4MXJEdUVIUWxsRmRJclZmd2F4MldlMGt6UDhTczZ0MkRxYk9HRnJweE9laGNNT1lfdWV2S2VZaWdya3QydGVEckUwX1FfU2dPcFhsR0laNDMyaEQ3OHhEVVFfSHVBTk9xVQ?oc=5",
-          "date": "Fri, 18 Dec 2026 05:31:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53dTd4M0t1SWJEN1htQkJCYW95VlQwT2tHWTZUa0J4WE82azR0b2NSaFRleExKUWRoMno0Sm03V091Z0JCUVhwZjhTUHo1V2htTnZyY3hSQUtobTA1ZXdzdnhESzN2VzFkMzFqeUhR?oc=5",
+          "date": "Sat, 19 Dec 2026 11:33:53 GMT",
           "source_country": "YE",
           "country": "YE",
           "category": "neutral",
@@ -9207,7 +9147,97 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "YE",
-          "llm_subject": "UN Special Envoy for Yemen urges Iran to prevent further escalation amid Houthi "
+          "llm_subject": "The US bows down to Yemen again · Near East News - Yakın Doğu Haber"
+        },
+        {
+          "title": "Saudi-led airstrikes hit Yemen's Sanaa, kill at least 7; coalition intercepts drone, missile targeting Riyadh - ANI News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVWxzSDBmNEV3YjVxeml0LXAxT1V5eVZSUEl0SVdyUFo5OGx6WW1yU19FLVRDUEQzU0hmaVRNWldUYTY3a24yaEk1OG4xRUUzTDUyRnZrYXZ0MHNyd3BnbEhORFJjNmdEdDlieUdFMl9hN21DLVZ2aUppMkE2Y0lWc0xYVUtNa2ljWWVnQlQ0TklXQTJoZFlDNUZIZmtrbTJLV2hWcmRoZV9QbmVtRmlBRC1SSXVMNkFmc0c0aXB3UXVhVW9ZMmRWT25pc2lKQ3E0em1XaTR3TEYxQzk2M1BxVkFNeUhWcEpCWW11YUN0WC1fVFlVUnN5b2xR?oc=5",
+          "date": "Sat, 19 Dec 2026 20:41:00 GMT",
+          "source_country": "YE",
+          "country": "YE",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "YE",
+          "llm_subject": "Saudi-led airstrikes hit Yemen's Sanaa, kill at least 7; coalition intercepts dr"
+        },
+        {
+          "title": "Yemen's Houthis threaten Saudi ports following Ras Isa operation - Latest news from Azerbaijan",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSktaRnhiczNHWWlwSFo4X3dueVhkN3VLR1c5cVJqZDhsQ0RWQVdtTGNsZjFaUFUxZkxoTERXU1VybWNWblI2bVVBRGpJRlBSanl4TGRhUXkxUzBHenpWUFVPTmhHRnIyeUdmVi1KRGZ3SnJfWjQ4V3dXcWZXWmFiVFpBT1hDZDQzY3VUYUdn?oc=5",
+          "date": "Sat, 19 Dec 2026 20:14:39 GMT",
+          "source_country": "YE",
+          "country": "YE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "YE",
+          "llm_subject": "Yemen's Houthis threaten Saudi ports following Ras Isa operation - Latest news f"
+        },
+        {
+          "title": "Gov't Spokesperson hails security achievement in dismantling spy cells working for Saudi enemy - وكالة سبأ",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEMllBN3ZHOWJWeURpY2NPVm1oMkdBMlVhOXZzWmVEdWJ1U2V2UEVQOE9DY3JIMWRFSEt0Y1R5S2Y5ZkRIOUVfXzJ1c0RTNW8?oc=5",
+          "date": "Sat, 19 Dec 2026 19:07:32 GMT",
+          "source_country": "YE",
+          "country": "YE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "YE",
+          "llm_subject": "Gov't Spokesperson hails security achievement in dismantling spy cells working f"
+        },
+        {
+          "title": "Spy cell working for Saudi intelligence captured in Yemen · Near East News - Howl.link",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92TXRyUFBuWVFPMzVMMFk4cER2a3NwRXhPV29hX05qWUoyTERXLV9lUUlxNWM0TVhzMXEw?oc=5",
+          "date": "Sat, 19 Dec 2026 14:39:01 GMT",
+          "source_country": "YE",
+          "country": "YE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "YE",
+          "llm_subject": "Spy cell working for Saudi intelligence captured in Yemen · Near East News - How"
+        },
+        {
+          "title": "Yemen urges Security Council to act urgently to end Houthi siege of Taiz, threatening 1.6 million civilians - صحيفة سبق الإلكترونية",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUF9LSWE5YnBicnFBLVZOWUQxYUh1UzB4WkpQMUkxVzNjeWx0QVJZay12aUhlV2JMY0pHSDVUWnl4ZDR5XzU2emFlLXNNV2hpMFhNeUVBdEp5TFEzLWpSLUFQS1JQSE80TnVNcUhUME80Ti1IQ1hwYm1lZlhUTGpDV3lXaUd5ODhQa2hPYnBhU2U4ZWdPQ3V1V1NNTFNvMmtfSmc?oc=5",
+          "date": "Fri, 18 Dec 2026 17:05:26 GMT",
+          "source_country": "YE",
+          "country": "YE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "YE",
+          "llm_subject": "Yemen urges Security Council to act urgently to end Houthi siege of Taiz, threat"
+        },
+        {
+          "title": "Yemen: Aden Coast Guard headquarters repeatedly attacked. - Vietnam.vn",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGVMTHVpeWlGZDN5RTlNSV82aWVXQ0czZXNRekhSdHoyOE1kc3JLZjg2UTNBQlBMaHhueDJxOU96dWpmZ3p1czNxLWMzQ3Z5SVM2MWIwSExZMzVpQkQyaFpOeEM3NG5Zd1VoSHdrRFBSeFdOcnNBbGpBNFZIZHhJWG1BSE5UUm8?oc=5",
+          "date": "Sat, 19 Dec 2026 09:53:33 GMT",
+          "source_country": "YE",
+          "country": "YE",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "YE",
+          "llm_subject": "Yemen: Aden Coast Guard headquarters repeatedly attacked. - Vietnam.vn"
         },
         {
           "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs - Al Jazeera",
@@ -9225,25 +9255,25 @@ window.WTI_DATA = {
           "llm_subject": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs - Al Jaze"
         },
         {
-          "title": "Houthi Escalation Deepens Yemen’s Economic Crisis - ASHARQ AL-AWSAT English",
+          "title": "Yemen strikes 3 power plants in south of Saudi Arabia - Mehr News Agency",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzlaRzhGbjZ5TERTSlNzc1VHMHRDeXdsMEpiQ2xNNTZmX2ZlVUdLeXlGM05lM2FZUHZmcmpMU3pnNVYtVU5DZThLc3dob2xpTXRKUkdZeEFXZkYta0xBUG1qVVk1NGRSQzA4cHJUQWVySTZ5NFprRWo0b2Y3YVdOaVRzLTU4M3Z3WVdXXzlrcDhWSEJ4TTRzQ1g4VmJZRUtYVUQ3di1B?oc=5",
-          "date": "Thu, 17 Dec 2026 20:16:29 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFRwZEZwRmxsbVRhYVFiOXNKNmNzYnpxUmJDNVFDNVNwaGJtV1JHaUJtcm0yeHkwR05ZdGFpbjM0dkpZb0JxOEMxbU1oelRFRXJZOFppRFBwa1hDT29sN2xhMWd3aVZXLWFzZmRqWncwV2t0Qi1QeExoejY4elVMcVlDTC1nQThQZmJIcHdwWDVFekdB?oc=5",
+          "date": "Sat, 19 Dec 2026 13:23:00 GMT",
           "source_country": "YE",
           "country": "YE",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "YE",
-          "llm_subject": "Houthi Escalation Deepens Yemen’s Economic Crisis - ASHARQ AL-AWSAT English"
+          "llm_subject": "Yemen strikes 3 power plants in south of Saudi Arabia - Mehr News Agency"
         },
         {
           "title": "Yemeni Women Take Low-Paid Jobs to Support Families - Oz Arab Media",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oWjE5R2d2Y2g5a3duSlo4eWtISUF2dFJqak9MTGFLOWFoRzAtYkpKNnFseU1MU0lBazlva1NjX3RqT0tVT2cxZFQ4dFZqcHd5UzhqeG5YTldWUUVOWEdDRWlyTkJIUkZYczdnM3hINFhWeXRqVjFXcVRBdVVSQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 13:35:57 GMT",
+          "date": "Sat, 19 Dec 2026 19:35:58 GMT",
           "source_country": "YE",
           "country": "YE",
           "category": "neutral",
@@ -9270,21 +9300,6 @@ window.WTI_DATA = {
           "llm_subject": "More than 400,000 displaced as hostilities escalate in western Yemen | Middle Ea"
         },
         {
-          "title": "World Bank Paints Bleak Picture of Yemen’s Economy as War Continues - يمن مونيتور",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11V3Uxb1JjY3JBVWxSSUx6ejAtQUppNkk4V19rak40RGpjbTd5R254aUlhdGJrNzJHVF83MndkNmR4WkRUeVhOWl9vdTlObXBxcE04UFNCYllCUC1qak5vX0hGeFdHdkRSTWRlSWlacnVKZ09qUkE?oc=5",
-          "date": "Thu, 17 Dec 2026 21:24:37 GMT",
-          "source_country": "YE",
-          "country": "YE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "YE",
-          "llm_subject": "World Bank Paints Bleak Picture of Yemen’s Economy as War Continues - يمن مونيتو"
-        },
-        {
           "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Daily Sun",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc09WOG1KRlFKU3I3Vjg2YnhsVUZ2SDd2bjE1S3o2MUFJZkNPMXdjNjBnaDltNGc1aUZCcHVacVJ5bWNqbmg0Y0VWOFUwMkxwMnZ4VHE4dHRqQzFVeDJVbm9QNU5pMUdabUJ5NDVJb3BvVDJUN1FvUTNtZmpxSFNoWm1fNDViU05FRngycGlneGZCd1lMTUQxb1lHQ05qYTI0TG54clhfVU52MUc3ZEs5U1Bzbw?oc=5",
@@ -9298,45 +9313,15 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "YE",
           "llm_subject": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Dai"
-        },
-        {
-          "title": "World Bank Warns of Fourth Consecutive Year of Economic Contraction in Yemen - وكالة خبر للأنباء",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5Q1BuSHIzRlJ0OUZINmxJMXZxcEVGRDd2WUhSLTdhYk4tc2dsanNEUVdjOHNacnhNMF95NW9jdXpMUUdGOWItRTB3emh2ODlqMFA4RlJwOA?oc=5",
-          "date": "Thu, 17 Dec 2026 18:31:36 GMT",
-          "source_country": "YE",
-          "country": "YE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "YE",
-          "llm_subject": "World Bank Warns of Fourth Consecutive Year of Economic Contraction in Yemen - و"
         }
       ]
     },
     "AF": {
       "name": "Afghanistan",
-      "index": 4.34,
-      "raw_score": 1.93,
-      "status": "ELEVATED",
+      "index": 3.03,
+      "raw_score": 1.07,
+      "status": "STABLE",
       "events": [
-        {
-          "title": "FO urges world to move beyond 'concern' over terrorism from Afghanistan - Pakistan Today",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0xzWjMxSk05ZkVkUE5zOG9VUzNIX1pIc19QUjBsdjRUMVQtZWJNcXROcnV1SXh2eTBYTFkwZk5JNEFjZl9rNnY3ajdBSE5xTXEwbExoTTMxVlFta2szMEtaT1VzZXFVSjhLampELXRJQUV0Y3R4U0FrN2xoZkNYbDBSUDl0UTM2ZEcyYlBnNzI5SWFfbEJXeDRQRXU2cU5kYzljTEp4OUM0ejZKTy1majJyTQ?oc=5",
-          "date": "Fri, 18 Dec 2026 18:12:05 GMT",
-          "source_country": "AF",
-          "country": "AF",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AF",
-          "llm_subject": "FO urges world to move beyond 'concern' over terrorism from Afghanistan - Pakist"
-        },
         {
           "title": "The Taliban’s Politics of Exclusion Is Undermining Afghanistan’s Future - Muslim Mirror",
           "translated_title": null,
@@ -9351,6 +9336,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AF",
           "llm_subject": "The Taliban’s Politics of Exclusion Is Undermining Afghanistan’s Future - Muslim"
+        },
+        {
+          "title": "China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan - The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE9VYklXenI4d3Y1Rms5SUxSd21KVXh5Nk5KZWRPTXdGNFNBWDFZajdCWmxYaDJpY3lxckhEV015MjduelZsZkNmQm5pQmZmRmpJLXpxMUp0SkNuNDZJdnoxUFBQM0p6anZEZnhhMndUOEFTOUdTMUtBWXBaUHlJZWNTYnphZ0ZQU21ERGtPdmk3NjdMS0x4LXNBeEVuYXpTQUE?oc=5",
+          "date": "Fri, 18 Dec 2026 14:34:36 GMT",
+          "source_country": "AF",
+          "country": "AF",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AF",
+          "llm_subject": "China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan - The Dip"
         },
         {
           "title": "Denmark in talks with Afghanistan over forced returns, says immigration ministry - Yahoo",
@@ -9473,10 +9473,40 @@ window.WTI_DATA = {
           "llm_subject": "UNICEF warns that more than 2.5 million Afghan girls do not have access to secon"
         },
         {
-          "title": "UN warns of ‘fragile’ stability in Afghanistan as security threats rise - VOA - Voice of America English News",
+          "title": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts - thekabultribune.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE1xNDlxX19XV2tXaGJ6V0NPU0F5amdMbjE5SGhnaHRLSDZsQmR2SWRSUTZmZVhGZHc4MHVWUXhRUGVPb2N2eWp4REpuMXRaWHJEejJsYjV4eTZEejZSWGJEdnRtMUNHekE0UXVwdG9NMGNuTHBWOGQ1X1FLQ1k1U0xyMi1YMWpCVHVBdDVudGtLMjJEd3otZXNtTHVZS0RxdzVWVHZvcS1FRHJ50gGvAUFVX3lxTE1HNk01Yjg3S2t2Rk1qM01hOVNlWkFfZU9meWRmOXBzYmJiNmJTMVlxaVE3cUJVcnAwbHpKSmVsRnRseUdxcTBkVUFXaVBtMmRjVm1KNl9FcndfSDUzLUEtUlB4QjhKMnhSWDdkTkwxSllqam9WZnlxRzBMX1dYaFA1c0hWU3EyUTYyTE0tWnZ4b1RNY2pTblA2aEhfZHNiOGlrUU5udXFTRHFXRy1SRWs?oc=5",
-          "date": "Thu, 17 Dec 2026 22:06:31 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85VlZ0YUFzbjBHdm1ReEZlRWV1SEVMWEVOaTJzNWtYa3A0c0MySXN3aHY1TWJKYjFjRndtMmdtU3M1TXF1UTdhenJkUUVZejA?oc=5",
+          "date": "Fri, 18 Dec 2026 08:23:09 GMT",
+          "source_country": "AF",
+          "country": "AF",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AF",
+          "llm_subject": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Ai"
+        },
+        {
+          "title": "Economic Hardships Deepen as Winter Sets In Across Afghanistan - TOLOnews",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSkp5bF9DVmJ3UEVtcmtoOHdIaHZpd09hcUl5dW1oeURGQ09WUzVCcnJNVUpuZzM3eEhPWDlZVWFfdEVwT2hfVW9CQWhYcFd2LUE?oc=5",
+          "date": "Fri, 18 Dec 2026 19:15:27 GMT",
+          "source_country": "AF",
+          "country": "AF",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AF",
+          "llm_subject": "Economic Hardships Deepen as Winter Sets In Across Afghanistan - TOLOnews"
+        },
+        {
+          "title": "6.8 Million Afghans Return Home, but Face Struggle to Rebuild Lives, IOM Warns - Khaama Press",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnZpX2tKTFg4bjlIcU9XT1Z6cDdFNm5ndnlkNDgxMG9ySU1SeUFlaU5JMTlzSlNlb1FpcDJ4LWRwcDJLQUFQWERpN0xybUM5djN2aGJvaGtjMERPdDI5Mk90LWV2SXJ0TzBTckxjdElSaVRzWFlRNWhIN0RiNzU0dVRZbTZ0Znl4?oc=5",
+          "date": "Fri, 18 Dec 2026 23:51:20 GMT",
           "source_country": "AF",
           "country": "AF",
           "category": "military_conflict",
@@ -9485,22 +9515,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AF",
-          "llm_subject": "UN warns of ‘fragile’ stability in Afghanistan as security threats rise - VOA - "
+          "llm_subject": "6.8 Million Afghans Return Home, but Face Struggle to Rebuild Lives, IOM Warns -"
         },
         {
-          "title": "Military Officials Discuss Turkmenistan-Afghanistan Border Security - The Times Of Central Asia",
+          "title": "FO urges world to move beyond 'concern' over terrorism from Afghanistan - Pakistan Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU82emtrYlZENEV1UU04UWRyUFNlWjY1emZFdm92TnZNX3UtSFBfNUxaSDYyckJHY0FXb1BkaWtOQk8tcl9RVUFyQUtfVU52eV9aaUVZbmwxYkQtRkpyaTQ2WEVHaVF2dkJGeVB0X050WHVISnA3R20tYUlnWkxKdHliVkoxbXRaVUdBVUlZZmxhdw?oc=5",
-          "date": "Fri, 18 Dec 2026 19:15:44 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0xzWjMxSk05ZkVkUE5zOG9VUzNIX1pIc19QUjBsdjRUMVQtZWJNcXROcnV1SXh2eTBYTFkwZk5JNEFjZl9rNnY3ajdBSE5xTXEwbExoTTMxVlFta2szMEtaT1VzZXFVSjhLampELXRJQUV0Y3R4U0FrN2xoZkNYbDBSUDl0UTM2ZEcyYlBnNzI5SWFfbEJXeDRQRXU2cU5kYzljTEp4OUM0ejZKTy1majJyTQ?oc=5",
+          "date": "Fri, 18 Dec 2026 18:12:05 GMT",
           "source_country": "AF",
           "country": "AF",
-          "category": "border_security",
-          "weight": 5.0,
+          "category": "neutral",
+          "weight": 0.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AF",
-          "llm_subject": "Military Officials Discuss Turkmenistan-Afghanistan Border Security - The Times "
+          "llm_subject": "FO urges world to move beyond 'concern' over terrorism from Afghanistan - Pakist"
         },
         {
           "title": "From Osama to Uyghurs: Why Is Afghanistan Still Others’ Battlefield? - 8AM Media",
@@ -9516,36 +9546,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AF",
           "llm_subject": "From Osama to Uyghurs: Why Is Afghanistan Still Others’ Battlefield? - 8AM Media"
-        },
-        {
-          "title": "Canada’s Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis - Open Canada",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOejJpRF8zcEJCSTdpa3RKNHd2U1hxazF6Y0pXcllkbXNEZHRqMEVUaU9GYjRhbGxOclptdnAxVTRucnN4M3JWLWNyc1drVlcteGphOG9TLThTVG5GdjQwMmFrcmJ6b0YtbnNwbEJxUG1MYlNjQUtPYXdlcFUwNEhsakVzWHZSVHJ6YUdDaGQtcVJSSnRvQWNtOUFBWTV3U1k?oc=5",
-          "date": "Fri, 18 Dec 2026 19:55:11 GMT",
-          "source_country": "AF",
-          "country": "AF",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AF",
-          "llm_subject": "Canada’s Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis - O"
-        },
-        {
-          "title": "Watch List 2/2027: Afghanistan Portends of All Round Deterioration - Security Risks Asia",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDVvV1R6cFlCUVJGMFNnQTRwQnpaT1FwaXFIMG8yQ2ItNUx5ZzVSb01OdUwwTkl2bXd4STRrMjVxQWpOQmgtYTJYNlRpM0xRc0w4LXpQMzVUbHBJQUk1OG1NR1FTSDVlV0dtZEF5RW1STGNqamszdWJzd2QyZGVtVC1vTm1XaFpJSTZGM1Q5Ulo2STdCZHRsNUhDd2t6QWowWWxJ?oc=5",
-          "date": "Fri, 18 Dec 2026 10:38:44 GMT",
-          "source_country": "AF",
-          "country": "AF",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AF",
-          "llm_subject": "Watch List 2/2027: Afghanistan Portends of All Round Deterioration - Security Ri"
         }
       ]
     },
@@ -9699,6 +9699,156 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
+          "title": "Economists see Brazil’s GDP close to stagnation in 2027 - Valor International",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRDFhelpOc3FDZ3h5MGVXSm9nck1UT0Z5YnhYMS1BZWdJOGNza0RXYzZBaDFaTmtUc1FSd1dVMUljNHRMWXlQNDdBZmE0MVF4WWMybUJUNk9rVWpIbU9RSndBVnIwTzZ1UnhSdzF3YXdNUGFINW5OVjI2UGZYS3ljZE9MNktLMTlrS0ptU1NUWVMydWZLTlM4Q2xkMXJPWDV1Tkd4aHhUSFpMNUYzd04xTXNXY1JHckNTOW14LVdR0gHMAUFVX3lxTE9sMVdDTlNzRFN5RGVsWmpWRVJTcWRBa2RVZTJVSFpzWHU2UEJjWDU5VDZCTzRZRWt6MEhRVDd4U0h2MlNabW5jWURuc24wWVA5elN4X2phZnNzRl9jSGdfTU82REtrOWZCZklMb05yV2QwRXNvV3gzWjR3TzVRT25WQ2JyQ3RnTDVkdVNqUjBaTXJWT3U1Z0ZGYVpNZFQ4NV8tRDJXYnlMU3JncVd2LW16YlZFRmxHdktWZC1GdXZwMWJKd0dGaGh2cFJtTw?oc=5",
+          "date": "Fri, 18 Dec 2026 11:11:39 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Economists see Brazil’s GDP close to stagnation in 2027 - Valor International"
+        },
+        {
+          "title": "Brazil's Current-Account Deficit Widens to $4.4 Billion in November as Profit Remittances Surge 49% - Latin Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmh1SWtwY1ZSa3BoZC1KUUI3QWtQZUVKV1dqTi04ZnFIYWFZa19RMllzZjl3b0tNQTEzaGdjeWRLdUtiYktvQVd0MlNielhobTYyU0hhT1N1UTVLV2N1NGhWaUdpRjRQc3JJRW9Mei1NNUR4TjJ3Nldrem52LW04bGVxNFc?oc=5",
+          "date": "Sat, 19 Dec 2026 22:23:46 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Brazil's Current-Account Deficit Widens to $4.4 Billion in November as Profit Re"
+        },
+        {
+          "title": "Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S. - WSJ",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaC1kdnR3cmZxNmdOQ2JKandYLXZZQXBGQ08wV0NTS3ZvV0MtZ2pqYU10WVVZSVZpakhFTEZ5ay0wMWF1aE9vVndraGRKODJNMU55LU9WOEI2V0d1R1NXZDdQRk42MTVycnA4elJuSTJKSTFRc3kyb3JOX2pBNUROdFFKM2tQMUlzZFVFNVoxdVZZYnIyTE5mbmdYNkx5M1huWDRrMnRIeVRldkN3U2ZvZGRLRnpnelhZY1E?oc=5",
+          "date": "Sat, 19 Dec 2026 21:47:04 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S. - WSJ"
+        },
+        {
+          "title": "Brazil’s inequality paradox: A billionaire boom as poverty edges down - EL PAÍS English",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSlNGOTFCR1ZGSFpxbENmT0JzR3hrWlh5dkl0UjhNSG0yTHJUcDUxQXh3R2hDVkZEblhSN0ZtblZ3bGtkQjZ5ZGF0UkpRbGJpTXdnRmhBczkzb3hzaGRmcUtVMVJyZk80LWdNajNXSl84UENxTURiem9TUzN5ekc0cUtxUDdqbWpVMVFfYlBpSG15amFmUElBLXNfYVJ6bl85eGcyTWtSLVZjZXRJTzRrdmJjUmlVT1p0dDhtXzVfOGFzd9IB1gFBVV95cUxOamZsNVpTbHR1Wl9aV2pDUWRialg2WW40ZmlfZy1Vd002ZWRlVVQwVm1RRVQtbmtWOC1xSzU5aUh0MnFoU0RGN2NOVTlHUWZrb3FjcFN6Rzd1S0dIV3pWeWowd010LWxvT2RtbVEzSDE2bnBWWWYxUmhpZm9rdmFZLWcxQW54a0RWZzZDM0FKS2ZWWTJGdXBqYkR6WXBNa09zTTFlamRXVXl2U0NVSG11dHYtbnVXZmJVUjVBYTFnYThyTmRCTGFndG5Sb2RrMHBmaE1sME9n?oc=5",
+          "date": "Sat, 19 Dec 2026 04:00:00 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Brazil’s inequality paradox: A billionaire boom as poverty edges down - EL PAÍS "
+        },
+        {
+          "title": "Why Brazil Should Fund Journalism as Digital Infrastructure with New Tax Proceeds - Tech Policy Press",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQemx1UXBESi1ZWDA5RjBUem1FZ2UzUlR0MVF1U1o2c1NBM3dIeHc4YmVEQnpYNFgwdGF6STMxUmRwME91MXJKby0zQkl4cDhRY1JwRWFzU2x1MG5JdEZ1azYtYUZLakhwUnUzX2ZJMnR2U0FNa1gxYlpZZmczZi1UT05LWnhEN1VtRDNUaklBM3llSHdOaDRhOXFBb09BZkpUeWlqUk9ReVduM2cteTNHVg?oc=5",
+          "date": "Fri, 18 Dec 2026 00:52:33 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Why Brazil Should Fund Journalism as Digital Infrastructure with New Tax Proceed"
+        },
+        {
+          "title": "Economists urge Brazil to overhaul its fiscal framework - Valor International",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTzFpMXRlRjdlbi1ZSzZSZFJsdTljYTNSS3hTRWMzVWp3aTl6WjFKb2JpNnBaaFRLdFFLbC05bG5ONUdNcnFROWxuLXlqQVVLbXlVbXpxN2ExZmx2SXVHajVmOHdMYm1IanJQN21xY2Jsd05LbHplRUNFVXdIR0RwYmpXazRrMnV1WU1saTV0WUdPM0NVOXNMSFRpbUhIbGxoQUZncDlfcmMxVmJJTzgxRFllendpZUdJOFNEcFp0WdIBzgFBVV95cUxQUE5zVXZlMUxEN0Y1WGpqSVJJX2Z0dlNIY2lhTnVUSkx3MVhudkJSWHZCdFk4em8weURmSE1VbmNwY3VKekFuQ3ZPV0ZPOVZRTmJDWl9QWHdxN1hxTW84d3BtMzVscTItYWg1WFJLUnBRQTVyYVNERG9ZMFlMb2ZzQ0lkNDVxSVN6MDNwZUkxaGZkNHNtMnRtbkRNSFFkZk5tVTBDRFNOYjRVQ2R2MldDV180ZDlIcmZ5cHlrSi13Q085WUIyb016aHRsd3pFZw?oc=5",
+          "date": "Fri, 18 Dec 2026 12:28:56 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Economists urge Brazil to overhaul its fiscal framework - Valor International"
+        },
+        {
+          "title": "Data centers are booming in Brazil. A climate fight is brewing - WGLT",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ084MTQ1aDV5Q3dabjJMV2xCeFFtYTUyZ1Z1bDNrS3B2QjRwQ1Flek8xOW9YeXFGOUR3TWJMRE1KVHF6VV9SaGV4OTlsUlR3amxzOUVscjJHTWZkUTJhblI0ZkRqUlN1YmxtNUtYdVV2bWpGdEY2dkhlVG9PWTJSN3JuLVRWUDZILWpQNTlQWnJENS14X1RyRw?oc=5",
+          "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Data centers are booming in Brazil. A climate fight is brewing - WGLT"
+        },
+        {
+          "title": "Brazil surpasses 2027 tourism target year early with 8.27 million arrivals - TV BRICS",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0xzR1RHNFlOTEYtOVBMN3hEa1N1OExSVWVRRlBRZ1g2d3JnZ2RDX2F4TzJSTmVTaXQxaERMblFqanJfRkJWNk9zMUtVRE5tWEd3d0RERE9xSkJrd21FSFhWY2NuSG1JN0tkSC1vbDJHbFFsQ0NYa2pxRXA4MFprSHpKWUhYWEhkTXB0VkdYOU1zZEZ4TmVLSlpGVmYwU2ZvX2hod2pn?oc=5",
+          "date": "Fri, 18 Dec 2026 21:00:00 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Brazil surpasses 2027 tourism target year early with 8.27 million arrivals - TV "
+        },
+        {
+          "title": "Brazil sees federal debt climbing as much as 16% in 2027 By Reuters - Investing.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNanlneEt3QXZfYy1jUl8wNlp0a3BzaElnd0FtRjRNbThibnBiQnpfcWdDS3VOYmhMcFRJYUt3VG5ZTWVjNjVxN3UwTE8xR3hHV2I5M2gtSXVhSmxHOENNVmVBZGtiQWNndThxVEtNNzNadGQzUWFLeGNOdEZhekV6NUk5dm5NWnB6NHdUVVhHUWswTG9VbDZxTEVaNmlBNXFnT3N6UUtOOHhrTnM?oc=5",
+          "date": "Fri, 18 Dec 2026 18:53:44 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Brazil sees federal debt climbing as much as 16% in 2027 By Reuters - Investing."
+        },
+        {
+          "title": "Vale screens suppliers for links to Brazilian gangs designated as terrorists by US - IntelliNews",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3hSOU9lSGJvQzhNSHZLQnM3WDN0X2V2dEoxVU1EZ0lSRDRTeGlzWktsdDhhTnR2UG9UTDVZSGF4QkJEcHdsMFFvSFBWYlkySEdGaXczN2ljX3pENW1xYXZMU0J1TjdPaUpRMVo0M2NpUEhKYjhlYWl0bnNiMzY3enNwNkNlTG9lMUlYdUhuMi1hS3JHd3FSTXU1YVBabGpwLUV5NTFyNmdoT1B4aDdXQg?oc=5",
+          "date": "Fri, 18 Dec 2026 12:15:55 GMT",
+          "source_country": "BR",
+          "country": "BR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BR",
+          "llm_subject": "Vale screens suppliers for links to Brazilian gangs designated as terrorists by "
+        },
+        {
           "title": "My Country Struggles With Faith and Politics Too - Sojourners",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmw4UmNPQko2am5LYVlNb25CUDdLeVhHS3Z1eXF2ei1USXBJRzZnSm1ETFlRWklwbkpOSEZOOW9kZHNCVGxrR2k1TjZrN2R6TERwUDROYVFtYVFFbnNDbXJiZExoVm84TTd5cnNJVTZiTFF1NUV3V3ZRcF9IUjhXaXpacDZ5d3pKV0ZMZTVjdmNOdEh4?oc=5",
@@ -9714,21 +9864,6 @@ window.WTI_DATA = {
           "llm_subject": "My Country Struggles With Faith and Politics Too - Sojourners"
         },
         {
-          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - WGLT",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1VteXlLaml6OFE0T2pFSlJDVkNHTzA1eHlSTnhLWVliMEp3dVNzaTA0R09xTXVHeXBCX1JmYmpEY0VOZ3Q3T3VJaGEyTkc2X1hLUEdaWFNQV2JmM3F3MmdRLUowaWJSdnlPUHJPVkRWRThYVF8tNElPVWdlaDFZdFhTdFJCMGN0TGthZGRDR1EtQzFOMk9EYk5YTHpDd0x6ZXgweGhBdEk2dw?oc=5",
-          "date": "Fri, 18 Dec 2026 11:07:13 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "As data centers boom in Brazil, some Brazilians worry about climate impacts - WG"
-        },
-        {
           "title": "Brazil Has Blocked Over 126,000 Illegal Gambling Websites In 2026 - The Brasilians",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0JXemF1dUlvX1NHd2NhbnBUdHJSam1XVzlWVllwWHppejlXZ0tpMGhjY2hTX05EcVBfRXA5UHNObWwtZV9iaUZtaVVGOWpPcktrcUd5ZUxqcG9OelY4YlRrbkRqcXVMZWpCNGRNY2pJYV9GN2pFTERSMExDcDVQNFl1WVh0dFpDVERuQUxPcU92bk5oVU85VVZDNA?oc=5",
@@ -9742,21 +9877,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BR",
           "llm_subject": "Brazil Has Blocked Over 126,000 Illegal Gambling Websites In 2026 - The Brasilia"
-        },
-        {
-          "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books - Bloomberg",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWl0bmhUTnFQa21mZkpFNUIwdVBCTzB6ei13Mks3LU9XXzVpbFVoTUZpV0otSURYcFlqZjlnV0dIcDlPR2xTV0NibmlBV0NOUWJDT3ladTNnWWpJZ1hVMDhfMkw3WFplYjJRSHVfdGJJMlZDU0JjT3NIbXNrRzVfVUhfMkF2dUdqclRGb1VMUjVNbDVFX2hockF5S3B2YWE0d2tVV1ZTV2x0cHVBOWF0RExpdw?oc=5",
-          "date": "Thu, 17 Dec 2026 19:09:36 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books - Bloomberg"
         },
         {
           "title": "Brazil-Peru Rail Link Could Cut Shipping Time To Asia - The Brasilians",
@@ -9789,21 +9909,6 @@ window.WTI_DATA = {
           "llm_subject": "Brazil’s Yaokwa Indigenous Ritual Named Cultural Heritage - The Brasilians"
         },
         {
-          "title": "Guyana wants Brazil and Venezuela to help tackle armed gangs threatening its gold-mining districts - Latin Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWkhQdnhGbFMyUUtvYmdnSDdyMGtIaDRVQ1RDaVlLNkx0cUhOeGpPSEhNbFlvQmQtcngzcWJLUE1vbTlfT3JCcUFvY2cwZDgyVmJqejM4dFlrSFBTSG9JbmF4T3Zjc0xGRS16MzI3Q0R5a21fY3lSRXQyalNjZGdnT3FtZ1ozUmU0RUtCN2pVWkFPLTZ0?oc=5",
-          "date": "Thu, 17 Dec 2026 16:35:54 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Guyana wants Brazil and Venezuela to help tackle armed gangs threatening its gol"
-        },
-        {
           "title": "Guyana partners with Brazil and Venezuela to combat cross-border criminal gangs - Caribbean National Weekly",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY040OUg2Z0xFSFF6bFJjeXh1cDktR0dURDRfLXB3RU9pSUNnVUkwV2JKbVBUNy02Q29oZmVCVldTTDBJOXRXajVXZHB6OWtUQWVhVEdPdTdjQU1EV2Qzbkp4RzdsVkFLWXpaMDYtcTVoR2J6ZXJkVHIxbzFlT21zd3BONEpJenhob2VwYmg1eWRHc19pdUFtVHBLUnVrb1pnQl9jM2NLOGNuV19mdjhGbndoRGhMZHc4S1FnSkUwenNPSUU?oc=5",
@@ -9817,111 +9922,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BR",
           "llm_subject": "Guyana partners with Brazil and Venezuela to combat cross-border criminal gangs "
-        },
-        {
-          "title": "Kansas City Current acquires elite Brazilian teen Kaylane from Flamengo - The New York Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXZ3WVVpSGgzUFdqdy1nel9jZ0R4eERQRXU1Z3dNRE9GaU1CVU5GRVFzWE5hR0JWWHRsQjdPQl9CVGxyX3BjMFZhU3R6T0FuUGJ4YWg1Q1BXM3hTVk5GUEppRGJoOGd0Z3BkMXFYbXh5YWpIeHZYOUlpQ21PUDFRNlQ3MXlhZmEtMzVnUlhHbEFzSk0?oc=5",
-          "date": "Fri, 18 Dec 2026 16:20:57 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Kansas City Current acquires elite Brazilian teen Kaylane from Flamengo - The Ne"
-        },
-        {
-          "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices - TradingView",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcE9ySExRZ05ZUXM1MFhpd1N5YUtLTmkzc2llYl8wazdhMkdZci1ncEtPSnJpdXZYNUlQVU8xV3R1MUI5YjNFVU4wUHZwNUFoOWtidVJZNlc0Y0JrOGotcVpRcWcxY1l2NlB3anZiUmRzYzBXcU1UY2phUHFERGY1dVNqZ2tubzhreDA1amNiUFF5M2o0NG83bVZwd0QwSHVlQUt3MnBKZVF2dGI4Z200Mk9pQmZwd25a?oc=5",
-          "date": "Fri, 18 Dec 2026 16:50:03 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Expectations of Reduced Brazil Coffee Exports Boost Prices - TradingView"
-        },
-        {
-          "title": "Ancelotti tipped for 'sensational' Brazil exit as €5m penalty confirmed - FootballTransfers.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU2ZWWkZ6WHh3a3didG5RLUs1LWoxR0hWM3JjZmVraVMtcGc2blFqbVlqcXl3ci1WTXJENXdRTkRHVllxaTJRZTU2Qlprd3FwNy1hd1BFd3VjRlJIcTljdEZfY1hyTWlDMzdseURJZ3FMUWotendpeFYta3hOa3gzWmdmY1VqTUFncFlpeU01a3BYWW8xQnBtczZwTWh4MERPcmZfMVY1ZGtsbEJ6Q0gwRi1GQ2NhTzVmNkhxVlBLVWQ0YUU4cXJpREZMWnQ5ZEdJVHRZ?oc=5",
-          "date": "Sat, 19 Dec 2026 11:02:00 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Ancelotti tipped for 'sensational' Brazil exit as €5m penalty confirmed - Footba"
-        },
-        {
-          "title": "Brazil threatens FIFA action over unpaid AIFF dues for Kolkata friendly - India Today",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWJBcTNBdXJuNWdwQmVIZk1yWE8zMXZrMkdCUWNfY0tOVWJrSlE3R3NJWnFRb05hRXZpT0pzbm5wTlNEMU81ak5fNkdUMnloalUtcFJKMjdSSU5WY2l3cW12ZmlHX2t6RUZmVGx2cFd0YnkyOVN4amkxNEFsLWpONzhrRG1kTlNLZmRkTEc1Y2o0dEU5eW5waDAwNXIxV2dweUxDbG1DLWI4MXZfLXVEOUU2M1RvaTU0UGJPUGdwNTZEbHM5ZGJv0gHMAUFVX3lxTE9BTFJOWWFiUHRPTzVfZU1Zd1Z1RmI5UWg5UmdxbTNFQkFmRlNQb1F5ZWRIMTdfQzUyMDctZGZGQnFjQ1RKRGowMGVQLUkxcVNTa2JxdDRrcnotUFhTNm9UX0dxY3BzbWhnZ053Z3F6dXJfN09RLWJ2NlJfM3h6WElIcDRjMlpUSWx0bTZrZUZRdVoxcW1kWDAtYzlodjZjNHFmZXIwR0JDVjZPR3pWbGE0eDFrVnFTeEQwZUFKX1ZaQTgwMW1mTlFVZUV4VA?oc=5",
-          "date": "Sat, 19 Dec 2026 08:23:27 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Brazil threatens FIFA action over unpaid AIFF dues for Kolkata friendly - India "
-        },
-        {
-          "title": "A little piece of Brazil in Laois – The story behind Fortaleza Celtic - Laois Today",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUUtZ3pZOTdCaVl0eXJ2V3lHT0N3cGJkcWYwNk54bnQwUkhqYmpKcVhzaFZIblc0MVJPLVJIWHQwZld5bVlxTlMyTFRhd21YVXVIRkwxVk5mcEY5WmJ2Qmw1VlZ5Q1g0Q0dLNUt6akFzcXhHcFN2emNVUzhJRFoyQmV0S1QwWVZuZG1PWTdTNEZEdWJKWWdvOTJfNmdPVFVlaGhvYTRDNkg?oc=5",
-          "date": "Sat, 19 Dec 2026 06:00:00 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "A little piece of Brazil in Laois – The story behind Fortaleza Celtic - Laois To"
-        },
-        {
-          "title": "Brazil expands Gripen fleet to 52 with new $2.1 billion Saab contract - Today.Az",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QRjJJYl80Sk5mVTYwNWkyZXpWQUVvZjZwdTk5RGozQmxuSkEyYm1LcmxTTWxWbkVGTmNJcVVFTjBVRkRFODhUMEo4R1I4MVhXaDVGN0FXWGw?oc=5",
-          "date": "Sat, 19 Dec 2026 05:00:00 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Brazil expands Gripen fleet to 52 with new $2.1 billion Saab contract - Today.Az"
-        },
-        {
-          "title": "Mineral in Brazil Nuts and Eggs Helps Switch Off Gut Inflammation in Mice - Around Prague",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVBkSUhZeVVnMHVCbUxsQkJ6QmJ1NU8zaDZWTGtvSXh5cmhiRGtIWFVXeGY3TUl1VGlaYmtKdFdVUDFsdEtYeGZlajBEal9NVHRPcFludldST2NWRW9QSzBRYWZHaVNDQ0tLdnpBYXZaQnZKb0ZmM0hTT1J4RndudlVmcXQ3d2lEM1J3a2ppSzA0U0NRbHAwdjJlUTM1TGR5MWNtcmN6MVFrckZxUDc1M0pyaw?oc=5",
-          "date": "Fri, 18 Dec 2026 09:48:57 GMT",
-          "source_country": "BR",
-          "country": "BR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BR",
-          "llm_subject": "Mineral in Brazil Nuts and Eggs Helps Switch Off Gut Inflammation in Mice - Arou"
         }
       ]
     },
@@ -10927,25 +10927,10 @@ window.WTI_DATA = {
     },
     "IT": {
       "name": "Italy",
-      "index": 1.0,
-      "raw_score": 0.0,
+      "index": 2.08,
+      "raw_score": 0.53,
       "status": "STABLE",
       "events": [
-        {
-          "title": "Italian Senate approves social media age restrictions in sweeping security decree - Jurist.org",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXkyRWI0Z1pzM0d4Ukc5VTl6OUVxbTUxcTZZVkZpQWZzRGozQllGVVp5VmFmLUZla3JCOXJXM1c0RkQ4alNlOWpmRTliSUltYjlHTHhkN2g4REdEN3Y0ejBXVHdFbkt6UzlrdHdTYmV1S1U5Y3NSMkUwMnRVMFRONlc1S2lLQkJZY0xhTGNQcFBwWThfTDVGWV9uM1lIZUl6dUN5LUY2R1hwZGxJTUlHNDM4dXpfeHgyYzNv?oc=5",
-          "date": "Fri, 18 Dec 2026 22:25:33 GMT",
-          "source_country": "IT",
-          "country": "IT",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IT",
-          "llm_subject": "Italian Senate approves social media age restrictions in sweeping security decre"
-        },
         {
           "title": "Italy’s Golden Power evolves into a tool of economic security - Decode39",
           "translated_title": null,
@@ -10960,6 +10945,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
           "llm_subject": "Italy’s Golden Power evolves into a tool of economic security - Decode39"
+        },
+        {
+          "title": "Italian Senate approves social media age restrictions in sweeping security decree - Jurist.org",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXkyRWI0Z1pzM0d4Ukc5VTl6OUVxbTUxcTZZVkZpQWZzRGozQllGVVp5VmFmLUZla3JCOXJXM1c0RkQ4alNlOWpmRTliSUltYjlHTHhkN2g4REdEN3Y0ejBXVHdFbkt6UzlrdHdTYmV1S1U5Y3NSMkUwMnRVMFRONlc1S2lLQkJZY0xhTGNQcFBwWThfTDVGWV9uM1lIZUl6dUN5LUY2R1hwZGxJTUlHNDM4dXpfeHgyYzNv?oc=5",
+          "date": "Fri, 18 Dec 2026 22:25:33 GMT",
+          "source_country": "IT",
+          "country": "IT",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IT",
+          "llm_subject": "Italian Senate approves social media age restrictions in sweeping security decre"
         },
         {
           "title": "Foreign interference: Italy faces a growing information security challenge ahead of 2027 elections - Decode39",
@@ -11007,10 +11007,10 @@ window.WTI_DATA = {
           "llm_subject": "Rising energy costs put Italy’s industrial competitiveness under pressure - Deco"
         },
         {
-          "title": "Italy’s election will also be a test of geopolitical credibility - Decode39",
+          "title": "Germany hosts European and regional powers to discuss maritime security - Irish Examiner",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemE5Rl94X3RjcEs0YUU3bFBuVTVTdnd2eGMwTHhkbWpNcTZiV2NzYUllSklfc0VKeHhWd2hzT2ZxWURMeHJ6TlBnamNPaUVzZlZVM3dnSi0tTnBFckJGNi1taE1aSVI2U0dvLWpDTVp0TWtlclNvZWJuZDh6d0NPUWh4c1ZBdzRVVmFxd1hTTmU1cjRDbHc?oc=5",
-          "date": "Fri, 18 Dec 2026 08:54:26 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SYzNyRnhseEJBRm4xbEdReEg2bEdDMjdlRXNtQ0NWMzlPMURPaGtnTlFLTXAtVEhFcHF5N25CdlFCNHFXekxoeXhXQ1FYWUpzQkNROEt5d2RISjJtaGwyTjZ4VG8?oc=5",
+          "date": "Fri, 18 Dec 2026 12:03:00 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11019,28 +11019,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Italy’s election will also be a test of geopolitical credibility - Decode39"
+          "llm_subject": "Germany hosts European and regional powers to discuss maritime security - Irish "
         },
         {
-          "title": "Italy Today – Press Review for December 19, 2026 - italien.news",
+          "title": "Italy’s economy minister warns Big Tech’s AI borrowing could be a tech bubble - Crypto Briefing",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xdjZIYl9wVGxKbU92bXNOMEx5NWh6MjlhTG9ERENMcEUwYTBXOFZiSVhZZWM0WlFac3NmOWxrZUpNSmZraF9pQmtfeHZLeHhnOF9KanBHMFA0ZlpVbnh0T0hYdVRKODlwMEY0dUVJWU0wTWUzdTdkQ3B1bGVRdw?oc=5",
-          "date": "Sat, 19 Dec 2026 06:11:31 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREZyLTIyNGd4bkZaa2w1NEFBRndhRHh4dFF2UXlIUFhqTjhOV3Z1eFd5bllMdWlfTnNaU1ZrUFU3MGRxR0tpNEd2Tm9qc1JIRnVyazdBel9INGRTVlo2Z0ZfRm9nY0FLc2w5cWtFRzJqU3BiZGp3b05ILUhZZmhic21MNGk3SEFTNk1rc2VpeXVhdkJqZlJHd3BxVTNfVjREWktaX01R?oc=5",
+          "date": "Sat, 19 Dec 2026 17:07:25 GMT",
           "source_country": "IT",
           "country": "IT",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Italy Today – Press Review for December 19, 2026 - italien.news"
+          "llm_subject": "Italy’s economy minister warns Big Tech’s AI borrowing could be a tech bubble - "
         },
         {
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island - BBC",
+          "title": "How Italy managed $208 billion in pandemic recovery funds, by the numbers - ABC News - Breaking News, Latest News and Videos",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeklSaXQweTA5djk0NnQtbnV4bW9NOERKOEZMcHZkaF9Pa0c0ZjlveGJ4SGZtczZQWDV0WGxJcUJ6V3Y1U0p1d0tQbGxWeHpFOU95SFByUkhCLTg?oc=5",
-          "date": "Fri, 18 Dec 2026 16:24:32 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLUxQeVBab08wMU9zYlVGNFh6SWJfSXJ6MGNmVFVWX3IwNHlDbEFWRndORVRRVHBhVno2OUNaa3JDNjRIbDJQZjFVVkRlSUxrOFFNd18yQkRza1B1MVZtOF9ENG1xZWN0dE42WERYNjV6Q3Jlck1NT1VzbW5Kay1VbzJkMzFqWG9jLTF5Mm80ckJiOEVvUUtYNk5uWjdkZnJaY3lJSWpjbkNsUEhxTno0StIBtgFBVV95cUxQZmtqdF9Ca2lxcVZCcHV6dmhfcFAxTFpCV2hMcEp5T3c5WDNHbkxKSEVSZkhFU0pKWU9JcmJPZ1RiT3JiM3ZoYVN6TkwwOGxMR3FBcGdHSUp3WkhtZkJzWXJjc25INm5sREFjZFZRRFZKSl8zWENtRFZKNnRrNjI3MW16TE9kYjVBU1BCQkhCSTNiR19wQTIzYWRrd2VVQzNKTW1qb3BZSDRWZFYtTVVCUFJUemZxUQ?oc=5",
+          "date": "Fri, 18 Dec 2026 07:29:27 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11049,13 +11049,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "At least 15 migrants dead as dinghy hits rocks off Italian island - BBC"
+          "llm_subject": "How Italy managed $208 billion in pandemic recovery funds, by the numbers - ABC "
         },
         {
-          "title": "Today's 5️⃣ stories: a tricky Copa path, madness in Italy - Yahoo",
+          "title": "Jewellery to ingots: Italy's gold changes destination - AFP.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ1plbHo1SmhmUmxjeWJDa3loUm1vQWh4MDRvak1NZ2VEb2NRdFlrWl9mY3VpNnVJMWwxSFRrX1ZMWEh2VkUwa3FDam8tMnYtdVpOSTRMUktQenloSGYzaURQRVVCSXd6UnI1X1hGNElhVlRGTGtZeW1KbEFqUy12bmN3?oc=5",
-          "date": "Sat, 19 Dec 2026 07:51:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GakVrRmxndkloanNZTmZqbmxoUFEyd1BHeXIyNVBxbmRJX2c2ZmRzc1FjT05yaTV4OUNGWXBlLXlpTV9YanNFd0s1dmdhT25JNlhXM0lfREtET3VYX1ZXeDg3NTRlM1JURElpSUdTUkY5V0JTZW94QWRaQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 17:03:19 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11064,13 +11064,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Today's 5️⃣ stories: a tricky Copa path, madness in Italy - Yahoo"
+          "llm_subject": "Jewellery to ingots: Italy's gold changes destination - AFP.com"
         },
         {
-          "title": "At least 14 migrants, including 6 children, die in shipwreck off Italian island of Lampedusa - CHAT News Today",
+          "title": "Italy’s Stores Remain Clearly Ahead in Goods Sales - italien.news",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFFZZW9FV2lmT2xRTFhYVmJfT3NPRkNYQ1RxdlUzUElEVGNUbk1fcjlzUWpXdWZmLXAwZ1djWmJiVkgzX0h5ZEJJTG4yV2s5eHREbTZhbUVNd3c2X0lPczdPNUdaQmZVcGRXVEd2YzR4cmZIZlF2U0R2U3QyTTYyNXpKMXlUSUFGY3pYS296cGdmQ2F1Vnh2S2EyTGpLT1V1eS1vWjU2cWtjUzQ2Rm5UUzlFTk8zd3dqOHpoYURR?oc=5",
-          "date": "Fri, 18 Dec 2026 14:24:41 GMT",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wWW1TanBtUG5UWFhNYktKTU9ZX1dhUVkwYTJybjZzQlhDRWxpX0cwc3FCZTNVMnNxWlRMNUNUUDhoWkJtZF9uN2ZfRkZRWFVRSzNILTl6TzdqXzdvM0RTTFVST19vc2lpZ0VRSnVPOXY1ZGh1eU5WYjQ4R2JCN0k?oc=5",
+          "date": "Sat, 19 Dec 2026 13:06:06 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11079,13 +11079,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "At least 14 migrants, including 6 children, die in shipwreck off Italian island "
+          "llm_subject": "Italy’s Stores Remain Clearly Ahead in Goods Sales - italien.news"
         },
         {
-          "title": "Today in Italy: A roundup of the latest news on Friday - The Local Italy",
+          "title": "In Italy's Po Delta, the invasion of the clam-killing crab: 'Without vongole, there is no economy. The whole region dies' - Le Monde.fr",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVhnckJJVEdCMmV4eDJISkxoTGFZUWRIM1JYYVBCd2xCYWdmOVBVLUM0NkpDV1JiME50WTFvaEg0N1JPR0h2STJNUF93WWtheG9QeGNucVdKYmNmaFhrbEYyTXhsZ01NV1NrcDgzV0VDV01wcEp3eVo0aWdkNGl5NWlTRVFCdnhjd3VLazhMdFBnMENX?oc=5",
-          "date": "Fri, 18 Dec 2026 07:20:08 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTC12ZHpEdGpleHg1aU9lNGNuQlpzUU9DRGY3WjNkbXQ0Ym83ZTFLUFN0TGJUWVBzMnRqS3M3SFl5UGJhNmZFaktyeUxjQWJ3YTRkRjk0MGpLQ0JLcjZRY0c1U1gzMVIzSVRSd0d0WlA3aFB1NWJUTTBaN0JjTHpxS19oVEh6eTZnai1SMXJCaTdRdGFjeS16TGlkTl9EaElyUWhVdHFDRUFvUURSOXVvN1lUVVZiNVJFUUN6Zmhhd0pOTEtsaEhibkFHNl9xTHdNZnA3bXc5cXBEOVNvYzc2Z1VvVHpnZTdKanVwallhcFczTFVibEI2SXpHRFhDdF9ycU9icWozSWFvMXI1d185SEVlRUc?oc=5",
+          "date": "Fri, 18 Dec 2026 04:00:04 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11094,13 +11094,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Today in Italy: A roundup of the latest news on Friday - The Local Italy"
+          "llm_subject": "In Italy's Po Delta, the invasion of the clam-killing crab: 'Without vongole, th"
         },
         {
-          "title": "Italy Today – Press Review of December 18, 2026 - italien.news",
+          "title": "Bank of Italy cuts 2027 investment growth forecast to 1.1% as energy shock poses recession risk - CEO Magazyn",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xSTVjS3ZYTk1wdHhCTHZuRDdkNjdzU3JBTmFuUzN1RVluYWg0X2dMczZKNE8zRTVkd1NiVy13c3l3YThLNW5kLXBKdWNQcG9na2NXaW0wenhYMS1ndzNVQl9vdGwzd3dpT29YeHBGbllqV09NTVFCM2JwSkhNdw?oc=5",
-          "date": "Fri, 18 Dec 2026 06:20:05 GMT",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOcVBkZVNpUlhsaVhIQjhwc2xRVkw1cmJVVU5WWVVSRkUwUnNKNnNYTm5UQngyTnZKUVNDNkZaeDF0QW9MX0FSZUdTTVlnOWZrVnE5bjRPbnVhWDZCcHgzT0c5OXZpVTF5X3pkdERxa3dlZw?oc=5",
+          "date": "Sat, 19 Dec 2026 18:40:34 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11109,13 +11109,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Italy Today – Press Review of December 18, 2026 - italien.news"
+          "llm_subject": "Bank of Italy cuts 2027 investment growth forecast to 1.1% as energy shock poses"
         },
         {
-          "title": "Lampedusa Dinghy Disaster: What We Know About the 14 Migrants Who Died Off Italy - Around Prague",
+          "title": "Bankitalia Expects Just 0.7 Percent Growth in 2027 - italien.news",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEx3ZmRjTlg1TGlad3d3UFR4ZVQ1ZC1wdFJJVGlsNHdwQlktaUhrVnlEblNtenJjZ0ppVmk2NXNnNjNaM19sbURvWTRNQU84OTh6ZmtEMWxwNDJvZHdoR0dDY1dPMk9yS2VvVklPZHdzb1l6UEpFQ3JHN0UwQjNVUjZEcVJwNGJ2QlhIRE11Q1N3Q1VwRXZrdWRRUDQ1U0NXLXlDYzNsNnBCbWpTMl80NTBZd0ZWLUs1?oc=5",
-          "date": "Fri, 18 Dec 2026 12:55:32 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTRnbm8zR2w5cDJWZ1dGbGdWTWJJcUZzYl85RFhMcV94RzhjNFRhc1NSaHU4VGt1VkxVYlBXeEU4eERrVFV5U3F6UDJNamJCTi1MR0QzMlpPZWNsMWlLcEN0WWNTYmVFbUJueldfR3BWUVNDaXFycDJmZGNZb2M1QkJyUGlYbU9wVHFadVRKRQ?oc=5",
+          "date": "Sat, 19 Dec 2026 06:21:11 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11124,13 +11124,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Lampedusa Dinghy Disaster: What We Know About the 14 Migrants Who Died Off Italy"
+          "llm_subject": "Bankitalia Expects Just 0.7 Percent Growth in 2027 - italien.news"
         },
         {
-          "title": "Declining production: Jewellery to ingots: Italy's gold changes destination - RTL Today",
+          "title": "Income Gaps Divide Italy’s Big Cities - italien.news",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWl6eVYxMXVLUGNOaXg3a19nUC1qdEdIY3IyaXpKaXUwRk5waTlraFkwYzVabDEyMThPMGJfTHBuWU4xbmFHVC1Wbkg2NEFPWjZsN0lRUHlzQ0Z5X2tGOXdVRWpMSDZaNnEyRjBnb3ZkaFN5TmZ3Z0RBankxZVB3OXZfME1tVHBqdHhiMXFEdi1vdzZvS21DLTZxMWR2WEtqcXphUVYyV0c?oc=5",
-          "date": "Fri, 18 Dec 2026 16:56:37 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wOThXR2lOQkdhOTZvRHpPT3owVGZua3dkVGU4MjFFMkZDdThxQ1hlaXlZZ3JLM1pwS1o0aFdRdGFPVzc5Z0hPR3UxZzdKdVZpRHBPMGtvRWd1UFo1QWR0NWtoU256T21jQS1ON1dHalJtNFJ3ck5wVDNB?oc=5",
+          "date": "Sat, 19 Dec 2026 06:21:15 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11139,13 +11139,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Declining production: Jewellery to ingots: Italy's gold changes destination - RT"
+          "llm_subject": "Income Gaps Divide Italy’s Big Cities - italien.news"
         },
         {
-          "title": "Europeans and Arabs hold peace talks on Hormuz in Berlin today. Italy also involved - la Repubblica",
+          "title": "Campo de’ Fiori: Rome Reorganizes the Market’s Offerings - italien.news",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnpUdlNSVExOVndZSHI5S2hPN1hKQ2laZjdYVDNHS2I1Y1hQV2NFcXdfckk2U3l1RmVBU1pzZ0cwaEpnSmZObmxjQnR4UjdlSGtRLWZ3elUzREVvTS0wXzdXWXUzOGVMV0FRTVdfdTNNX0hlRzVUNnZLbmlUN2J0NERIMHg3UXlxc3JRN1J4Zkx1RG43alRTLXNVcXhOYk54UDBiREtseTZwZUdaNHRTRFllU0tPWXdXdHN2ZEJwTm5mbFc3U2V5U2FjaW5icVBDWG5IT3JJR0hqMzJ1?oc=5",
-          "date": "Fri, 18 Dec 2026 03:26:59 GMT",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBscllnck5oMTcyQUI1a0xxWXp6MV9JZW5QREowQTY0dnA5NThaU3VuRXJXanY0Mm1xSHNWM2c0aTlydzBWbnp5LS1YenYyaTJfMXJwUmtTTzlmWmxHUl9oeWNWdWw0ZGsyNnVlb1FNa1hnX1pha2J3eDZxQUgyZw?oc=5",
+          "date": "Sat, 19 Dec 2026 06:27:19 GMT",
           "source_country": "IT",
           "country": "IT",
           "category": "neutral",
@@ -11154,36 +11154,21 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IT",
-          "llm_subject": "Europeans and Arabs hold peace talks on Hormuz in Berlin today. Italy also invol"
+          "llm_subject": "Campo de’ Fiori: Rome Reorganizes the Market’s Offerings - italien.news"
         }
       ]
     },
     "KP": {
       "name": "North Korea",
-      "index": 2.39,
-      "raw_score": 0.7,
-      "status": "STABLE",
+      "index": 5.25,
+      "raw_score": 2.67,
+      "status": "ELEVATED",
       "events": [
         {
-          "title": "Trump Signals 2027 North Korea Meeting, Highlights Economy and Foreign Policy Stances - Forth.News",
+          "title": "12/18/26 National Security and Korean News and Commentary - Small Wars Journal",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5saG5mVC1rOFBIanlpV05WaWR1Y3luWnRqdGIwclRjWWpzYUtvQXdZSlo0R3cxRHVWWlRLMUd1VXlaaFZCTWNsbXkya2ZsLS1aWWZnLXVVakgxUFZ4dFd6clR3?oc=5",
-          "date": "Fri, 18 Dec 2026 23:12:11 GMT",
-          "source_country": "KP",
-          "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KP",
-          "llm_subject": "Trump Signals 2027 North Korea Meeting, Highlights Economy and Foreign Policy St"
-        },
-        {
-          "title": "The only real winner of the war in Ukraine? North Korea - The Globe and Mail",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGhWamZZUmJPOVhTVVM5U1N2UkRJbldQRk1JT1RkUUdpOVFUcklZSHhaSXVtbWlLNmFfUnlWdmlXY1pLYXc1V2M2T1o4Z2lETWRiNVV6Xy1SSWZhMjU0ZnFxR3d5Zm1IR1ZmLWo4LUI4eUtnYkhEX3U2QzBWM0Vua29oLVlqaHJsSDhhQ0UwbVN0R3NoSjhmYVVrNHVsNTlGMWhR?oc=5",
-          "date": "Sat, 19 Dec 2026 10:30:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnZJbklvaFl3VGVzMjNNY1hxM2Y2b3B3amh3bXVQdzIxaENNUVF2NE45VEpjU1VlN2hWd25DMjNjLWxWMlFhUHZPcmhVLWtOM0REdFE1WTU2N2lELW9uNUc1Uk0yRldOWmU0ekxHZGlqWUFaUlo4WGVpTmZaS3lDSFkwb29lckd1c0pGRkdzVnlFTUtQLUdwbVBxamdlQ2s?oc=5",
+          "date": "Fri, 18 Dec 2026 19:17:37 GMT",
           "source_country": "KP",
           "country": "KP",
           "category": "military_conflict",
@@ -11192,7 +11177,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "The only real winner of the war in Ukraine? North Korea - The Globe and Mail"
+          "llm_subject": "12/18/26 National Security and Korean News and Commentary - Small Wars Journal"
         },
         {
           "title": "The Strategic Cost of Delaying Nuclear Diplomacy With North Korea - https://debuglies.com",
@@ -11210,40 +11195,40 @@ window.WTI_DATA = {
           "llm_subject": "The Strategic Cost of Delaying Nuclear Diplomacy With North Korea - https://debu"
         },
         {
-          "title": "North Korea orders top scientists to fix its factories - 데일리NK",
+          "title": "North Korea accuses Japan of turning into 'war state' - The Jerusalem Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzgwY3FuN1BGNEU5MkhqT0ZCNDRra2ZkX1RqRlBISjRZelQ2S0FtaFRuVW9wclV1X280NkI2OWh4NV9lVHZVUTdtVXk3bTU0S0xoTGlHaXptUlRDeXRjSEdkTENaSDJleVhodFhoNjRfMDd5TVE3NVBlZ3MxVC1UTDlocFJyVmFOM3FUOTJR?oc=5",
-          "date": "Fri, 18 Dec 2026 14:24:34 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZUdDUVgwUWJtNndHT21yaFFMZmtnMU9VUzBWVXNkMVFtLUlqc1kzTmF5LVREMVFkQnBqT1NqMm5oUVpWSGo5NUE1RGVwa0RJajhEWkJfeHo2OW1hbHJF?oc=5",
+          "date": "Fri, 18 Dec 2026 10:09:08 GMT",
           "source_country": "KP",
           "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "North Korea orders top scientists to fix its factories - 데일리NK"
+          "llm_subject": "North Korea accuses Japan of turning into 'war state' - The Jerusalem Post"
         },
         {
-          "title": "Trump says a meeting with North Korean leader will be scheduled next year - Forth.News",
+          "title": "North Korea Warns Japan’s Military Buildup Could Put More Areas on Target List: 17 outlets compared - NewsCord",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yQmNWaWNPZExodHVFUEx6S0F5MmVUWWNUZExiZ0hmdFlESS14MGJaZDVhTHFQVF9CN3lwaExOM3F1RUp3WVlzM3d2WnRpWTBQbGttN19WTDZocXhBdzlaN2JyOA?oc=5",
-          "date": "Fri, 18 Dec 2026 21:48:19 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGJFU1ZXcEtrbmRTN0xMTzJUSWxZODZlYWpaVmJ3LU9aQTN0WklwMWMzZndaZmNSTTNVQm5hVEVqeVJfMm1RcnZMV3FCZnU2WFdSbUx4dzRITTJvd0p5bU5kdzFORmt6RTlaQ0dIRURFT1dKWnVJb0t1elFWVkdteWFmTDFYTVNkemRsaEhDSnVjWnRGYmQ4a1pDSjViOXhRd0NfSkVFekU4bWY1XzJsWVpoRjkycVFqSlgwQ0k1cmtfYlFYRzF2cGNXZG41UGgxZEpnX2hONnliTXBUdFRvbjNQdw?oc=5",
+          "date": "Sat, 19 Dec 2026 00:49:14 GMT",
           "source_country": "KP",
           "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "Trump says a meeting with North Korean leader will be scheduled next year - Fort"
+          "llm_subject": "North Korea Warns Japan’s Military Buildup Could Put More Areas on Target List: "
         },
         {
-          "title": "North Korea’s Looming Undersea Threat - The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "title": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues - Yonhap News Agency",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MUFVNaU00RUhZU0l0WGgxc0FtdWo4eTRvaXBTbGFxeFRIN3FsUHFLbVoxd1YxeDlPcmxIR0dNcVBMNHZJR0o5Q2JGcVhFU24tTFlXVEpDNmhVOTc4VWxmVHBKYXFId3hnamVncWRXZ0hxdC04Q1ZQUw?oc=5",
-          "date": "Fri, 18 Dec 2026 15:24:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mbG5aZEpnWHdCOXZHQ1MtNm5aY0tZOWZ3aGgtWjhkV2tjZ3h0c2dxQWpSelRtbWR1RlJuSU1oNlBYMnNwd3p3SU5iQVRta1VGWWNWcUdMVF9Kdw?oc=5",
+          "date": "Sat, 19 Dec 2026 05:26:38 GMT",
           "source_country": "KP",
           "country": "KP",
           "category": "neutral",
@@ -11252,13 +11237,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "North Korea’s Looming Undersea Threat - The Diplomat – Asia-Pacific Current Affa"
+          "llm_subject": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issu"
         },
         {
-          "title": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security - Yonhap News Agency",
+          "title": "North Korea blasts Japan’s ‘conspiratorial way’ to build nuclear submarines - South China Morning Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRDdfTnRFYk5URDI3Y1ZRR09nTlRnYzl3dlhYWGlqa3U1QjFZbmw1RkZWLWJtQS1WODJaV1YwcGxOWFJsOHNNa1F4QlA5MWNJWmE1M0h5UkhHUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 23:34:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRl9HMmRKN2lXUHJHNk5NSzM2TVlMSndYX2VpTk5KLVFSMzBhN1FQN0hSTkhQQnQ1blY5anFjYkNpTUxKeVkwd254el8yTmxGeVE4SzhQTWZ3ejZNNjdDUVZuZHJsTlNIM0RkNnExYk9LbnJuYks5dHFJRHRWNTJCanExRGowTHJENmFFZDItYmVXLWhaeDNjcTdmU1VMX3ZXbmtDaXdFUG1FeTZhVk9XM0lzNm5mc3JXc1VrZVppWXB6cEI1?oc=5",
+          "date": "Fri, 18 Dec 2026 10:00:30 GMT",
           "source_country": "KP",
           "country": "KP",
           "category": "neutral",
@@ -11267,13 +11252,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy,"
+          "llm_subject": "North Korea blasts Japan’s ‘conspiratorial way’ to build nuclear submarines - So"
         },
         {
-          "title": "Russia Openly Hires North Korean Labor as China Launders Origin - Seoul Economic Daily",
+          "title": "UN Secretary-General Says International Community Treated North Korea More Leniently Than Iran on Nuclear Issues - 조선일보",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUE5ITWoxTjNmNjdLajh5cWc1T0d3RnR5SWlmdXdRQV94TW9BX0JVM08tanctM1dIU2lLNEgwRlNhZ2tCTldQVE9tamZDcUsxZ1dWZUpBMktEV0RDejVBYWpncW5WX0FsZDRWLVdYcE5JVTRJRjVUeFpZVzFUWGJiVC02aWN1cEFfb2xHNXExTWxpZHVKandRSERJdFA4LThV?oc=5",
-          "date": "Fri, 18 Dec 2026 21:30:16 GMT",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVNMSFd1TVE4QW5PZWtpSmVKTWVXazZ0WVhOZUIwLTMyc2VzZGl3dnBIR2RnM0ZEWWVfRFdpUEMyM2lDWnRmLUhyVnNTdWtCZHI5SlBHRm0xekl5MGRSTTVjN0g5NnNIYi1CY3dad1JHM25wamtNcW5QQlIzdmJTUTd5dHc?oc=5",
+          "date": "Fri, 18 Dec 2026 16:00:24 GMT",
           "source_country": "KP",
           "country": "KP",
           "category": "neutral",
@@ -11282,7 +11267,97 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "Russia Openly Hires North Korean Labor as China Launders Origin - Seoul Economic"
+          "llm_subject": "UN Secretary-General Says International Community Treated North Korea More Lenie"
+        },
+        {
+          "title": "North Korea says Japan readying to become ‘war state’ with nuclear-powered subs - The Straits Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZUZlaENTNWU4YjctNWJKcmNBc1NrcGRIVnJqdkpzSWpya2g1a0k3S21WWFJWU3dfOEtkeXBCVlZQc2txOUUtWWFMWFNqazBsNXMwTUlsQnpEWWVfNVlBMGJYNWxYX1FUZlV1TW95ZWlzemZJeGhQNjE5N1hvVVdNYVczYWFFcUVKTVlLbnFNNmhCSy1fU1FVYmZ0VThIV2Z4M3B1U0txXzljbGhiQnZNbVlhUXZNNmlGWFdGckl3?oc=5",
+          "date": "Fri, 18 Dec 2026 09:07:00 GMT",
+          "source_country": "KP",
+          "country": "KP",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KP",
+          "llm_subject": "North Korea says Japan readying to become ‘war state’ with nuclear-powered subs "
+        },
+        {
+          "title": "South Korea-U.S. leaders discuss security, shipbuilding, and trade cooperation... North Korea-U.S. dialogue remains uncertain - 재경일보",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xRE1QWG1vbzFqeVl6SmR4N2t5TzNOcElNLUVhNmFRN09fWUZCY0t1bXdTNGdITzV5ZldFLWhsdWJwSTNkekJlT2VKNlpsMkowdlhRWjh6Ni1UYkxfN2diem1R?oc=5",
+          "date": "Sat, 19 Dec 2026 11:35:03 GMT",
+          "source_country": "KP",
+          "country": "KP",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KP",
+          "llm_subject": "South Korea-U.S. leaders discuss security, shipbuilding, and trade cooperation.."
+        },
+        {
+          "title": "Seoul Changed Its Security Team, but Trade Problems Remain - RealClearWorld",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0w1THVEUXJfUWJEOFFSckloalJMajA4OE5hQUtKWUpXSXoxajRVR3JRaW1CN3ZnQURaZ1VYQkctRlRsUEFYVDBvVTJGOTdsRjVKTnItckNWN0NldTA0U3Q4UXJkMmhLSkZmRlRMZmhGRHlLNUdVRzRFUThGZ200VUVjbEt4UGp1azJfMUpLQmF0alRIUGhiQkpYRzdxRkdmUk94ZHFEU3JYS241YjgxYVlJYW5jSmo0U2RhVU1R?oc=5",
+          "date": "Fri, 18 Dec 2026 13:00:23 GMT",
+          "source_country": "KP",
+          "country": "KP",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KP",
+          "llm_subject": "Seoul Changed Its Security Team, but Trade Problems Remain - RealClearWorld"
+        },
+        {
+          "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff - The Defiant",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMktWRHFiVUdDUkI2eFdvYlRLOVdHTGU1YXNuajR5THhGMVRjRkp0VFlhZlFLYm1LbDM1UDhJSnpveFdyeVR1WElTTVdsZGxzaWlMcVNkUzltWWhCNHNJYVlvWDZOdUdlTjd0a05CTDdTa2NmZGNEUFh2NkY1RkJIQ1FWaUJFMkJQYmViWl9iNm9pcVQ0U3lEbA?oc=5",
+          "date": "Thu, 17 Dec 2026 23:49:48 GMT",
+          "source_country": "KP",
+          "country": "KP",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KP",
+          "llm_subject": "FBI Warns of North Korean Job Scam Targeting Crypto Staff - The Defiant"
+        },
+        {
+          "title": "(LEAD) Lee says will discuss with Trump what S. Korea can do more for economy, security - Yonhap News Agency",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKZ2RhbE1Fbk1yeFFVRHF3QWt0RkQ0YklQazZWREdKM1k4aEpXNFE5UTBhN0kwRjBadUNTbWFzQlhiSlJudWQ0dGpiWklRRTFwWVlkdS16cGtZdw?oc=5",
+          "date": "Fri, 18 Dec 2026 22:11:41 GMT",
+          "source_country": "KP",
+          "country": "KP",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KP",
+          "llm_subject": "(LEAD) Lee says will discuss with Trump what S. Korea can do more for economy, s"
+        },
+        {
+          "title": "Crypto thefts soar past $9bn to new high, researchers say - BBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5",
+          "date": "Fri, 18 Dec 2026 02:13:28 GMT",
+          "source_country": "KP",
+          "country": "KP",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KP",
+          "llm_subject": "Crypto thefts soar past $9bn to new high, researchers say - BBC"
         },
         {
           "title": "Lee Urges Trump to Pursue Talks With North Korea - Seoul Economic Daily",
@@ -11300,10 +11375,10 @@ window.WTI_DATA = {
           "llm_subject": "Lee Urges Trump to Pursue Talks With North Korea - Seoul Economic Daily"
         },
         {
-          "title": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit - The Korea Herald",
+          "title": "Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues - Yonhap News Agency",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43S29HTVFwMG1YTnFnbUx0VVlZbmZEZlFpeVhFVnJ2dTE0TC1sd1QyOFEza0ExV1FSVENOX0o5Q3YyaFdpV3hvRWlQdjVyQ3ZsRURac2RJZw?oc=5",
-          "date": "Fri, 18 Dec 2026 22:41:55 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yaHFKbU1NUHpRcFRmRFVNOHk0cEdsMnBDZjF4cVFMbGVtSkhQNWdwMG12SnZXTktwSUJhdFdPYXZMMWctVDRkX2RNc2pSb3ZHVURiWFpTbEhFdw?oc=5",
+          "date": "Fri, 18 Dec 2026 11:01:01 GMT",
           "source_country": "KP",
           "country": "KP",
           "category": "neutral",
@@ -11312,82 +11387,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KP",
-          "llm_subject": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit "
-        },
-        {
-          "title": "U.S. should rule out sanctions exemptions for N.K. economic zones amid forced labor practices: report - Yonhap News Agency",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qRVpXeGU1WmNlVi1qUXNBVG5fZTBBbWR5RENjdTJGVjBaVTR5VFRYbFZiT2twdk9NU3M0dkVqbFBBRTJnSGxjQndSejlucHo0VEtoNThqWjNVdw?oc=5",
-          "date": "Thu, 17 Dec 2026 21:59:20 GMT",
-          "source_country": "KP",
-          "country": "KP",
-          "category": "diplomatic_tensions",
-          "weight": 2.5,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KP",
-          "llm_subject": "U.S. should rule out sanctions exemptions for N.K. economic zones amid forced la"
-        },
-        {
-          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea - The Economic Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbHNWUWs3YmdRSjVmaTQ5SXcwaUhlSTJpa0hqeXhkLWw4NFNRZnROTmlZZDJUVUMzV0lBWm9kNkR1cjNhVUtEVHNoRi1fY05Da21pNnpsd2RVSXF4QlJiRUozY0YyMnQxZDg4MXdWTjFidHdkR2NMajZnRXJma2kzUTlqTkVyX0FrZUJYMjNyQmlMTzloUE1uVm01SU1KYnhRS2h3NTdST3RQcFVnMmJfWVdjV3dpbk1FMXE5ZjZ4eDdMLWZMY3NaRXV2SHl6dnV0TnE2bWVqNmJ0UWI4OERWZG9xdlhnZFlVODBrU0d5VzJlWEJlTjRLcnlCSHgzcHhaUG1RT2wxTWMtRFpNbnfSAZMCQVVfeXFMTkxsd0R4MGdFNnhSWDVvWWRwZmZLS28tTzNnZ1NFYjZYWEpmMkROdkozTWNsQ1ZySGI5U3dQNFNqOUR3YjJ0ckRtRkltTWNIeXNsZ2JacGJkVDY5eVJMcVRuRzRiaEZtb3gwVTN0dmNsME1NRHljTjh1TTByZFVEOXljdkJPa0JGTUhrQ1FGTVA3VHJnR3M0ZjRkN0xCQUFFdjRUT2JsTFozY2luM2RqNmNudmRhMjltTi1vN1RPUDhQNU5XSVluQVF0TXBHVEJ5SzhlZ2JVZXNyeS1obXUwajlaSlBDUTRuUjZBSlAxSzQ5UEwyQ2JJajV0aV9yaDJta1ljajBNYXpuc0plQW5kcklfMjg?oc=5",
-          "date": "Sat, 19 Dec 2026 02:49:25 GMT",
-          "source_country": "KP",
-          "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KP",
-          "llm_subject": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troop"
-        },
-        {
-          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It - Yahoo Finance",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN0tvUTRpbUs1YkFES29RWnFyRmZXUHY4cExZZ253RmVtOFMzQlctWVJqaU1XcXVFTVlCT2pyTDZQdjJRWEI4azVuNmUyQmRWc3d2czVPU3loUjF6WE9jWm5YVE91Ri1BWG91V2xfbVc2R0JzUTlFOTlDQ0tpeE9zbFNRX2FJTUNGY1puSnE1UkVsbjNSS0ZQMnNmbw?oc=5",
-          "date": "Fri, 18 Dec 2026 21:36:02 GMT",
-          "source_country": "KP",
-          "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KP",
-          "llm_subject": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most o"
-        },
-        {
-          "title": "Trump expects talks with Kim Jong Un next year after failed APEC meeting - Firstpost",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTZYNmcxTXFPcmNwUjBscEpxcng3eF9CeUp1cXk3NEh6V3kzV2ZZNksyZkFYbHpBZEZOV0lyWEtjb05BdkpSVV8wMkFSbXQ3TUl1SVg3eE9xRmtjODBrb0kyYTVaUktuVERCVGlFUDBESXRPZU9icnVlWm5TVFU4RGZDOHZuaDUtdFNGZHNKT1N4Wlk4QXdLWUNCeWlwbncwd215T0V1SXFiR0d1SWNqNnItODh2bDFWUmfSAb8BQVVfeXFMUG1kR1YxdEM2MHpXeng0ajRUOW02blNhMzZtZmtYd1pUSFdsNFg2Ql9JVmtXQlplM1o0RmpOVE9NQndqOHJLRUhLNVJ1NDhkYkhqRW9NaU5uNnB5OFF5ZF83VW5lY0FsNjV0d3g3eXRhd0JXazhwemoyMlNtRjJpRTUzNi1FbFBIRWFncnVxRDltd1I0d0xRVWR0dVRvOUlMd3pmYXVmODljYjE1b1VvWEwxdk9vcG93RTREWDdBbjg?oc=5",
-          "date": "Sat, 19 Dec 2026 09:39:52 GMT",
-          "source_country": "KP",
-          "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KP",
-          "llm_subject": "Trump expects talks with Kim Jong Un next year after failed APEC meeting - First"
-        },
-        {
-          "title": "South Korea-U.S. leaders discuss security, shipbuilding, and trade cooperation... North Korea-U.S. dialogue remains uncertain - 재경일보",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xRE1QWG1vbzFqeVl6SmR4N2t5TzNOcElNLUVhNmFRN09fWUZCY0t1bXdTNGdITzV5ZldFLWhsdWJwSTNkekJlT2VKNlpsMkowdlhRWjh6Ni1UYkxfN2diem1R?oc=5",
-          "date": "Sat, 19 Dec 2026 11:35:03 GMT",
-          "source_country": "KP",
-          "country": "KP",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KP",
-          "llm_subject": "South Korea-U.S. leaders discuss security, shipbuilding, and trade cooperation.."
+          "llm_subject": "Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues - Yo"
         }
       ]
     },
@@ -11804,10 +11804,10 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "Mexico in Numbers: Charting a rollercoaster year for Mexico’s economy - Mexico News Daily",
+          "title": "Mexico Security - The Herald Journal",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRmJIVHZsN3hpZjV1LWhDcmNfbnItUWtmbjB3Q05hM3ZMTkg4V2RqdlNWeDk5TnFlZXhGVURZZHBkTHY4SGtKYkJxMTU2X2dfTmNxTjJNNzBIUmlOUDlQTEJWNTRqMkh5bEtsdDhLR1lMZmxYYmM4?oc=5",
-          "date": "Thu, 17 Dec 2026 23:27:53 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNblhEWnpoREF5OWZJWEo3ZmFUYjNWOE94UXRtVGxhZWFZVHJVaDJocFBONS1iT3FYMW5wN1ZVbjlRdFN3YUZ4WHlueERFZHFtV085bGJxN1RfNDVaWGJxNkN5WFd2eHJhQnByQ1lIdXVqMnZESDc3eEZrMlY2eW5VODl1bXVzemVfZ3Vta0xVU2hXeU5CcVBDcHh3NDhKZDFmTUE?oc=5",
+          "date": "Fri, 18 Dec 2026 04:53:19 GMT",
           "source_country": "MX",
           "country": "MX",
           "category": "neutral",
@@ -11816,172 +11816,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MX",
-          "llm_subject": "Mexico in Numbers: Charting a rollercoaster year for Mexico’s economy - Mexico N"
-        },
-        {
-          "title": "Fireside chat provides vision of stronger North America - ASU News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHA5VlZza3YtZnplN2djQUZLcGpIcDFKSmNKUlJtRFB3alItclNObVpmak1wQmtPVDlvTWNtYndGSkh1YWZtbHg1NHcxcEdaV3YzTEY4M1RoSFh3ei02TkRGUDFuWlJPMHdET2E5UnlYRTczd0plcGRsREtUUndJX1V1c00yYWRDWGlYbHg5Z3ZaamU0cG5GeWl0LW5iUVJXN3NvREVuVGY1VGFDQUV1aWVfamlIVmc?oc=5",
-          "date": "Fri, 18 Dec 2026 04:06:31 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Fireside chat provides vision of stronger North America - ASU News"
-        },
-        {
-          "title": "Mexico's economy grows 2.8% year-on-year in November, preliminary estimate shows - TradingView",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanBRZ1BZbThTckZBN2hWdmVPYlA0VElUZXVjNmlVWHVaT3FLbUYyM0IwcDgxeVlNRDQtZHJpOE9kMG9IVkc5NVZuckl1UjFEZDNpLTV4bUNpWERXY3RWODFMT0JpUU0xeVBmYS0zUl9pMTAxaEVHZnhLYmgzWkNraXpLOHRCY1JyYjRDeWlvRmlpcFpZb0tQeEVxalQ3LTQ5OTlXN195a3V2LTFpcS1hd3poRElWQ1RGS01BcG5oYXhFTDZZSDNsSUhmU3lMOS1USFRKRDFHZW5TQTdpNVo3VHpR?oc=5",
-          "date": "Fri, 18 Dec 2026 12:00:45 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Mexico's economy grows 2.8% year-on-year in November, preliminary estimate shows"
-        },
-        {
-          "title": "Mexico’s Next Frontier in Global Supply Chains - Mexico Business News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDJ5anFFbkVsME1sdVRBb3Y5T2JZd3lKQUNCRWhWd0pnTUM2cTJiYzdNeUxjOTJfZzlfZG9VaENCQ2kzUDhOOXRjUXAxRUdTc2lVUGFKLTBSdXBXRzRLUi1rNldkdjIwQzJHRWtvVDJobFhDZFp4STBrdTNGckJnVjVYUW56M0J3TGZpNjVJSllEVnpXRGRR?oc=5",
-          "date": "Fri, 18 Dec 2026 13:30:00 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Mexico’s Next Frontier in Global Supply Chains - Mexico Business News"
-        },
-        {
-          "title": "Banxico survey: Analysts predict modest peso gains by year-end, despite recent losses - Mexico News Daily",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVktybTVQZWJjMU1ONXRaaW8xbk41bVlNRnQ3OUhacUhuUzI5REZnTk54QjA0dE5PMWRpT240TEVZcnlkaXBRbmZOWVp3S3Zsdm1TSXRmMjduNndUdzFla3RnZjJzSkV2QXQ0SkJ0cF92Y1JxVld3cVQzb1lRc0ppaUJ0Y25BZw?oc=5",
-          "date": "Fri, 18 Dec 2026 16:31:39 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Banxico survey: Analysts predict modest peso gains by year-end, despite recent l"
-        },
-        {
-          "title": "Beyond the Attention Economy: Personal AI Agents and Trust - Mexico Business News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcm1wNENKZVUwS2VabkpWMU4yaUJYVzdXVGVjMWdKUTZDanV3ZHM4aEM0TjJNc3RYNmtoS0ZRLVBmODRrWkd4eFlYbWY1azN3QUpBUEtYSVNrUnJZMlJ0RUx1SXB5MmVmbXFaRF81bTRDbk9Ob0djdlB4QjNYdVR5Q2FlVTJDaVdTcThFNC1lNGgzNWVNeFIyWEhrRTNjZzJwQW5KMHA4UHFSTUx1?oc=5",
-          "date": "Fri, 18 Dec 2026 14:00:00 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Beyond the Attention Economy: Personal AI Agents and Trust - Mexico Business New"
-        },
-        {
-          "title": "New trade pact with Arizona aims to boost Mexican content in electronics exports - Mexico News Daily",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUllMVElkOWQtWFBaN2VpWDcta3pIZTRmYWFDMUlTd29OWUtodGM3OWl4SUJ0UE93X2loRGl4Z1Q4Rk1zWmVPTWxieDRJaWZYaWM0TUVXS0V4bUMzc1FDcXNuR1Qydmk5N1JuNHJnc0hTM2w2QWFVdU5aM1QzZlllUXpLUHVqRFc5VFdHMUJuWVhUNDJ4XzRveWdCUXNFSkxXekpHeWVlNDJFYUdW?oc=5",
-          "date": "Thu, 17 Dec 2026 21:20:12 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "New trade pact with Arizona aims to boost Mexican content in electronics exports"
-        },
-        {
-          "title": "IMCO Examines Mexico’s Future of Work - MEXICONOW",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX205MHJZcFJyajU0aDlxUVkxRGktZ0dMSVF5Ym1vbkVsS29ROTBSak0yTGNpa3R3Mi1KTlFGaHVMRFQ4YXFIZmZ5eTFLT3ZEZE15TXhrMGw4VndIMnBLZUhWd0ZsYWlEMnJaSg?oc=5",
-          "date": "Fri, 18 Dec 2026 22:33:59 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "IMCO Examines Mexico’s Future of Work - MEXICONOW"
-        },
-        {
-          "title": "Sinaloa Industrial Activity Grows by 6% - MEXICONOW",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0eHRUNERBVWc3WE1jRGJUME9sQkRLSVVBR3ZZTHlzeVZNZWhmOC00T2VZVXhjUncyTklZaVp3MS1CRl9vaWx2aGc2ekdGTDZRanlmeHRxNHNHV21xemI4X1JCMVFMckUtaVJDcmFFdw?oc=5",
-          "date": "Fri, 18 Dec 2026 23:05:42 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Sinaloa Industrial Activity Grows by 6% - MEXICONOW"
-        },
-        {
-          "title": "US-Mexico Trade Deal at G20 Unlikely as Washington Steps Up Tariff Pressure - Periódico Digital Centroamericano y del Caribe",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGpEc29tcDRjbm9UQ3pIT1BVS21QZm9KeVJyVnVWZUdCOEhuV0tmbFRuVVU4bkRvTUpyb25oeGxNUzgzU0FzZlgzaUd1TXZaZDcxNEMzM1dKeXJhdm5rdjFrNHY3eUF3a3o0bjRvSEtQY3ZwRVdmd1RQNXRNcHlGenJSd0hJd3ZJU2ZpRmdnbG1GYTA3T0hxSWd5TU1uMXBqcWZUUnQ1eGs1WGVsSGNQVmJ6ZjhoZUM3WFNDYVlKTGE?oc=5",
-          "date": "Thu, 17 Dec 2026 16:41:25 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "US-Mexico Trade Deal at G20 Unlikely as Washington Steps Up Tariff Pressure - Pe"
-        },
-        {
-          "title": "Guanajuato Reaches 88% of Investment Target - MEXICONOW",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54SzVDcjUzRVZReVRFTTlKd1QydnlPTFNyM2dtWkZlREVQUzF4U2ZMT1VtUm1BeHV5a0FMRGRnV0t1elpnS2xXS1M5SWV3cUY3N0hQRWZNTXo3eWZUcC1rbktGSHhWNWhYZFZSZGZvdmVfSVot?oc=5",
-          "date": "Fri, 18 Dec 2026 18:23:11 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "Guanajuato Reaches 88% of Investment Target - MEXICONOW"
-        },
-        {
-          "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty - Yahoo Finance",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1RQN0pMTGFVZ2UtMUw2aTlrS0MzWFVWaE81TjJwZE5ZS2tGTHdKYjVKY3pTNmVNVVZRU1h2TjVxa3dFNk5pVG1CTWZDV3BNVmF1X2pDMmxtU2NwOWlJdTZEcWg3Sms2TllBTklObnd5RE9SSkp3NzVMZE1vZUZuQk5kSlpJNjRQNHZ0Mi0yTQ?oc=5",
-          "date": "Thu, 17 Dec 2026 20:19:19 GMT",
-          "source_country": "MX",
-          "country": "MX",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MX",
-          "llm_subject": "No deal at G20: US-Mexico freight braces for more trade uncertainty - Yahoo Fina"
+          "llm_subject": "Mexico Security - The Herald Journal"
         },
         {
           "title": "‘Fuming’ mom says airport security dumped 200 ounces of breast milk because baby wasn’t with her - New York Post",
@@ -11999,6 +11834,111 @@ window.WTI_DATA = {
           "llm_subject": "‘Fuming’ mom says airport security dumped 200 ounces of breast milk because baby"
         },
         {
+          "title": "How US Buyers Verify Mexican Generic Drug Security - Mexico Business News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2lqZnk2Qnp0NzQyVDBGaVFTaDNYSWVXQU1laHQzOEhuWjdSMUhpZFBuOEJGU0huWkthVjI0cDVnTkg4aFVLUjZkMW82d0QtTl84VUY4NFRUenI2cHF5eXNDdTM5QllmR0k2YVZnUVY1dTEzdnR2cE5GYmtGeFZUODZVZEJ1UmNxXzhrQzFwdnN2Zl9nclVzSA?oc=5",
+          "date": "Fri, 18 Dec 2026 15:38:53 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "How US Buyers Verify Mexican Generic Drug Security - Mexico Business News"
+        },
+        {
+          "title": "Mexico Security - WV News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajZaaGptNGtqRUplQ2h5cjN3eEJKczl2NzJPTS11RURWQXlBU2lrVS1kNTVDSWVmOU5WTUFxTUltTHFtV3ZyWmxfbUdUNXpwc1JvNlhjZFU2NjhhdHlJdGZlaFVrNHgyai15ZWsxSTk3Qi1HdjlDM0xvdkRNMGZFaEk1LVdUaFJXVllMUk5WdWpHaE1uVTFKUkdBVjNaemZ0LUJB?oc=5",
+          "date": "Fri, 18 Dec 2026 20:13:12 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Security - WV News"
+        },
+        {
+          "title": "Mexico Security - GazetteXtra",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0tHV19OSHFfZ21VQ0x1d2pNb21feXNpdDBwM256c042YjFDbEdnVVdsYTljd1lXbjNCU2lPQmFTLVYzckxZakpOel9fVnVudVhTaklUMkY2emVfV1ZLN0lxcEVfR3RUR0tlVVl6VHFKT2hUVlRpWUlKM3lJanhpbmJhR0pObGFPeW1iTEhIeDlCQ1hhd1M3NUZMbW55SXVjNnZaVGJUMmhuX2Y1S3c?oc=5",
+          "date": "Fri, 18 Dec 2026 20:13:12 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Security - GazetteXtra"
+        },
+        {
+          "title": "Mexico Security - Goshen News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVZ6OU5QX3lheWdwdHBKeVNHc0MwLTcwSXU1TEt3cWFhRjM2YzBhbjZxVkVEZ0x3cVd6SE1CVnJ5YVJENFVDZDFDUU5Ub0JXM1ZFOVU5SU1zeE1Rd3NnZ1BiY2gtVTJCclBTMElla1k4SmpqUG12bzZ6RVR5dXcwVWRXNUhscWJmdGRTNWVuMDZWTTRINmtJZWs0bEZaQ2M0WjFKdU1Dci11X01tRmc?oc=5",
+          "date": "Fri, 18 Dec 2026 20:13:12 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Security - Goshen News"
+        },
+        {
+          "title": "Mexico Security - The Batesville Daily Guard",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkdDZklxN0ZmQUJXVUs5SWY2eExxVFl6ekNPbDBVeF8wdFkyR3Z0eFliTWhzM05ZUjhZS3BDcVAzRlpKUVBsblNTTmdCd2tlUWxyX2pqUWV4WGlBVHlsVGdwd0pZVUdQTmZyNkdZQ1ZjUTcwN1JxVURMQnc3YU1uTG90bzhEMkZNQVBWN1JOZ3o0cjN4cC05S21yTUN5Rm5GRVZGOQ?oc=5",
+          "date": "Fri, 18 Dec 2026 20:13:12 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Security - The Batesville Daily Guard"
+        },
+        {
+          "title": "Mexico Security - GazetteXtra",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDhrcm1rSlhlQ1RlemlSdHZaRWhTajlCaWw3a3lIaklCVjBvZnlfSXBuQWI1QTJlY0FBd0dWQUFIeC1WNmo1YWlDNzZjM0tFSG9xTTJ6Mm0tYnplR3JCRWNvcVpJWW9sRjlmQXRtQUozWjRscUN2VVBrR1RhVzlpVWlZNERRUDdlWUV0VGdqM0VTQnNBazdjNjBMSTR2Xzdjck9kV0xFNlN6eklRQ3c?oc=5",
+          "date": "Fri, 18 Dec 2026 19:56:35 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Security - GazetteXtra"
+        },
+        {
+          "title": "Mexico Security - The Batesville Daily Guard",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEh1NTNjWGtfaXpYM0tEc0NpN3pDcVVQZElGLS13OFpUc1lOckVHRjFocDdnbldZdGZtbThqdmVWME45ZHJOamxpeXlMemI0U0JYWThEQVp6VWFBYTVoczUtQnpJTWUzalBvdEVFSW5BM0dRT0tUbFE5RERhLV9FazBRZlZnbmgzNC1DeV9fbFUwcVR0VlFhNXdQeHdJeklpcGtZNg?oc=5",
+          "date": "Fri, 18 Dec 2026 19:53:29 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Security - The Batesville Daily Guard"
+        },
+        {
           "title": "Mexico Security - The Herald Journal",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1poNjBsWGlsUjZ3bUJkczBPSzRPd3Q1Ui0wcE9MWFBfU0w5dU1GZWVZcFJhSm5mQkdTekljSUFQVFFLYmM5MEZFSWs1MmVZTm5TQU81WTZKM0NwQzBqUU5ZZ2p2eFl2MmtXc291MmMxNTFWY3d4VlZIVjBOSTQ2YlZqUTRXc0hKY2ROZXJiTjRQbUU5d3d4aHV0Z3k3SXByN0E?oc=5",
@@ -12014,10 +11954,10 @@ window.WTI_DATA = {
           "llm_subject": "Mexico Security - The Herald Journal"
         },
         {
-          "title": "How US Buyers Verify Mexican Generic Drug Security - Mexico Business News",
+          "title": "Mexico Security - The Batesville Daily Guard",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2lqZnk2Qnp0NzQyVDBGaVFTaDNYSWVXQU1laHQzOEhuWjdSMUhpZFBuOEJGU0huWkthVjI0cDVnTkg4aFVLUjZkMW82d0QtTl84VUY4NFRUenI2cHF5eXNDdTM5QllmR0k2YVZnUVY1dTEzdnR2cE5GYmtGeFZUODZVZEJ1UmNxXzhrQzFwdnN2Zl9nclVzSA?oc=5",
-          "date": "Fri, 18 Dec 2026 15:38:53 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0pxa3ZJaEpoVTV0MFRnQzhPY3ROMEYxMGUtUVlpLUVLRHhPckpTd19ZOTdRc25HTlRWaWVwU2JJSlNlSnlfNUhxeXY1Rnc0S2NkTExra1BqNFpTeDBNTlV4ZGdYazQzTjVzSDRGVHRXVjlTNWdSVzRXaFItLVpOYWtGMzNfODNKODB1VjJwelZwdE1Ld05yczhnWnBva1pTcG1xUA?oc=5",
+          "date": "Fri, 18 Dec 2026 19:56:45 GMT",
           "source_country": "MX",
           "country": "MX",
           "category": "neutral",
@@ -12026,7 +11966,67 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MX",
-          "llm_subject": "How US Buyers Verify Mexican Generic Drug Security - Mexico Business News"
+          "llm_subject": "Mexico Security - The Batesville Daily Guard"
+        },
+        {
+          "title": "A Mom Says Airport Security in Mexico Made Her Throw Away More Than 200 Ounces of Pumped Breast Milk Because Her Baby Was Not Traveling With Her - AOL.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMXk0SXJ4Y3hSampfLWJWaWxpZmhDR0ROQ1dKV0lNRFNialdMQ1Q4TEpvc2FwN0IwajRXNVNlYmpWUEQtdUwwaFZxdFdSQmRiV1dReUF3YTZZbE1wN3BnRngtdEJWd1hBYUhxb2lJeHdRSWlQcU9xNjlJaExobTBFVWF3?oc=5",
+          "date": "Fri, 18 Dec 2026 20:00:00 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "A Mom Says Airport Security in Mexico Made Her Throw Away More Than 200 Ounces o"
+        },
+        {
+          "title": "Is Sheinbaum’s Morena party buying votes? A perspective from our CEO - Mexico News Daily",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmltcWFUU3JwMVFJdlc2dURhVWxCODJMN2dyR3d6TTkyNzR2YmZyYTlzcERmVXc4eFAtRFp2ZEJIZXJXRjktX085clQta25PbWp1TUVmMVAzU3ozSGNhSDJNSWl0Nkh2czVFNHROWEUtQTVoT21CbldSc1FBQmZhbWdTUjNObERvcURnQS1zbTNGMG8?oc=5",
+          "date": "Sat, 19 Dec 2026 13:00:31 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Is Sheinbaum’s Morena party buying votes? A perspective from our CEO - Mexico Ne"
+        },
+        {
+          "title": "Mexico Freezes $89 Million in Accounts Tied to Corruption Probe - Bloomberg",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUF9zMDdUZ3U3NU8yUGVRZTI5alRxaF9rV3E1ektmM1dyWjEzLWh3OGM3TVl1eThiTTFieDRjd0wtZ2ZWYjZDQWkwMm53YzFldjRCbzlfU3RUQzB3LWJGUFEyaG9rQ1FIdTRqdWpUNDNydWJQM1V6aTk0LTR5aXhWRGVCY1pGdU12RmIzTjR3cVFDSXVzb1JnQXdzZjg3NDdmbF9DWklnREVFeGxydnhSYklSWQ?oc=5",
+          "date": "Fri, 18 Dec 2026 17:45:21 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico Freezes $89 Million in Accounts Tied to Corruption Probe - Bloomberg"
+        },
+        {
+          "title": "Mexico to chair G20 in 2029 as Sheinbaum balances US-China ties - IntelliNews",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3BRVU1ZaklGWDJpRl9ud195Z2psdzVOTFQ1VFBXN1M1NXduMmFaS3R4TndoczAwR2RxUl90Y0tUOXd2Zy1tQTU4TVJpc0ljVVRmaTRYZEJ1cWFicGhmVm9OS0YyeDY4SllJZWE2UW9PM21kcUhrYUVub0VyV3NKazFFVlRLamVoZkY3VVE5RVJHc01ZcS1F?oc=5",
+          "date": "Fri, 18 Dec 2026 20:41:44 GMT",
+          "source_country": "MX",
+          "country": "MX",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MX",
+          "llm_subject": "Mexico to chair G20 in 2029 as Sheinbaum balances US-China ties - IntelliNews"
         }
       ]
     },
@@ -12498,15 +12498,45 @@ window.WTI_DATA = {
     },
     "SD": {
       "name": "Sudan",
-      "index": 4.16,
-      "raw_score": 1.8,
+      "index": 5.25,
+      "raw_score": 2.67,
       "status": "ELEVATED",
       "events": [
         {
-          "title": "Cabinet reshuffle turns into Juba deal reckoning; Ethiopia-side buildup gives way to RSF drone strikes on Gadarif; military retakes Geisan position, both sides reinforce on Blue Nile front; RSF collides with Jabal Marra defenses - مدى مصر",
+          "title": "DHS Terminates Sudan TPS Effective Feb. 15, 2027 - Immigration Blog",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80bnNkNlJVb190SGdFUFdWUnR1SG5MWlFFUWsyQ3NtYk9kNGRIVE9ueGdxc3dMUm5RVnU5eDRKSnZnb2JfXzh4RHpCWGo1ZkNLV3EzSWcyTkR3LS1Mb3lSLU9lQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 13:51:17 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVG1QMms4akJYOFk3ZkpHQkRDMDVvOFZxUW5YODlWQnFZM3BCRVd1TkRudl9JVk51ZGFjXzl3RG1wZ0MzMnJ4SE1fNXNlcHpoVl8wbGNGVl9GZjNXMUQ0TjVuN1lJZ2xmMHpvTDBlNDkyWkJCckNZbFJ5M0ZRelRaTGdXQzF4b3RGemYtS2taSlRpOWdoWE9ZYg?oc=5",
+          "date": "Fri, 18 Dec 2026 18:40:43 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "DHS Terminates Sudan TPS Effective Feb. 15, 2027 - Immigration Blog"
+        },
+        {
+          "title": "AU-IGAD-UN Joint Task Force progresses efforts to secure sustainable peace in South Sudan - UNMISS",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa0lHRFZoQ1pSOUt5VWtvTTY3aFZrNWs4UzhKQXdsY3RTNUptZEs0VGFVNER0OVQ0OU0xM3NTbEQ5QjF3cWdtUTNRektpalRFdVl4YkJrMENETGthbEljb0tDWDFaSmtwZmxqbTgzTEdYOUphaTA5Y04xSHAzbVN5anExeDBScEwyU21TNXFkZUVaTHBNazFRYm5zMHo3U3ZRSzhyRkRnRWJnUS1GUmwzTHFBVWI1U1VkMGM3SmI3UGh6NE16OEE?oc=5",
+          "date": "Fri, 18 Dec 2026 18:48:37 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "AU-IGAD-UN Joint Task Force progresses efforts to secure sustainable peace in So"
+        },
+        {
+          "title": "UN chief warns of regional risks from escalating Sudan conflict - A News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUpZcnB3elJXNFJwVlhQelhtWVdaLW1uQ2pIVUpmQlJ2YU5EOHpUOG9Ndjg0anZJM1NxQko3aDRDOXNUbmhOY2hZd01Sb1kySTFySElKQWVPWlBxV2FsLXRIRW9BU1A1R0k2dWtWci1IRDYwLTlzQVRWVkdjYzkycG9xQTBTelN1WUVJMW14d3U3QUNvUGZocXVySHEzbjRCMWhjbjNhQ1rSAa4BQVVfeXFMT2c5bEU5NUk3OXdPMkdhX1luVXBPU0dmUmQ3ZFc4M3U1eE11elZHOFVwNUpGSncyR2dLUlYtTzZzRXk2Wk9nekd0T3BvRy1hR045ODk4N29lMUxsV1FVZkdvaV9KQzdXclRRbGJoUU5Id0Z0bWZ6QXc1MDQ2ODltdnJsaHJ6ck5HeHl3eVBUR2thTkVHaUo1cHpXOWZsZUpZUThDMVRyM3hfMUdIQjB3?oc=5",
+          "date": "Fri, 18 Dec 2026 06:20:45 GMT",
           "source_country": "SD",
           "country": "SD",
           "category": "military_conflict",
@@ -12515,13 +12545,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SD",
-          "llm_subject": "Cabinet reshuffle turns into Juba deal reckoning; Ethiopia-side buildup gives wa"
+          "llm_subject": "UN chief warns of regional risks from escalating Sudan conflict - A News"
         },
         {
-          "title": "Opinion: How capital flight is draining South Sudan’s economy - Eye Radio",
+          "title": "Argentina Moves to Add Sudan’s Muslim Brotherhood to Terrorism Registry - Modern Diplomacy",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53UGFLaUIwd1dJRGlqcEZlT0d3YzVmQ2lHMnA2YzJTQmdEVDRzanRVVGNMTGNfX1BFSC1GYzM5WEZyMDVTeGlSOWRxZUp4OV9HcjJuSHg2cWdoeVBwc3NiNTlFcTgxcU11c2xvYzhDdXpoQkV4RmtoZVE5ZUVYZ9IBgwFBVV95cUxNS3hoSTYtNi0tclhGdDZPZ1FXT1dFQU9jTlA5aHFDd2txbG5BV1p1cWEzSUtXcUQ4a2g2OXZvOFoyU1ZMWTZzM2FscHNmTkxDZU9uMUxRQlliS256Nmg2R2dfcTlDbVlKTV9aTjdxbVlPajJVLXJ1VERySmZ2dklEMW5IUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 15:09:57 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXJCVmwwMklvdmVpOGlqd0Q2QlF0OTZIRExPVmV3Uzg3NzJEQUt2cGsxTm14N0dSb2NRbjRhRUl1N041SXp4UTQ4cGhnRmdmSDk5d25jSEh0YXhrRGtWM2FUb1Jqa25fdFRIUzlRcjUzWE1rQ21VbTBjQm9XNHhhS0JubXhvQmJ2bUdXZzU4SkhmaGFkSUNWR19raWpKSnFzdnBMUW12OXh6TjZiWHc?oc=5",
+          "date": "Fri, 18 Dec 2026 16:37:41 GMT",
           "source_country": "SD",
           "country": "SD",
           "category": "neutral",
@@ -12530,73 +12560,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SD",
-          "llm_subject": "Opinion: How capital flight is draining South Sudan’s economy - Eye Radio"
+          "llm_subject": "Argentina Moves to Add Sudan’s Muslim Brotherhood to Terrorism Registry - Modern"
         },
         {
-          "title": "Chad: Relocation of Sudanese refugees puts pressure on essential services - Zawya",
+          "title": "Guterres warns of regional escalation in Sudan | Africa News - Yeni Safak English",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOXp5YVZJZnB5enBMRHJqYWZOT2FQSklOVE91MEZabUpvYTQ1Z0tzWG9Tb3owaG9rRm5Ca1BmelZXMFVLdzhIZE80Q0d4VEd2Rzd3SmlPMDRoWlFrRWJONVpESVJ6a3VwaFRTMUF2UHlLTVFMUVVfOG5xYTViSThMVWFEZ09BWEx1ZDZMTVNXa1Jxd2dUbDdqUzNHTzVOcW5iMnNlSmNpRFFsZDFnd3BJZ2xfZGh6aS1hYjNlUGVWblQ2b2ZrWlRYRVZ4RHJzNGMwWjhWUWFyXzA?oc=5",
-          "date": "Sat, 19 Dec 2026 10:41:00 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "humanitarian_crisis",
-          "weight": 3.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "Chad: Relocation of Sudanese refugees puts pressure on essential services - Zawy"
-        },
-        {
-          "title": "South Sudan: Under-Secretary-General for Peace Operations Advocates for Progress in Peace Process and Unimpeded Delivery of Humanitarian Aid - Zawya",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQREhyMDR1czMxMUx6ZTFMdHlBUVpTM2UzMFU5cDNyUUJfNHAtTVhDdG53dUJjRTJoYlN1V01yclZqdE9CSlpWLTl0WHY5TzBKMkd0bkJ4UWNBOTJfX3FIcGF0eWg0bG9Zd1drOHFtSEF4NVZjYnMzbURNZHNTRkdJeVRCX1JLbXVCektqWEVsTXltZzQ1TXNISWJIUFFobmNUc0RPdWNzWGhUd2hIVkJpRTRuTUIySzMwTmRJSVBXc09tdUlCeUtPLUxxYU80Rk04bkhlNkg2QXEwY2hpVU5xa3dvN2tSLUx2TUcxTGZLUWQzdTV0M3dSazJhbFg2MHFpUk16dmxvQzFVRk9vQ3VqdDJRZkVLN2FZOTdhV043ck1Sd0FfWG1iUGZxdTljNk9sOHc?oc=5",
-          "date": "Fri, 18 Dec 2026 10:31:00 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "South Sudan: Under-Secretary-General for Peace Operations Advocates for Progress"
-        },
-        {
-          "title": "China-South Sudan trade hits $1.95 billion, up ninefold: diplomat - Radio Tamazuj",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlo5dl9KejF1RkhsY1NOa3FaVGZnd0c3YWxiSmkyamFsR2RHQWNCdElOaW1BX3FLeUh0amxRUHktZHhkUU9UQjQtenBhNmtiY3kwNGZXNy0weWQxTE9FT0g5azBLOTRpNWtfNEFJZHE5bEFyc2JBWTRDdlMwMkdnTm9nZnZqN0dqSVdxMm5zaWM5SzAxSFJVRGRSWVVubkM1UFZPbDVaYkprSWs?oc=5",
-          "date": "Fri, 18 Dec 2026 07:27:33 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "China-South Sudan trade hits $1.95 billion, up ninefold: diplomat - Radio Tamazu"
-        },
-        {
-          "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN - GhanaWeb",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNazU1dDR5aWxISmFIRDhxM2QtT2VWR1gxR2dXQ0Q1aFdkdTBKN0o4cXVFS1IwMzBlQTVvVFZWam1JSEJUNkNXMldhRk16ZkNNS1QzNmtpa3JkaExyalMwdUJxU0k0M21RTkRzdDJjdkU5cDhucGIxUGdvRjJGSUg3Q3drcEJkTDdvZmJmbWFxOTB5Yk8yN3lLcmlCQ2trOEZvTGJxaXV1VGR5eDJheHp5VWEwaXNubXcyUERRSmM0cw?oc=5",
-          "date": "Sat, 19 Dec 2026 08:58:26 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN - GhanaWeb"
-        },
-        {
-          "title": "Whose Interests Does Sudan’s War Serve? Egypt’s Strategic Calculations - ENA English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JTmRWWWJCcHhBeVVzUmZBcWdKYlltNHp3cGxvQlQ5Wk9HWV9OVU9udFpZa3NfR19EOHFYazA2MUlFRnVqV3pSanlxUUdwYkhMQnJz?oc=5",
-          "date": "Thu, 17 Dec 2026 19:58:50 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2RPS3l6eE1yOVRoZjRrMWNqczBmaURzbmpYNUh4Q05TWG9KWDNlQm5xQ2VfdGlfcWplcUpDRzI5dEpOMS1DT1BDMWdXUVU4UWRtMTdwZE1MNEc1NDhFNWtjdzNaUmVFbWRGSDl0ZmV6MW1mV2ZxRmxydzR2UTM0dEIteXhNd2JaeDY2Q0dn?oc=5",
+          "date": "Fri, 18 Dec 2026 06:41:40 GMT",
           "source_country": "SD",
           "country": "SD",
           "category": "military_conflict",
@@ -12605,13 +12575,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SD",
-          "llm_subject": "Whose Interests Does Sudan’s War Serve? Egypt’s Strategic Calculations - ENA Eng"
+          "llm_subject": "Guterres warns of regional escalation in Sudan | Africa News - Yeni Safak Englis"
         },
         {
-          "title": "South Sudan: Women Call for Equal Opportunities and Greater Leadership Representation in Bor - Zawya",
+          "title": "South Sudan heightens security ahead of Christmas, New Year festivities - Radio Tamazuj",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRXo1Uzk0STl4QmFINWpjM2NyeW9hSHZuMWl3Q1pseE8wbXhoYTU5X1JNbXJmWkZOMVB1VmkzNlRPNzdPQmxpQTdBa1FNdlJHbW5yeVNKMUZsbDJXbF9CYjdFTWEzSTQ5V3lNWEMtdmlWYUpJM0JDNXZyTndQSE0zZnUxSTQ1Q1dQZFlJOXhqemw1eFB4Q3FiZU5NT1FtNUlTX2JjVTE2Z1dteUtCb0ZfWHE0bEpzNjM2REdIdjRORTk5X0RraDl1S084YnR3MzNMbzhFTWhOOUFjT3BUVHZvMGhhNFloWm05bWRBeXd3bVdfdw?oc=5",
-          "date": "Fri, 18 Dec 2026 10:11:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDRHbEc4NDBaOE1oNDVpQ1M1eXk4enppczFpZWctcmR5eVhHM3BiOWs5NVpFLVVOWUMzWnRocWFlVVhGZnhQR3doRmphSWt0RXZVeHg2SkFkdEdqX1JYdGowYmRJU2Vsc2stbno4R2hjWnlZaXYxYS1ib2dRdzN3Sk4tNnYxYmFOYjZoMWVxUmFHZ1JCOEo5b0VzdnNOQ1RfRFpHZFl2UHE5MVhyNFl4Q1lwbFJpQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 13:03:43 GMT",
           "source_country": "SD",
           "country": "SD",
           "category": "neutral",
@@ -12620,28 +12590,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SD",
-          "llm_subject": "South Sudan: Women Call for Equal Opportunities and Greater Leadership Represent"
+          "llm_subject": "South Sudan heightens security ahead of Christmas, New Year festivities - Radio "
         },
         {
-          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals - PBS",
+          "title": "Why is the UN warning that Sudan’s civil war could escalate into a regional conflict? - Latest news from Azerbaijan",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkxzcU0wTFc3cEZjV2J0QmFWUmgxSDR3RTI2ZVBGRDJkd1cxTXFMRzFGSVRUTjR1VWtwUncxalU3b3RlRzdHcGRzSElsY3FNXy1jQWJMejBLQmdBdExQRDhkVmI4V0RzWnNwTzloU1FmejFFZTBPS0JhZzZFb3VVUFYtOEJsV0VhYkNUcUh1YVRmWWNGWHU2WDlVN3pJdVN0S3JNTm1tRFZSNWx1Q01GcGVvWmVadEMzVVE?oc=5",
-          "date": "Thu, 17 Dec 2026 18:17:44 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "Trump administration is ending Temporary Protected Status for Sudanese nationals"
-        },
-        {
-          "title": "What are Egypt's red lines in the Sudan war? - Tomorrow's Affairs",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZmJ4OEcxZ3FYRzdfZXFMckhrYzB6TVQwSFNRbVpzclZjbklKVV9JdVl6QTVpTjdvZ2M3NTVreUpveXcyRDVSNTBIX3BXVlVISFBxa21fWUFjdldOR25XMUVLbXV5dmpqYWdXRExvNk9aakdNUHpiUmxVU2c?oc=5",
-          "date": "Fri, 18 Dec 2026 15:18:26 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWlCRzUzYXhBS3ZpRHY2YTctLU55SmtHY001c0EzY2JBbzVwM1Ixb2hsa3VrVDctN1NkWWxSTU45VG1sVUctM0hSMjdERnlOQ1hLaXR5c2ZqUFZ1Tmd3RzNSWXRRMGh4MnptZkR5ZndCQTFHZDd0UFE1RHBTNzU0MTZMajJXSFp5bkVsS21rdG1XTENROTc5dEpTaER0Ymp4cGx4WG5zbw?oc=5",
+          "date": "Fri, 18 Dec 2026 00:53:10 GMT",
           "source_country": "SD",
           "country": "SD",
           "category": "military_conflict",
@@ -12650,37 +12605,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SD",
-          "llm_subject": "What are Egypt's red lines in the Sudan war? - Tomorrow's Affairs"
-        },
-        {
-          "title": "Sudan’s Democratic Bloc rejects outcome of Kigali political consultations - Sudan Tribune",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TeWVBTWVOLXI1Y2cySTNhUFBLd19KMURrdU5MNXQ2dXAzLXBJLXBZZWwwWF9hajZKUUlRVTZNeVl0dGwxSHJFcFkycXJZLUps?oc=5",
-          "date": "Thu, 17 Dec 2026 20:42:57 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "Sudan’s Democratic Bloc rejects outcome of Kigali political consultations - Suda"
-        },
-        {
-          "title": "UN, regional blocs call for urgent humanitarian truce in Sudan - TRT World",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rWm02eWlLeGNuYUVsVHNmZWQzNmV0M2diVE9DMEc5eUtVdzhsdmpPZkdUWjg3bVZlLWtpVlo1NlNCeGZxeENWWk1BTDkyUXhqUndsWXpZVGU?oc=5",
-          "date": "Thu, 17 Dec 2026 17:58:48 GMT",
-          "source_country": "SD",
-          "country": "SD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SD",
-          "llm_subject": "UN, regional blocs call for urgent humanitarian truce in Sudan - TRT World"
+          "llm_subject": "Why is the UN warning that Sudan’s civil war could escalate into a regional conf"
         },
         {
           "title": "Argentina Blacklists Sudan’s Muslim Brotherhood as International Pressure Mounts - EU Today",
@@ -12698,6 +12623,81 @@ window.WTI_DATA = {
           "llm_subject": "Argentina Blacklists Sudan’s Muslim Brotherhood as International Pressure Mounts"
         },
         {
+          "title": "Daily_Brief: #UN chief warns #Sudan conflict escalation could threaten regional peace and security - Addis Standard",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DLTBLQVlIS2dLMkE1TEJRb25BTmV1bW9PcENNQkpPaGJrN1pCX2tjQ2xHRlpRR09fN1pNby1PNG41bFR5eTlraGNOLTc5cENDb2c?oc=5",
+          "date": "Fri, 18 Dec 2026 05:28:59 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "Daily_Brief: #UN chief warns #Sudan conflict escalation could threaten regional "
+        },
+        {
+          "title": "Interior minister announces tighter security for festive season - Sudans Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLW9rUTVqMFppN2Z2bWRrLVJ0NkI0VGZOc0cwNFIzdkN0TGtod093MjZjcE5jVVNEaUFRTERXYXFqV2pISnl3a1J5Z2tUUDlrQ0hmalk4aFJSQjdjSkxUTm51dlo4eFg5WEZKbGV3Q19FWHJnb0MyRnAtWVhJakQwdU56a3BzZGRTcDRnVmFhMGRoQk8xb2c?oc=5",
+          "date": "Fri, 18 Dec 2026 11:50:59 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "Interior minister announces tighter security for festive season - Sudans Post"
+        },
+        {
+          "title": "Sudan tops aid group's crisis watch list for fourth straight year as 34 million people need help - DW.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVgwOFJqNmhFYzhFSGRiWFRpRDMydlE0eHp3Tk4zZThyeFpOTWF6YkZNU2tBWGpfTml4aUZTZDBKNmhOV1NqWWNJeTJTa192b2FDeFJ5Qi1PSy11ZVhMOEhzX1dCUlpzNEhtNXB3NDZkWlM3ZFUyc0E0M3pOSkxTOUVsOVhQOHdGeHdZ0gGLAUFVX3lxTE1yenlDcE9USzkzdHBqa1ZFRnVsMjNQYjNFZHhUMmZDOHZ2azNIbEdGaWlEYlk0TDJzUW56WklOLXVUNGNIOXVQZzRyN2NqUFRqOS1YNld5UU81QmhRbktpSzRKbDJtMk1fZkNSdjBoN0dPZzFNbEdoRDJqTHlNMnJSbXpkdTh1MTBvM3c?oc=5",
+          "date": "Sat, 19 Dec 2026 17:03:08 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "Sudan tops aid group's crisis watch list for fourth straight year as 34 million "
+        },
+        {
+          "title": "From Washington to Buenos Aires: The Expanding Terrorist Designation of Sudan’s Muslim Brotherhood - EU Reporter",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUFFUWpsYTR3d2Y2cTQyQTFrdFFUczlydzhJd09kVTF1S2dvQndfaUhud3Y2bld1c0lQMmpYNWljakViemJsSy1PRVpNZTRhZ05kUWNPQU5FbHh5NHctR2dNWHA3TGk1S3pRMDhHb05EYjNkaTk5U2U1alROSk9CTjFWczlrcXZoeEtYR3JXV0lkU3lwS1o3R3dOOUJOZ2FscmZqem1TcWpNOElUeTJuOUNMd0tseHJVdm8yV1c1cjYxYVlRblYxdVZiXzVlZkU0QnFlYVBxX1kzT3hfemVGLVVuZDI?oc=5",
+          "date": "Sat, 19 Dec 2026 16:19:26 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "From Washington to Buenos Aires: The Expanding Terrorist Designation of Sudan’s "
+        },
+        {
+          "title": "What are Egypt's red lines in the Sudan war? - Tomorrow's Affairs",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZmJ4OEcxZ3FYRzdfZXFMckhrYzB6TVQwSFNRbVpzclZjbklKVV9JdVl6QTVpTjdvZ2M3NTVreUpveXcyRDVSNTBIX3BXVlVISFBxa21fWUFjdldOR25XMUVLbXV5dmpqYWdXRExvNk9aakdNUHpiUmxVU2c?oc=5",
+          "date": "Fri, 18 Dec 2026 15:18:26 GMT",
+          "source_country": "SD",
+          "country": "SD",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SD",
+          "llm_subject": "What are Egypt's red lines in the Sudan war? - Tomorrow's Affairs"
+        },
+        {
           "title": "Sudanese Groups Agree in Kigali on Immediate Humanitarian Truce - ASHARQ AL-AWSAT English",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRFV4d25BcFRKNEVCcnk2NXFXbjJLTlhoYThpNl9VeC1ONWwyNTJxSktNMFJUUjdnRmszYnlLbHR5ZG5UM19XT3gwQUtLbHhQYnRZUUFsSVEwSS1xYktmcE5BeW1iM1BWUkYwQWk1S012RGNNUWsyUWxEcjU3WnlfNUMyX3JWUkZsVlZtWXV4U1ltUjB2cFBOZnVPam9NOUFrbEJYb25n?oc=5",
@@ -12713,10 +12713,10 @@ window.WTI_DATA = {
           "llm_subject": "Sudanese Groups Agree in Kigali on Immediate Humanitarian Truce - ASHARQ AL-AWSA"
         },
         {
-          "title": "DHS Ends Temporary Protective Status for Sudan - Floridian Press",
+          "title": "U.S. terminates Temporary Protected Status for Sudan - Peoples Gazette Nigeria",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONGVYTkR4STNvcnVrQmwzUFRkcHdWSXRPTEppeFF5a2dTWDd5OXVfUG9ocnBXNzhMQmRsOU1wZXNLbElyQWdpa3c5UTMyXzNzM3RLNjNuSkZJam1OcE9taFUxeWNQemdwb29aU21RZWpzcHB5OVFMR0xhQklqaTQ4UFBNZHExX0Q2cWc?oc=5",
-          "date": "Thu, 17 Dec 2026 16:41:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS2RnYmtEa0ZXSUhiYjk5ZGxHVTNDVDZTMTRQUFcwdEdiVjhQRWhOdVF2cVVZemJYYTRoSF9sX1Q1MmRVak1TWl81dVdCblRjQm5KRk5MZHZtQm5OWk5xcDNnT2NVelVIeDEtZzFZWldhcDBPUVlZRFJieWxoUHU1cA?oc=5",
+          "date": "Fri, 18 Dec 2026 03:12:46 GMT",
           "source_country": "SD",
           "country": "SD",
           "category": "neutral",
@@ -12725,7 +12725,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SD",
-          "llm_subject": "DHS Ends Temporary Protective Status for Sudan - Floridian Press"
+          "llm_subject": "U.S. terminates Temporary Protected Status for Sudan - Peoples Gazette Nigeria"
         }
       ]
     },
@@ -13202,10 +13202,10 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "Experts say anti-immigrant sentiment in South Africa contradicts economic realities - A News",
+          "title": "Experts say anti-immigrant sentiment in South Africa contradicts economic realities - Anadolu Ajansı",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeURReExnVWJfSTVxY1BxQTJXcWVmVG41OXB1c2c0WXVuaWMzYTY4V1ZscXhnZEJRblRsa2dCeUwxNzFCbEI2TkVibTZCekxQM2VDREJ0WDdkWjRYdzZVRzdHbnFBUlJEUXZQY0UyNWlCREVwVUVEeW4wRmtPaXRfLVhoNWZDU3g4Tk5Pci1XeGZSeUo5RU1VTTFMQzRIQUs5UXlDY25oLVNPckE4MVp0MEJiQmNCQkpRTWhRendVWjJpc2_SAcgBQVVfeXFMT1V6akV3cW5oVE9uN0RJRjhrbnhfQWN0UjUtZ3NrRy1IeGF1MzJiWUtCMm1sOGxrRnM4RlhqaEhPaW85a2RTUlRIX3NyQ1h5aGFZdFB6LU5XVVVWSUxoVWI1UkhhV3U1TnBZc2U2R2gyMmxsLTc1RnhXYmdRNWotUndOVFZINE5oQmpFSm9kWFE0TDljckFfNndkVGY5QnEyRXE1V3c2Q3dhM1djaDh0NTF1X0ROTVJIZ3lSZ01hTks5bGg3d09rM0o?oc=5",
-          "date": "Fri, 18 Dec 2026 12:31:15 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTkNfbVB0YS1KbHB4SFRETWwzSnZyMENFbld5RDBCSnJZVHJFS3lYN1Y0UHRDUmw3Mzk0MXlQS0c5dE4xck1vRjNVQWpKN2NrbkVaalZrWnVObG9QV05pRkVGX2x4OHlmc2k1cVoxRS1iYzJPY3dtbG1EanY0bHJUSXgyd1ZMXzc2SHNiTlo4ZE1QbHFETEdkY3hhS09lX3VXMU96VVdFTzhNMVg1dmJwTVRNdWJkVHRNTFA4?oc=5",
+          "date": "Fri, 18 Dec 2026 11:02:06 GMT",
           "source_country": "ZA",
           "country": "ZA",
           "category": "neutral",
@@ -13215,6 +13215,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ZA",
           "llm_subject": "Experts say anti-immigrant sentiment in South Africa contradicts economic realit"
+        },
+        {
+          "title": "Building the New, Transforming the Old: Africa's Two Fronts of Green Industrialisation - UNU | United Nations University",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYms2TGFuSHhWd1RaRXVyVDd2NkZYMmtqUFdBa0c3dEY5dVZTZVZabnc2R2JFZWdueVQ4Vl9VSEZwYzFVdGFkVUVTLWJFbUNRMlJQcVo3Y1lnQzVpOGtWV01MYWdUVDRURXFhVzRDNUdic25BTzU1NHFOMkRCMUpESjZWakJBel92SkEwTTVEZTBheEYwT2pWc05QUW1SMHR6elBmWTRaMmV0RGJFbzJpdFBmZ3Uzdw?oc=5",
+          "date": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "source_country": "ZA",
+          "country": "ZA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ZA",
+          "llm_subject": "Building the New, Transforming the Old: Africa's Two Fronts of Green Industriali"
         },
         {
           "title": "South Africa battles festive season cargo backlog after cyberattack disrupts five major container terminals - Business Insider Africa",
@@ -13230,6 +13245,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ZA",
           "llm_subject": "South Africa battles festive season cargo backlog after cyberattack disrupts fiv"
+        },
+        {
+          "title": "The government wanted to grow the economy by 5.4% a year. Instead, it has grown at 1.19%. - Daily Investor",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXlEWmVVZmxyQUFmb2dvLVFVbW5EeTg0eUxNaW1tQktES3lia19sMkxHTGhET0NlV3gxUWJrcWI5MVdXWUhsdVEwUjZXenYtUm9sVkVNWmVKd0VDSE9aRG9PUGh5WFQ5emxFa2ZzVjIxcWZwNkFKQVgzWUlnVndtcTltNllLekNwVWQwN0V0aWpHNHJIYWpYVGg0eTNQNzUya2ZzTExaR21jS0hCODI5QjNxcl94Y2hES0tEOHlwSnI2Mm90N1NYaHRLbw?oc=5",
+          "date": "Sat, 19 Dec 2026 14:00:00 GMT",
+          "source_country": "ZA",
+          "country": "ZA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ZA",
+          "llm_subject": "The government wanted to grow the economy by 5.4% a year. Instead, it has grown "
         },
         {
           "title": "The AI race: Can South Africa turn adoption into growth? - thenational.co.za",
@@ -13262,51 +13292,6 @@ window.WTI_DATA = {
           "llm_subject": "Inside South Africa's booming music and entertainment economy - IOL"
         },
         {
-          "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right - News24",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVA5ZTM4UElMVTFiR241NzZ4aTFUSC1SLXRuT0tXOUpWNk5KMFBwNW1uVXZqTHdGZXNzQXJjQXhzd0o1bklUSWx6dXYwVWtKaDZBVDNUVDdwQVNZQjlCNWllNVliLUVYSktEekZqZ2NoUkFFSEItYXM5RlBJZVB4U0l5RzhKMnB2M1RmVFdCMGJPSFlFUGJmWmp1enlhbi1rUGotcUN3M01oanpyUmNLUndJYnV4UEZqVUw2VUJjMjBEUFBCV0wwR3JaSQ?oc=5",
-          "date": "Sat, 19 Dec 2026 08:06:04 GMT",
-          "source_country": "ZA",
-          "country": "ZA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ZA",
-          "llm_subject": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re ri"
-        },
-        {
-          "title": "South Africans are Getting Poorer Under Ramaphosa - The Common Sense",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlNpdVE2ZEdUUFZmZV9ETDlkVUF4VndMLW9Mb3U1c3Y2Q2NwSHVhc28wbFk5cDZhdk91NG1zVnhya2Yxb2lfM0FPSUs0UTBBdWk3Y3Z1VDhaV2RvbTV3eUNrZXh4aEs5Yi0yN0tLZ1N4MlFZTHk3ek5Mc19QZDNVYlZaYVZsN2dZeWhEajRQdWdBZnZTZU1CU3hqa0ZXekNQT1RGUi12Wm0?oc=5",
-          "date": "Sat, 19 Dec 2026 03:00:31 GMT",
-          "source_country": "ZA",
-          "country": "ZA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ZA",
-          "llm_subject": "South Africans are Getting Poorer Under Ramaphosa - The Common Sense"
-        },
-        {
-          "title": "How the US G20 summit deliberately silenced women and sidelined South Africa - Mail & Guardian",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORG8waHFiek1NZUszTlBKMmhrTnlHLTFxWnYxVndCNFVEWVppT2lnbjlFTzNMQXI3dEhjZVBkX2JSNmh3YV94S296ZVl0Q284YTlDZ2p5VGh3MTJhb093SVdWam41a1IyQVVNM2ZZa04zUHhhMnVJNmxYU2dfLW8wOTBCVkNYWlhsVGpkRVJQbUJ0QkttT2Vn?oc=5",
-          "date": "Thu, 17 Dec 2026 17:08:36 GMT",
-          "source_country": "ZA",
-          "country": "ZA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ZA",
-          "llm_subject": "How the US G20 summit deliberately silenced women and sidelined South Africa - M"
-        },
-        {
           "title": "South Africa Must Turn AI Ambition into National Capability - Mail & Guardian",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTBIdDJYdkU0MlBtR1V5NzlKZDZLT2QwX2tQb1JaSFJnX0xKc2hiSElnbDVQVEJybTBXbDQzSjFfeFotZUFyODJPLTFYbm9DbWtvdzlSOUFJSkpXZ2hSRHVsNzBNb3pRdUZJNHA5aXR4dW5OXzIyN2RRQ015NHl1TGFkVERpWUhneVo0WWRYdWxOLXNEU2Q0RlJOM2ZGeHRfWGlIY2Fn?oc=5",
@@ -13322,6 +13307,21 @@ window.WTI_DATA = {
           "llm_subject": "South Africa Must Turn AI Ambition into National Capability - Mail & Guardian"
         },
         {
+          "title": "SA economy grows 0.4% in third quarter as mining slump persists - Windhoek Observer",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEdreE5pTlp5UkVjXzFjXzVMd29UOGdfYlhadUNLVVd2eGRhenpzVEhMOEJISDZEY1EzdmJYWXpkQjRZNFVXX3VUbm1OUi1qaWl6dHNuUXl6WW1HTDFWN2JaYlBhUUg5aVdBTndyZFk1QU5raEp1dE5INXhQNVpaeWkyQmZUSXhHVmo2U1g0cWNMMm8?oc=5",
+          "date": "Fri, 18 Dec 2026 02:55:40 GMT",
+          "source_country": "ZA",
+          "country": "ZA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ZA",
+          "llm_subject": "SA economy grows 0.4% in third quarter as mining slump persists - Windhoek Obser"
+        },
+        {
           "title": "DA’s Ryan Smith blames organisations representing farmers for South Africa losing its AGOA benefits to the United States - newsday.co.za",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjlRdUMyV2VGblgtc0xsc19sbktDQmJkR21yQzFPMFMyb181Yk5aMzFWUTJ5MkFkb19ZWkJxa0lyNFVvR2JYRjIzSHF2cW54ZnZqX1c0S2VjY1htVjNKZXdMaEZlM2NXZ2RXNnJvXzVpaXg3VVpFakVxb0ZDYm5Jekc1WWZpM0lBcG9jaHh4V0dnMEN0Mk9LUW1BU2VKVEtIdUpjZVljcTdCZnNCa0VPWDF4Y3hSRDI1d0l2QXdfMk1TclRNWlJoQVJZbWF2ZHd2THQ2eVFLZnNSMjNzZ3Q0Slc3cDZVQWd1c2tRUTRDcHJCbm8?oc=5",
@@ -13335,21 +13335,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ZA",
           "llm_subject": "DA’s Ryan Smith blames organisations representing farmers for South Africa losin"
-        },
-        {
-          "title": "Nigeria spends more on US cars than South Africa, Japan and some major countries - Legit.ng",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmtNUWExaURoWGlBaUFoVWg3ZXJEU29uY0VmTnRUY3JKd2xGVWxzUjNHZGFLT0ZhUXhWQjltNTg0bUpJdXNHOWFBMUpzUk9TZUVROFd4ck5WRS1GeWRjN3IxQmVlSVMwbWwxY18wN01wWFo2QVVzanQ4VU9sVmxxUFFEdkdQUTNhRmZWbEJDUW1KMnAxSlZSaGIzS1lzSHE1WnFDbThUWXdzVldHcEJaQ3poSlRESXdIT0c4em4yRTVWcFh5Q2JKVDhjUDJIT2M?oc=5",
-          "date": "Sat, 19 Dec 2026 09:26:23 GMT",
-          "source_country": "ZA",
-          "country": "ZA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ZA",
-          "llm_subject": "Nigeria spends more on US cars than South Africa, Japan and some major countries"
         },
         {
           "title": "Transnet’s latest cyberattack highlights the limits of SA’s preparedness - ISS Africa",
@@ -13397,6 +13382,21 @@ window.WTI_DATA = {
           "llm_subject": "Beyond the mountain pass: BMA strengthens border security, regional cooperation "
         },
         {
+          "title": "Vumacam helped catch hundreds of crime suspects in South Africa — Here are its top busts - MyBroadband",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY3M5a1o1dHk3SzFoblZTZENFZi16YUxabS1hQlVZdGVpOThDd3JuZUJLNUlBLS1lTWtIaHdWMWJJX25sa0NnYTRvRDhoaFB0M3dKT2pLeUh1OG5VVzZ4NzU1Nmlmdm5xUXF2WEx5WjNfTWl1eFVrRlprUEloRl9ZSjhsUHJ4c1dEWkxVOXp3WkZyTVJUc0dtUDVlQnRCMDk5VlhMTzZ1UXh5U0l6MzFlY1pDbHhPUjgxZUw4Q2ZMbGk4TTJ5N2plc0NYei14cFFLYzh4aw?oc=5",
+          "date": "Sat, 19 Dec 2026 16:03:23 GMT",
+          "source_country": "ZA",
+          "country": "ZA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ZA",
+          "llm_subject": "Vumacam helped catch hundreds of crime suspects in South Africa — Here are its t"
+        },
+        {
           "title": "One home security gadget South Africans must install to stop burglars while travelling this holiday - MyBroadband",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdFItX1BoRjgwQ1d6eFBjMjRZVTN4SjRkckxTNjItTmowN09OQTdXQ0kwTU9iWVJjWV9GZktGX2UyTXM1OVZNcFBwYkZ0OVNjb3pvaVFOTzY2aVNOY1o0bV9OMEJaYU1TRHZsNHpnRzJ0S1dNN3p5WEpZVFNISUJpa2h0dDBZVi1zRS1MSDM5QmtrcVQwb0V2dTYxVmJycEo0WFVqTkFEWmgxRGMzYkpKOVJBaWcyOWhxYkpHTG5HNTNmbjBqRjhud254SG9GWDh6TE5UaGlsNDh0bm1RVmtIV0FyX2ZCQQ?oc=5",
@@ -13412,10 +13412,10 @@ window.WTI_DATA = {
           "llm_subject": "One home security gadget South Africans must install to stop burglars while trav"
         },
         {
-          "title": "Violence Against Politicians and the Hidden Drivers of Democratic Erosion: Evidence from South Africa - Georgetown Journal of International Affairs",
+          "title": "South Africa England Cricket - dailyrecordnews.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWW0yTzc4cDkyUS00TFBKUk9TX1BGTTVfU0VrYklQVkliOFN3UEgxb0ZNUkhFRUp4LXFJZ3FZX25QZTg2VHVrWHA0NDJ5Um9FWUo1LUV5WTFER24xM20wNUZ5cVlUUEJ4Q3h4QmZLeEtSYVo0b1c5MWNOQ1NiZEl4UmNqN1JDcDk2d015QXlzcGd2eWowTXdnTWJtSDJxV0Jkd2VkTENTaDN5ajVKc0pzSGJqRUVQbXJHSTlLc1ZPamEwRllJV0hsM3JFd3p3ejN0Yjg2cEhHNGlYR2hOajJ2SA?oc=5",
-          "date": "Sat, 19 Dec 2026 14:01:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDFGcTJKc0MwdFo3Mm9nRkZxTUZZZGxZWGhZMGlnZzctY0UzT1FqemZzbmdjWEt2RWp1R3QwX3JyeHlJM0RfRk9UbkNneXMzWndROFNLdGxsS01YOFpMSzFSeGNOR1kteXhNVnFud2lOOENyS1dmOU9OTW53M1RLRzVMN2NNM3NYTXEwYmdoLTJlVThZbTJjWW11cHhVTzVSbWdTaXZ2dXBabUx0Mm5BYmxaVnlaNzI2U2djc0RmU2k?oc=5",
+          "date": "Sat, 19 Dec 2026 15:24:14 GMT",
           "source_country": "ZA",
           "country": "ZA",
           "category": "neutral",
@@ -13424,7 +13424,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ZA",
-          "llm_subject": "Violence Against Politicians and the Hidden Drivers of Democratic Erosion: Evide"
+          "llm_subject": "South Africa England Cricket - dailyrecordnews.com"
         }
       ]
     },
@@ -13618,15 +13618,15 @@ window.WTI_DATA = {
     },
     "BD": {
       "name": "Bangladesh",
-      "index": 2.33,
-      "raw_score": 0.67,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
         {
-          "title": "‘Everyone in Bangladesh is a Bangladeshi, not a minority’ - Daily Observer",
+          "title": "Bangladesh Politics - The Herald Journal",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXNnNEN3pibV83NExBODBHcTl1eHNQcHhCLUptZDJqRWROSzJ1Q2dnanRzYk1oZGRSNTd3N214UFFQQU9NSkRIejdB?oc=5",
-          "date": "Sat, 19 Dec 2026 09:06:20 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaUM5WFBLeUFSMHhCc1FrYmJ2bW9KempoOWREaVl5TzFtNlFwRlpCTVpSd24taGgwUGE1ZWRDSGhRLWh2SXl3LWlPRW5kdVg5dzVqM3UwZFBLekR0THB4UE5IY183TXlQS3ZydTJKTnp0VzB3dGlfRXdFc1NEWXdsZkZLa1EwTHY3d3FNb2RTcDJla2hGbHZmdEQ5QW5SLUVaNlBma01fMA?oc=5",
+          "date": "Sat, 19 Dec 2026 16:06:54 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13635,13 +13635,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "‘Everyone in Bangladesh is a Bangladeshi, not a minority’ - Daily Observer"
+          "llm_subject": "Bangladesh Politics - The Herald Journal"
         },
         {
-          "title": "The architect of a democratic transition: Rethinking Begum Khaleda Zia’s legacy through history - Bangladesh Sangbad Sangstha (BSS)",
+          "title": "Bangladesh Politics - WV News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ObEljejZjLTFFNG1pOFFieXNTTjdHNGxVSGF1cnJONFk5eXdOVVlBZU9xRjQ1bVVUeWNSeUtwNDRDbVZiVDN3Sk9rZFd2Q1BDSElTRVY5X1RKMDB1X3lDa2pTa2pGbDNPT1Zz?oc=5",
-          "date": "Sat, 19 Dec 2026 08:53:11 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdC13QzhfLU5lNERZQVdLUUotLVh5a2F2Q2Z3aUFyRDd2clkzTlU1bThaRWxjUTlEWGJ0eFVheGxHUE5sZU9LeGdCWDRYWWlNYWZDNU8xU2pWUkxyQVJ0YUh3YWk1RHQ3TWNjYTdqTmdXWjduRXlkMjRVVmtTUlNueGFWUmlrNmd6eFNUTVJVUDZ0S0lobE1FbU04V19jWjZjUF96TTBHVkg?oc=5",
+          "date": "Sat, 19 Dec 2026 16:06:54 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13650,13 +13650,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "The architect of a democratic transition: Rethinking Begum Khaleda Zia’s legacy "
+          "llm_subject": "Bangladesh Politics - WV News"
         },
         {
-          "title": "How US Fed rate hike may narrow Bangladesh's economic policy room - The Business Standard",
+          "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina - Audacy",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0RRdVVJaDR1WGxXNGowMnRhM0tkaTVIV1JFVFNTeDVtdmswdkVMeFZQdXNvUjNwVnhYR3pHTUFibWZxTnVzRGRlMERYUm1ZZ0gyR28wVnF0bEtYa1loRy1lejByVTE5MmhYcHRhanVMZGZIS19neVNReWxabEU3eUkwWXVsSG9DTTZpWGdXa09BQm1LR0l5MWVHc2REdDBraG1tSmVR?oc=5",
-          "date": "Sat, 19 Dec 2026 01:44:02 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTlaOU5LZHIxdnlfOTVCOTBUTVFoQzY3NkFkVXRfZHRQSEVzTG02T3J1ZFZBbkZnLVlUM0NKa1RURW9BZGRkLUo1Y2xuOWpLZ2x5VzR6a2taOXlMRGlxWHNGVkZlWXlTSE1JUXhnbnh6SzRHUjN6WmJJR3c3emdsM2w1S0dyR05nSmdydHNrQjZRdmVad0lxczdKTDdMRkpTcEZ2UlpHVmNRTlU?oc=5",
+          "date": "Sat, 19 Dec 2026 14:53:00 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13665,13 +13665,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "How US Fed rate hike may narrow Bangladesh's economic policy room - The Business"
+          "llm_subject": "5 killed, scores hurt after Bangladesh security forces clash with supporters of "
         },
         {
-          "title": "Safe migration and sustainable drivers of a prosperous Bangladesh - New Age BD",
+          "title": "Bangladesh Politics - Daily News-Record",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdTF2YXJrQUZiNGQ4VU96OHZnU3JvNmY1bnVwT0hwdVhaUW5LNnBBZENaUjR0YnlEQUxPa2N0ZGlZOTFoWjFwUDFDMGdQbWI2blB3bVdJZXJmU05fTVpGdlpuMy1JT0Z0YndBTV9BMzdCU20xVG5QRDhVUWVoNDEtSUhCTEZDSWlIUlZXaWJfaHM2VTRhR2J6aHo2ejJKOTZfQ254M1BGY0NmNFVDeFU0?oc=5",
-          "date": "Thu, 17 Dec 2026 18:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTJpcEdCdjh4U2Q2UUlYZktwaU5zQUZUdmtLaVRDcTdKS0E3SGh5SUtCelhZTWQtb29PSVhwYXJYTEhVeDNUUlJGUUdjWERZaUhiUHV0dTRMcjVfR3BRZ3hQVkpLc01nUEFTbWRtX1V3Zkxhc2REZ3VYUG9HYWtvM25hRmlCRnlXQ0ZXSTNqekwybUptYXNkTzA3dkwwUjhBVkFsREN6RVhzLWRPZ1k1M24zVzdxNkxNbGpQcGJ0R0kyZw?oc=5",
+          "date": "Sat, 19 Dec 2026 16:06:54 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13680,13 +13680,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Safe migration and sustainable drivers of a prosperous Bangladesh - New Age BD"
+          "llm_subject": "Bangladesh Politics - Daily News-Record"
         },
         {
-          "title": "Why the India-EU FTA is worrying Turkey, Pakistan and Bangladesh - Firstpost",
+          "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina - News-Press NOW",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzZKaGZqYjBybGpqX3VxQktZb3lxSnNaSkJ2UE5vVGloWWZWVjhldE9kY0twYktaUF81b0FDZC00THZwWkpmVzZqXzRnY2w5R0NSSmt2WnJqc2VCSmhPY01sTGUxSXpaY2RkUG0zY1ItUlM5M2U4VUxmS1lKNHc0R2hGYlVSd3NpVUhydmNUQkZjOUxMR3g2X1B5VnlmUUtuTmk2cGF4OG9tREpybVRwWmUzd09JR0U4QmE5OG9TUWx2TGhYNkpRaUMxMllTZ9IB0wFBVV95cUxQQ1l1ZEhPcnJIYkZjSE9Eblk3d3YtWUxaQnRmMDVSVm40SnlPZWdLbGtkcDVmZVdKZXJiRmxYVlZQcUQ3bXlQSS1GVzd0bDZZZ1BISExBUVRKdElrdG81aC02dmc4RDltc1h3empXMzM0REtZa1dzWWlKcU5ORzA2ZnppMU5QSUNnZmdFQ2oyRkNGQ3dWLVJIakFsSTU2aVYxaHNzOURRMFhfVzNRNnpGLTl1QVU0Y3Jja1FTLW42ZElDMGpKMVpySVVDNmtFR3d3blZn?oc=5",
-          "date": "Fri, 18 Dec 2026 06:15:17 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMW4xMU8zbDRhSWhLWExtSzdjLWNfNElFUS1LZTNPRDltSEJFamVqWXN2bnhiNlE1MTNsczdWdWEzMmp4ZVItdW1QQXNoekVoaHNVMXdweFcxUWgybkl5TkVTdU5IaFd5SmtpUGNsNVhwb2IyaXFVNlhKSjBqUjNTLXhwREtIVU1ORmFWUkJhbUZHWjVILUtuVVYtNlNRaVAtWWdKZE00MDU3TzhmMGJBOXFMMnUxU2lIS0lsQXlFRXZOM01PaUFtLWx4S3Z1a0g5bFlnX0JDaC1IWDFlZWo1QklOZFl6SHhfRU1pLVBZQ2Z0WEUtQnBjdGdoRmZ3RWNUbGpvNlR3LUhCc2x4aXRGMEczMU54dmR6c1E?oc=5",
+          "date": "Sat, 19 Dec 2026 17:27:57 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13695,13 +13695,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Why the India-EU FTA is worrying Turkey, Pakistan and Bangladesh - Firstpost"
+          "llm_subject": "5 killed, scores hurt after Bangladesh security forces clash with supporters of "
         },
         {
-          "title": "Safe Migration and Expatriate Dignity: Sustainable Drivers of a Prosperous Bangladesh - Daily Sun",
+          "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina - Traverse City Record-Eagle",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2NFJneUR0NWJ5M3JDelYwbWFsRjZYLTdGMV9YYjBtNjh6cFh5WnBSeXdJM1czUTNSaWQ3UGlCWjZMdXZKdktyTXdpaWctSVdfNVE?oc=5",
-          "date": "Thu, 17 Dec 2026 18:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNblFNSFB0Y3NxXzhkeTlrdXZGUzZpdTQzMzJHdE1Bc3dFRVh4Y3NMck1KSWs2MlJNN0NmS2M5Tm00WEpTcFdKVlRuNVNVekpCUUstc194ckt0ZTdWbVM1V3dYRVQzLWhqeklHeGwycEdiRmlyRzIyajBPQlZENGNYTU52a1JtM0Z6Z195SVBLOFQ1YTNuS3ljSFdRRjZOOTJtYVlFZGdrRW5JbTMtMHBWQTdCeWpBbXhkNnAtYTRHNzkwVkM2RWhla19PMTdWMDRINjlvTUpHN2hndG1MSTlIU0QzTDd1VU1FVU84cmFQQm8yN0VCZFdlaXNkMkMySWg2a01haU1TUXk4VDBESDM5VXpWZEdFUHgzbW9N?oc=5",
+          "date": "Sat, 19 Dec 2026 16:15:12 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13710,13 +13710,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Safe Migration and Expatriate Dignity: Sustainable Drivers of a Prosperous Bangl"
+          "llm_subject": "5 killed, scores hurt after Bangladesh security forces clash with supporters of "
         },
         {
-          "title": "Finance Minister Seeks Two Years to Revive Bangladesh’s Economy - The Daily Inqilab",
+          "title": "How Bangladesh’s Student Movement Won the Street But Lost the State - The Diplomat – Asia-Pacific Current Affairs Magazine",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnJaWE5mTXlqTWdWWFZ2Z1RCejlRM1pLTEJqRGF5VkhKdjlOeEdZVFlta0pfVWc4S2Etams1cU1zTnlBRWpkR2JCRDFZUWlsalViQW92Vy1LR0RBRmJjcWhfVExVT0FVLWY1LWdpeHB0OVk4SXRjQUNyM3AyWVdCbVhVMENRWnZxMWFBcXNFbElUUUk4WFE?oc=5",
-          "date": "Fri, 18 Dec 2026 04:19:08 GMT",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanpmWmZNalFvOVItMm8yZFNaLVJETzFYNnR5S1V2My0tdzJPRFcxY1R6eVZ3U1MzMkhFY2RqQktVM3MxdXo5Tm43cG41VlAxeU9XcWpKaXlJbDJrako1OWljYkF4QzFkMW9sYU44UlR3UExOQzRKR194WDdoUUpkQXkwU0VVN01jNklhRjVrU2VxV3d5bllFUW5UUUVUVTZO?oc=5",
+          "date": "Fri, 18 Dec 2026 19:44:36 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13725,13 +13725,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Finance Minister Seeks Two Years to Revive Bangladesh’s Economy - The Daily Inqi"
+          "llm_subject": "How Bangladesh’s Student Movement Won the Street But Lost the State - The Diplom"
         },
         {
-          "title": "Switzerland-based Amin Khondkar receives CIP honour for fifth time - Daily Sun",
+          "title": "Bangladesh’s Unfulfilled Constitutional Promise: Popular Sovereignty and the Struggle for Social Justice - Countercurrents",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmtiZ3lZTGhObUNFeS03b2UwaHhiT2RZS0ZoU0tzalU2WFBNdDA0SVJVR3V2RmFwaEJrTDR4WWk3OEZ6Skl2VzFSOE1hMW40dkpFSmZLeGx5X1JfUWk0Y1V3eENYaGVJaVhweUZLYUw1M3JOWGpsbnppME8xLTNfWFQ5X094M0ZfQk4yWDIzR1RIbFFud1F5bnVzRmRRX1lyN3hMQi1mNHZwTWdSTDRn?oc=5",
-          "date": "Fri, 18 Dec 2026 14:33:19 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDdlVEU2dqLVJtTUxIcWdGTlVXekh3VzM0OFNaOTBScDVKcHhMZHF3ZU5hcDlVckZSTWNsWWpld1hmWHhVaUhwODNIck0tRmo1bWJIZUdQRV9pZUZwRkZydlpMM05zRmdMNDZ2VGFhd09QdnhsMlViWlh3?oc=5",
+          "date": "Sat, 19 Dec 2026 10:17:46 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13740,13 +13740,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Switzerland-based Amin Khondkar receives CIP honour for fifth time - Daily Sun"
+          "llm_subject": "Bangladesh’s Unfulfilled Constitutional Promise: Popular Sovereignty and the Str"
         },
         {
-          "title": "Bangladesh Bank dissolves Padma Bank board, appoints administrator - The Business Standard",
+          "title": "Teesta water politics: India, Bangladesh and China’s growing regional stakes - The Climate Watch",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFRKajBqVUMwT1YzMmxISXpEMjMxOU9oSXR4dzdGTVJ4X0pDVVc4RlBfbURxdHFaMGkyVmNrczFnX3ItWFZlVjFRLTQ5dW9tYzBKbEJ0bUFCd044bzhsZHNMLVFNeDJPQll6N3drc3hlZU8yZjBwSm50TlUzd2lXX0w1ekQtQUhpbjFCYlViVWEyalNNaExpNjBmTFRBQnBuUEZDa2VMdkxiN3ZGYkNpS1Z6NA?oc=5",
-          "date": "Fri, 18 Dec 2026 15:43:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS05xQ2tVLVVxbUs3VFQwY2EwSDBkTXVJZFRxTFVJa1FILS13ZlFDNElzbVNCT21BRDdtdTZ5bXVhNmVSYzlFZnk1TUJFSHZ0Zk1DWTFYc0VNX0JzeWoxb2FSS1M0ME1fa09wemxvbV85Nm5QbWdLUS04eTQ0ZFVyRWRTVFZpUkdqZm5VVXItQmktVlBsVHZHM2lRWElNWko5ZUFOaQ?oc=5",
+          "date": "Sat, 19 Dec 2026 12:06:49 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13755,28 +13755,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Bangladesh Bank dissolves Padma Bank board, appoints administrator - The Busines"
+          "llm_subject": "Teesta water politics: India, Bangladesh and China’s growing regional stakes - T"
         },
         {
-          "title": "Bangladesh unrest: 20 injured as Sheikh Hasina supporters block highways; border security tightened - The Economic Times",
+          "title": "A new turn in Bangladesh-India relations: Not a visit, a test of trust - Daily Sun",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVmJhUlE3MlJ2Mk51RXk3TGNHV2xraUIwUlQyXzVaMUZEYjNvOVdPQ2dTSUVKSUpqSmtESlNtMU9GZEtYZEh6cnlWdWJEQ3MxTmdBbW9HSTVrak9JeVdyaWp6UXpQX3ZoS2lFLVZkU3BDeEdfdGJ6NVVHUTFrYU5SZ0J6VUx0bnNKYnpZTXFlQjFPOS1iekkyNjRJVjA3ZjRnbkVScWJ5MFpILTItT2YwbGtybEpMSnA1RndRZUxlWnhiX3RvUk1sNU1seUJndnJmMWt4X1p0WEVKdk9oQjlzYjB1U2lfcTRYcE51aE80N0pHWkh0VUVGX1djeF9pNjZDQVFNTV9XZjJxY1FaUmfSAZMCQVVfeXFMT0hqNmpFLVBKSFlFQmJPajJRQmR3aXd1VEQyUEllM0ZPeVRaX3JrVUprS3huTks3eDIxTFhmOFJQNG83c04tNnpvcy11TmdZckFmQ182OXNORjBKMGlIUDY0YVE2Q2lnZnVzQ0ctMkJfZi10aEYzMGtBdU84NGxqNWw5dnJMOTBOcUkxX2pxYi02UmRlb1JreXRqQ3QzdUllUTBwUUxzM2RaazdiWEZLRmlUZlFlcVN4bjRETGRjOHRfOTFDdWp0cTVtZGZ4RUYxMnNKRmJRV3g3MXRqbmpjT1R3SndnWlpTekhoY2tIOTQ4dllBN2VTOENkdFg5VlhPOU82NlVZZUpDbG9zcXhMeE9oMUk?oc=5",
-          "date": "Sat, 19 Dec 2026 11:40:22 GMT",
-          "source_country": "BD",
-          "country": "BD",
-          "category": "border_security",
-          "weight": 5.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BD",
-          "llm_subject": "Bangladesh unrest: 20 injured as Sheikh Hasina supporters block highways; border"
-        },
-        {
-          "title": "Bangladesh unrest: 20 injured as Hasina’s Awami League supporters block highways, clash with security force... - Firstpost",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3Vhd1VrM0Vhb2VicWxlMGJXTjlyRFBpQ2x6UkdGbThHSlFIaThFZTNrQUc3VEpYNTlreGw5OXE5Z2xFOG1QUS0yZFJmSjZoRlJ4RWxIVWZDWnRFdEJzeVdvWlVmTnR0eTVKdUZDWVprN0JsS0pyVDFJdEw3M3NEYU13bkV4dlNJd1BTLUVWdkptLU1OUXpaQnV1b042N09HZU5XWkhhbEU0S0xaMExqbkF5NkJoaGdkZ3IwUlZqdVFVdW56U3JVZmdaOEVhRHN2SWJrVXIwUDJJMk8ybmFTdXZSN3RHUdIB6wFBVV95cUxOMEl5V2dncVVHbU5GOUxxay1mVndQc191MVRRVTluSHlKZGF5M1N1RlhaRUY0NUJTM2tnV1RWeFM4aUtYSUdBaktkeENYSng4T2xvclp3VjVLazZUdnE4OGxweGx4X25lVHVLT2c2dE5WRmE2eE5rX1lkbk42cGdpWVlKcWJfbWQzVVM2NEpsSEpPUlNGdEd2VHROcTZYVUhlRS1BRERURkE4SUc4UEROdVVFMUFQTW9qMFpjX1BOS3lIZ0Q5b2NJdDcxRGlYeTgzaGlqY0lBT2QzbnlSUXh2RHM0aHVWaE5qRDFV?oc=5",
-          "date": "Sat, 19 Dec 2026 12:46:26 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DMGIzN2V5WTVkS3VWQVREaFBabUxiVFBOaFYzMVRleW43OFR4ZnY3QWV0T0ZFYzV2b3Fxalphd2U3WmpiVjN1Sk9PWWtzMnBZMHFRQzZR?oc=5",
+          "date": "Sat, 19 Dec 2026 19:28:33 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13785,13 +13770,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Bangladesh unrest: 20 injured as Hasina’s Awami League supporters block highways"
+          "llm_subject": "A new turn in Bangladesh-India relations: Not a visit, a test of trust - Daily S"
         },
         {
-          "title": "Two dead, several injured as Awami League activists clash with security forces in Bangladesh - WION",
+          "title": "Hasina Return Plans Deepen Bangladesh Political Divide - cwibc.co.id",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2xaRThPMmpRMndwaF9MeTRLZU8zWkdFODNPR1hkWkZhZEdXSXpjUHg2WDdtMzlra2NzMXB4MzFsck5HZDFfeUQwbTc5LUZlUkVKM3MxRnk5aGRuZnpvY0thTXl6SEdxZF9GRFZrMTdlZnVLT0hVMS1JVXZENElsNGc1NDc3LXNVa0lNVnphUVFOZE5YZ1B2UGlFUEZwYWN4N0dVVXNQeUdwQXdZSDk0b3MzbzE2ZnluM0IwZWlscWY2c250TWVjSUhvbHAwWXZP0gHWAUFVX3lxTE1mckdtR21kajdvQVYzVjNkNHJkNlVlR2xFR3BFdFI2cU1LRnc0SklFQzFlLVdKc1lzYnFpWnMtdEVudnRTajRRa1NkOVBfUE4zb1F6MkRLcmxqbE9Jc2ZWNjVrU0lEYlZUQUhxSkU4NmMwVEczYXJLUGpIMEhCSzNVMFk5bXpvVEl0b1ZvVHdrRnk2N3hfUVN4VWFrZGVSekx4MVMxaG1HN1JwSS1zYk5EYzBVSjlPWEtFSHF0TzNrb0JvRVpjSmhUSFFyRThEVXBwNU96bWc?oc=5",
-          "date": "Sat, 19 Dec 2026 11:13:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hamJHZXl0TTN4VG9nbGtsSm5GQnJ4aG9udHNGLU5EYWhtWGkxMWVBR3FSS3M0TjFIZXNlemhuS3J5T1dhSGNCZEU3SllodG5nMWRFS0ZPc042MlVkWGROS2F3ajZfaEw2cWtZSHEybmt4dw?oc=5",
+          "date": "Sat, 19 Dec 2026 13:34:16 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13800,28 +13785,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Two dead, several injured as Awami League activists clash with security forces i"
+          "llm_subject": "Hasina Return Plans Deepen Bangladesh Political Divide - cwibc.co.id"
         },
         {
-          "title": "Arakan Army links with armed groups complicate Bangladesh's border security: Home Minister - The Borderlens",
+          "title": "Hasina supporters block roads across 11 districts of southern Bangladesh, including Gopalganj - ANI News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQU9fbEZnX3ZKYWRxang4azRDYU9GejhHUy0xbUtMRV9Pb01pTXNBUUxyZENBYUNEcEl3a3lHbzkyYXNvRVdnMWU2N2F2MG5mQlB4YW1PUGlQclg5ZUdIRzQyVGZtbE1ZVlE4SWdIT1c3RzNEaXBVMjJ2Rzd3RDVLYUJ5WDNwcjlYY1N5UVVIVm5Eem1Ha241NjdjOXcxRlVZTXVpVFBmajBMYjIzR1pPSjVtSEFJLVY3SU1Bbm5NQVg3VDBRZnc?oc=5",
-          "date": "Sat, 19 Dec 2026 11:36:58 GMT",
-          "source_country": "BD",
-          "country": "BD",
-          "category": "border_security",
-          "weight": 5.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "BD",
-          "llm_subject": "Arakan Army links with armed groups complicate Bangladesh's border security: Hom"
-        },
-        {
-          "title": "Bangladesh: 30 injured in clashes between Awami League, security forces - National Herald",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUWllb1h6OUFhajhnNlAtOXhkTUNELUZGOFhhcTd5MGJpT3BJdUlwc2F1bXcwSVREVHVVSVo1ZTA5aldpNnhJek9nRkFmMmR5V2RyRERCMWVKRWFUb3lwMGVXTzFfSDdTSm5id1poSkpZeW43ZEV1TmpQNEowd1hpc2VxTjV2QmdyMEdQS01qRjJXUEFybDRIWE9XVEk3a0VBbGVuT3lDaEtiZGhNT3c3MmY0bVVIODA3N3Rz0gHIAUFVX3lxTE5CZHNwUlE0M2dIRTVndkdqMFo4Vnp2MVFTdTJ5RlRVcFhJQ2F1Sm9tQ3Zlc3NkRmk3dFF1THAxSnJtX3ZINWJvZVhRR3dPekpBcFFWd1RzOVhibUpHVlJMQ3U2YzZmay0xYjB6WnBrZ2luQ3hyUXpBaVEzX1g5eHAxZGF3OURQYmlrSkRUVV9fcTA0SHR2MzRER3labms4b3NIdXRXbThST2xub3ZjUUxmazBJbTdvSG5JdThHeHV3SmFsbUNyNVRX?oc=5",
-          "date": "Fri, 18 Dec 2026 07:23:52 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdXV0NGhnYnhRREhwSWVaMkw5b2V2S0oxd0tTa3Nlem9Fa01oU19kcVQxVkxJZGVtLXZFVTA3aF9CWEhaVzdSTGp2MHViVUZ2TU5OVS1NcXBMY29UaVFqeWx6MlZ0cGt0Z3ZsYlkxaVN1VTVFcGpPakdndS05amF5Tk91QV82UXgyMklNWTVaZDh4ZEZ6X2UyVllnUzhvTUlHeWJNakxLcEdXcENtMjc4YndDMTJVQ2s0Q2NBckpkNm9ET1VSb3RxQkJVdFV4STZXNVZVVzRQdVhsNHMwb0FB?oc=5",
+          "date": "Sat, 19 Dec 2026 07:25:00 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13830,13 +13800,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Bangladesh: 30 injured in clashes between Awami League, security forces - Nation"
+          "llm_subject": "Hasina supporters block roads across 11 districts of southern Bangladesh, includ"
         },
         {
-          "title": "Pakistan’s Passport Forgery Networks Raise Two-Way Terrorism Fears For Bangladesh | Wireast - Howl.link",
+          "title": "Bangladesh: Death toll rises to five in Gopalganj, Madaripur violence - ANI News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HeHN1ZFhncnNPbzY5UTFBYjktWmVQU2dTOHNPMUJWVmR6OWxqLVRlX0oya2VCSl8xV3hv?oc=5",
-          "date": "Fri, 18 Dec 2026 23:46:30 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTJRcFFGS3lLLVNkNFNLQ2lUbGhCeGE4Y1NmR0dDeUhUTFVQbzAxOXJHZjFPZHJMVzhKWEpuQzJVMXRPek9KVDZSRm1WM2FsdS1DY21vLVdTbWpuQ2NTNkJicUUwM1pDZE1lSlM0U3JVcGNfQ01JQUV5VjB1TVFHSHpLNUVoVU1YXzcwcTQ2a0NVVm9ZZmRoVnh0SGlWQnFEYV9NeGFnaG8wRHprWUlrN2E1dXpuRzc1VVpsQXln?oc=5",
+          "date": "Sat, 19 Dec 2026 14:24:00 GMT",
           "source_country": "BD",
           "country": "BD",
           "category": "neutral",
@@ -13845,7 +13815,37 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "BD",
-          "llm_subject": "Pakistan’s Passport Forgery Networks Raise Two-Way Terrorism Fears For Banglades"
+          "llm_subject": "Bangladesh: Death toll rises to five in Gopalganj, Madaripur violence - ANI News"
+        },
+        {
+          "title": "Bangladesh PM Tarique Rahman likely to visit India in early 2027: Sources - ANI News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkhiZGhPLUVFNmNFcWttOUtOLUR0Q210c0h4SlFjT1QxcVNVTU45blZjU1FEUWw5YkJLbmFjblV5Ri1Valg0S1JtVXVTaU9jSF8yQ2VGUWF3UVUxVjJZOFg5aGZBWEJnMW5IczZUQW5VZWxwZGtLaUdldEtsVXJpeHBuZUYzZjhtRTN0TmpydlhDVEprOHZxZkpvT2lPbktDSkJ0eTF2azJ1RnZJSFAzSmdpb2l0anVzMHE3azBPWmtWODJj?oc=5",
+          "date": "Fri, 18 Dec 2026 05:38:00 GMT",
+          "source_country": "BD",
+          "country": "BD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BD",
+          "llm_subject": "Bangladesh PM Tarique Rahman likely to visit India in early 2027: Sources - ANI "
+        },
+        {
+          "title": "Bangladesh Clashes Kill Five and Injure More Than 50 - cwibc.co.id",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JZGpQYlFENDZWaTd5aVRfQ2JsZ2hpaTBuNGpsbXhwUmFvZUxBekJEaWxiZ09JdldfemdBbU43cDkxR01QWlQ1ckUtQk1scWRzMHk0VTcyTmtwYVFJQzlSamlvNA?oc=5",
+          "date": "Sat, 19 Dec 2026 17:56:00 GMT",
+          "source_country": "BD",
+          "country": "BD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "BD",
+          "llm_subject": "Bangladesh Clashes Kill Five and Injure More Than 50 - cwibc.co.id"
         }
       ]
     },
@@ -14698,6 +14698,36 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
+          "title": "Haiti’s prime minister calls for stronger role for trade unions in national recovery - Caribbean National Weekly",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTBpZ2E4WWpJemRzWVJnU2xQTUJjSi1BdHdtLXJTQWx1MXZXRDdKbmc5LXlRWDRzWVpHOFZvM21zT19xTHR5QjhlTktFVnVFWWF1WTVCb0ZwTFp4dmhETGRfUjdYNHZMVHYxbnBBZS1lZnZUYVdRREhzMjNFaExyOGxjam1mTFJFc1dXa2t6RVA0RDJkdmhxRGpFdGZwaUhTMlVldUtuWDhkcWxxaHRUUE81REN6SHV1ZGY3dXBQalRVaWk2N3VzLQ?oc=5",
+          "date": "Sat, 19 Dec 2026 04:02:51 GMT",
+          "source_country": "HT",
+          "country": "HT",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "HT",
+          "llm_subject": "Haiti’s prime minister calls for stronger role for trade unions in national reco"
+        },
+        {
+          "title": "Haiti: ECLAC Foresees End of Economic Contraction by 2027 - lenouvelliste.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUZ5VGFRd3JYSFNpcHJDbHlVM29SczRoVXpLQ19BT0VVOTdINVZTTDc5aVJyV0syRWhCY3VEMnpmb0ZYY3BHNWN6dDhRUEdaTmJPTjFhMFJFZzV1U2U4Q25GakRlTm9UVmVPNEwyMHVkUFJDNXlLcEFrazNzcW5OWHZVX0dHbURxLVEtUDFURmV0bUFpelVSdkZBQllhUjlGRGc?oc=5",
+          "date": "Fri, 18 Dec 2026 22:59:41 GMT",
+          "source_country": "HT",
+          "country": "HT",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "HT",
+          "llm_subject": "Haiti: ECLAC Foresees End of Economic Contraction by 2027 - lenouvelliste.com"
+        },
+        {
           "title": "UN calls for humanitarian access to Haiti amid violence spike - KMVU FOX 26 Medford",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRC05a0I3Nm1pWFdXQ3o5aFpVX2plU0hUd1F2MG1JYnRPNWtwMmRuQ0dINl9BclpOTWtSWEtMM2l2d1NtN0ptX1ZwamtRMmpxbTQ3TTlrWWRvLWgyOVZkUGZRMFBrWVRuanVvN0JYeF8xMXZWVDBMamlJS25oejM1VEdFbmJUYXdsaVFNaDhYWi1GVVk2Z3RXYk5xNWMtM2JGSGktUDlWMkN3SWlKWkJWN2ZGZ0R1ajJycElaaU5qVGNRYUpmQmd4bWpYSW8zUjByZkNJRlQ3ZGtJT0tHejNxQjA1ZUtVNmxqc3c?oc=5",
@@ -14711,21 +14741,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
           "llm_subject": "UN calls for humanitarian access to Haiti amid violence spike - KMVU FOX 26 Medf"
-        },
-        {
-          "title": "Haiti's gang crackdown exposes need for lasting services, aid to communities - NewsBreak: Local News & Alerts",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm5tOE9DQWZ0MmxQTTNRWk1pQkZKVFBUbklIdmVHTU1oYm5UcGpYV2QycmRXdDg3SnVjZGh4NjJkVjhwTVhuT2w0d01idHpVWkltbGFBaWhjdUE2TGc1VFJMaDVVaE9PZVRQSDRkeFE4bUJIUmVUN2ptbFBDcVQ4cWE4MTFWbmMwWmJDZ2hVX0JJY2RCdnlpRWJ5OGt2dEtUbWYwUXlTYm9ZWkpualBtaHJiZG5YN3J1M01pMWlKRjRCVVZNR25ZR0trMC04UWxoVmc?oc=5",
-          "date": "Fri, 18 Dec 2026 22:42:43 GMT",
-          "source_country": "HT",
-          "country": "HT",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "HT",
-          "llm_subject": "Haiti's gang crackdown exposes need for lasting services, aid to communities - N"
         },
         {
           "title": "Haiti - Politic : 80 years of struggle in defense of workers' rights (Video) - HaitiLibre.com",
@@ -14743,6 +14758,21 @@ window.WTI_DATA = {
           "llm_subject": "Haiti - Politic : 80 years of struggle in defense of workers' rights (Video) - H"
         },
         {
+          "title": "Haiti's gang crackdown exposes need for lasting services, aid to communities - NewsBreak: Local News & Alerts",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm5tOE9DQWZ0MmxQTTNRWk1pQkZKVFBUbklIdmVHTU1oYm5UcGpYV2QycmRXdDg3SnVjZGh4NjJkVjhwTVhuT2w0d01idHpVWkltbGFBaWhjdUE2TGc1VFJMaDVVaE9PZVRQSDRkeFE4bUJIUmVUN2ptbFBDcVQ4cWE4MTFWbmMwWmJDZ2hVX0JJY2RCdnlpRWJ5OGt2dEtUbWYwUXlTYm9ZWkpualBtaHJiZG5YN3J1M01pMWlKRjRCVVZNR25ZR0trMC04UWxoVmc?oc=5",
+          "date": "Fri, 18 Dec 2026 22:42:43 GMT",
+          "source_country": "HT",
+          "country": "HT",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "HT",
+          "llm_subject": "Haiti's gang crackdown exposes need for lasting services, aid to communities - N"
+        },
+        {
           "title": "Disinformation in Haiti spirals in wake of Salvadoran deployment - KMVU FOX 26 Medford",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbFpQTjFrSndrdTRrTzYzamw1WXcxeVdZV2hCZ3hqanhBTGFwZ0xRTk9DWm9WSnJuSVFkdHJJX2hOVGtSZWFscnNPbHU5V0p0a0NLcEZmcXRWVTlNWUJKWFVKcEpQNnFyaE81S1hKRGd6UENzcjh6Q1pvYTNUSUVza1dQWWl4bmdUSUs2cXBXWi1wcm5QWnFiSUdQVUxnRFNWUWR1ZE5DMUhmcGVHMWZNNHNpbHlWcGlaeWpIV0g1MXFPWVU2WnlKcHd1dGtsM1FYcENIZjZoTTFVdGFRMEE0TURTUHVxeWdhN0xkdi13?oc=5",
@@ -14756,36 +14786,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
           "llm_subject": "Disinformation in Haiti spirals in wake of Salvadoran deployment - KMVU FOX 26 M"
-        },
-        {
-          "title": "Police in Haiti tout victories against gangs as human rights concerns escalate - Yahoo",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzRQV3JzVWFHbVJvM3NDYllhZlZvQXIydkh0VlFlSjJjeFRpOEpjV19rRUJ0WWlwR0ZLT0UzR2lieW5LTzJkM204cDUySHRGbWd6cktBT2kyTVMwbGtfLVUtcWI0akpZcmhqdklhcmQxY1VlY1l2dU9XZ0gyeE1UTzVwNE4wNV83NndfUF8xMA?oc=5",
-          "date": "Thu, 17 Dec 2026 20:24:52 GMT",
-          "source_country": "HT",
-          "country": "HT",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "HT",
-          "llm_subject": "Police in Haiti tout victories against gangs as human rights concerns escalate -"
-        },
-        {
-          "title": "Haiti’s gang crackdown exposes need for lasting services, aid to communities - Miami Herald",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakFxTFdhWWJhNjZMWWdyU1ZFTk91UjRzbDM0TGZFZUtjLUpjTDVfN1pEWGhveGxTM19ueXcyTFhrRXJ4eHVUU1VsbnBZeHBVekZjTjVzLUVLWmR5SzdmMkVBRGZwZThoazhXTzRLbjduTUlCS0V1cnd2dlU5MlJXVFQ1d0k2bmx6aGllWXNsOXB3UdIBkgFBVV95cUxPZG16TTNvU3RCOHlOUTJyeFlxNXpjZ1N1WnZKNjRxT0wxWF9ZM1N2RV9Wc3lKLXhLdEpxcWt2SUFIYm1oc1UtcWJVNGVtYmNIVnNhbTdBYkM2clNETVJVUDc5WmpiNVRMTEFORmV5UXpxNlpRR2RhZ0laZUVhUXc5dC1lbmc3eFJ3TWw0OExlZTBsZw?oc=5",
-          "date": "Fri, 18 Dec 2026 22:42:00 GMT",
-          "source_country": "HT",
-          "country": "HT",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "HT",
-          "llm_subject": "Haiti’s gang crackdown exposes need for lasting services, aid to communities - M"
         },
         {
           "title": "World Food Programme Executive Director Calls for Investment in Food Security as Foundation for Stability in Haiti - UN World Food Programme",
@@ -14803,10 +14803,10 @@ window.WTI_DATA = {
           "llm_subject": "World Food Programme Executive Director Calls for Investment in Food Security as"
         },
         {
-          "title": "Haiti says more than 2,700 people have been arrested as forces battle gangs and civilians flee escalating violence - Latin Times",
+          "title": "Haiti’s gang crackdown exposes need for lasting services, aid to communities - Miami Herald",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnVyUzBCOU1TYnZPeUhnbFJFbG5RNTRHUGZGQ004RG1Bcl9qNnpBcnRsLUdxcEl1cXNGRFowU28yOE9CaHA0V3c2N1NiM204aGhsNnpHaU8wSDY4NGR3LV9oTkY3X0s2Y2lRVE93akJqbWVfakVMYm5CVFUyU2FYeUwxSkpuSEQ1TXNvUjNBYlYtUEE1ZGpJc2hn?oc=5",
-          "date": "Fri, 18 Dec 2026 22:54:06 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakFxTFdhWWJhNjZMWWdyU1ZFTk91UjRzbDM0TGZFZUtjLUpjTDVfN1pEWGhveGxTM19ueXcyTFhrRXJ4eHVUU1VsbnBZeHBVekZjTjVzLUVLWmR5SzdmMkVBRGZwZThoazhXTzRLbjduTUlCS0V1cnd2dlU5MlJXVFQ1d0k2bmx6aGllWXNsOXB3UdIBkgFBVV95cUxPZG16TTNvU3RCOHlOUTJyeFlxNXpjZ1N1WnZKNjRxT0wxWF9ZM1N2RV9Wc3lKLXhLdEpxcWt2SUFIYm1oc1UtcWJVNGVtYmNIVnNhbTdBYkM2clNETVJVUDc5WmpiNVRMTEFORmV5UXpxNlpRR2RhZ0laZUVhUXc5dC1lbmc3eFJ3TWw0OExlZTBsZw?oc=5",
+          "date": "Fri, 18 Dec 2026 22:42:00 GMT",
           "source_country": "HT",
           "country": "HT",
           "category": "neutral",
@@ -14815,22 +14815,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
-          "llm_subject": "Haiti says more than 2,700 people have been arrested as forces battle gangs and "
-        },
-        {
-          "title": "Haiti - Security : MoU to support the modernization of the FAd’H - HaitiLibre.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlNNQWxWQlU1UUtlWk0ya19OQnQwOC1OcUlpT0tpQkdkbzZLVVcyOHlWX0JjemVhY0c1SUtwVjNYQTRWTnVpZTluOHdTUEZIRmZoUWI4Ry0yZU9iMElmWHFZdTQwc3pqNkFtb21vR1duWWotTTJDNUV0NHRSU21uZV9GQWZOd0ZoYmg4X0p3UjdGbDVJMnhfai1Fc2pwYXBKTV9NLUpLM2M?oc=5",
-          "date": "Fri, 18 Dec 2026 14:11:16 GMT",
-          "source_country": "HT",
-          "country": "HT",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "HT",
-          "llm_subject": "Haiti - Security : MoU to support the modernization of the FAd’H - HaitiLibre.co"
+          "llm_subject": "Haiti’s gang crackdown exposes need for lasting services, aid to communities - M"
         },
         {
           "title": "Haiti police tout gains against gangs as civilian toll and human rights concerns grow - The Haitian Times",
@@ -14848,10 +14833,10 @@ window.WTI_DATA = {
           "llm_subject": "Haiti police tout gains against gangs as civilian toll and human rights concerns"
         },
         {
-          "title": "UN calls for humanitarian access to Haiti amid violence spike - Bangkok Post",
+          "title": "OAS leader says Haiti progress against gangs is too slow to meet elections date - The Guam Daily Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWd3RlE4TWNLTG8wT2lOakgxaUN4eUlobUdlbGN0VzNOYWl4dkNNa1NxcFpvXzl6cVhSRmlsR3pxUmRKMExaVTBjeVVlSFFDYkZPc2NwM1NiU21jNXhEcGU2TzR2NlNzd3k0MlFwZ1VrMXlxaVB4UHhYYWJlQjdkX1NickpCRlBmMHRaT21naHpZMWllZXFaTTViTDlRVnUtcEtSV29n?oc=5",
-          "date": "Sat, 19 Dec 2026 02:14:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNVhUdnVycWlEcllnMTdVVDJPWVZxSHR5T013aENIdGNfSFJyeTRYb0NLV1FBclJxaE53QnlQcDhXYkpqV0tjQy1CZXBJUVV4Y1dqNDdCcXNfZjJJTmpFR3ZOeFBrXzlzaDJqVlFqUWFPaU5mVUo3d1ZnY28zbFhFbGlkVGlBZTlXc0dOREg2U2lVYTBKLVRhXzBXMFhlQkFwdjNxSVFOX3p3clcwUkpoNmN2d0FaRXlCV0N5SGRNTEJpRjRuODU1bEV5c2dnQnMwX25QOWNHanp4MkNXN0lxbWVkaTl3c0thY1pWQ3lBeU1OM3dIOUpuYw?oc=5",
+          "date": "Sat, 19 Dec 2026 16:13:08 GMT",
           "source_country": "HT",
           "country": "HT",
           "category": "neutral",
@@ -14860,7 +14845,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
-          "llm_subject": "UN calls for humanitarian access to Haiti amid violence spike - Bangkok Post"
+          "llm_subject": "OAS leader says Haiti progress against gangs is too slow to meet elections date "
+        },
+        {
+          "title": "Haiti says more than 2,700 people have been arrested as forces battle gangs and civilians flee escalating violence - Latin Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnVyUzBCOU1TYnZPeUhnbFJFbG5RNTRHUGZGQ004RG1Bcl9qNnpBcnRsLUdxcEl1cXNGRFowU28yOE9CaHA0V3c2N1NiM204aGhsNnpHaU8wSDY4NGR3LV9oTkY3X0s2Y2lRVE93akJqbWVfakVMYm5CVFUyU2FYeUwxSkpuSEQ1TXNvUjNBYlYtUEE1ZGpJc2hn?oc=5",
+          "date": "Fri, 18 Dec 2026 22:54:06 GMT",
+          "source_country": "HT",
+          "country": "HT",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "HT",
+          "llm_subject": "Haiti says more than 2,700 people have been arrested as forces battle gangs and "
         },
         {
           "title": "Disinformation in Haiti spirals in wake of Salvadoran deployment - Bangkok Post",
@@ -14878,10 +14878,10 @@ window.WTI_DATA = {
           "llm_subject": "Disinformation in Haiti spirals in wake of Salvadoran deployment - Bangkok Post"
         },
         {
-          "title": "CORRECTION Haiti Security - Bluefield Daily Telegraph",
+          "title": "In Photos: Haiti’s Displacement Crisis Deepens As Gang Violence Forces Families From Their Homes - Outlook India",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWxkRDlDZFN4X2YyZExSb2VjV01LMENheWJrQnBTVUVJTzE0clVyTmZXRWlDcHVnRHEwNmxtQ01EVWxVVm1VcWJIRGdxX085U0lBTHBqQ0ZFd3F2UE9TWFNDMEpfN0NVZzNubWNaTHhOWFNkeTVQcFVJdHhJUmgtczFtazJBeDlqLU9UalhydDRvSzYwdmxNbWxfRm94d3l2ak5tYXVfXzQzRWxOMzVtUmFaQWw2QWYz?oc=5",
-          "date": "Fri, 18 Dec 2026 09:41:36 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUZhdU84ZG54SVVqd2FCR2RVQ29EZXVHZWx1dVZZSzdHZGtYZzB6ZHJjNERNb290ajdwWURVZzdiTUhXZWVEZlpRZmNMM0FBc1lqbHhQMkJ2RDBxNmJ4UXAyM2liR2dqZWpwcUdidkQwWU8tc29Gb3lTSEpOSTdqS2pXd2lLNE1pMTRMd19CUkU4VWQ1WEJjQmFkbW51RldGUzFZVURHSFMwcjFSczVsclJDQklfWnloaTdMSFhnRXM3cUs3REFGWGFwMW4yNmZ2Qm040gHgAUFVX3lxTE80N2JzejNEZWdjbzJuQUpUTnFSdlFmMlktS3FBY3RjVTBiQU1fMXZkSTlQV242b3RKUGZkRmdDb01POER6NEowal95MWNzXzhNSEt5bllHWnZHRTBoRERaSlduWjlZR2tQVTBfSFZ3aU1hQXpoNTdIeUFFT3dtZDd0M3R5T0dhd0lpMF83YnZBU3JwaUtOZW9TOF9MVEl4azJfVWNHb2taR3lqRmx2QzNhdXFueG00Y1lCNUE4YVg3eFNSWmpJMEFITDU2WElsNzZ2b0MzaXVLVDN5MzN3cUM3?oc=5",
+          "date": "Sat, 19 Dec 2026 17:35:03 GMT",
           "source_country": "HT",
           "country": "HT",
           "category": "neutral",
@@ -14890,13 +14890,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
-          "llm_subject": "CORRECTION Haiti Security - Bluefield Daily Telegraph"
+          "llm_subject": "In Photos: Haiti’s Displacement Crisis Deepens As Gang Violence Forces Families "
         },
         {
-          "title": "Police in Haiti tout victories against gangs as human rights concerns escalate - Ottumwa Courier",
+          "title": "Bangladesh, Haiti sign deal to facilitate GSF deployment - Daily Sun",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObmRqWHJzR2o0dUI3aEsybkxVRENuSGYyWTVZLXh2S3otaGFpRUNJMzQ5ZjNibThQeF9sSDJ2LUhlSXNwZGY2ay1xSkRlNW56NXhxelFwZk9iVjJXdnUycVZsUDVTWF9kQVJ4cVNYeHp6NDBxeDFaX1lSdklkaVZ3TFdFcmFaVlJyU0hRX01mNGhpZWozWmFGbnpZMXpIMldjbzZBLXZJY3h3UWs1b19NWWREN2k1M0pPSG1lOEliekRIZjYydGRlMTBKb0pESno0X25lMnBuQ3doVmlRTm9tSDFmRVd6cU5tR0hjVGMzVDVfU1BZcnFwd1hpVnNiVFJ0Qm84bUQ3TW8tQQ?oc=5",
-          "date": "Thu, 17 Dec 2026 20:24:53 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1QtdG1FekY2WTlqZHN0Y3FZWmZFZl9rNFJveDktelpXOWNBcTFzdFFRLWs2WlpTRkdDdURtb1lSeGQ3eXBWeGV2elhFeUdkQ0hDWkNHbk1yMXZoMWZhTl9mc2ZDZ2ItRDJlS2FOU0hDNWlJYkRjVnBCdFNhYkVxOXg0RGdFb3MzcVBTLXBVLXJnc1didzhuWHdfV0xKVkk?oc=5",
+          "date": "Sat, 19 Dec 2026 09:10:43 GMT",
           "source_country": "HT",
           "country": "HT",
           "category": "neutral",
@@ -14905,13 +14905,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
-          "llm_subject": "Police in Haiti tout victories against gangs as human rights concerns escalate -"
+          "llm_subject": "Bangladesh, Haiti sign deal to facilitate GSF deployment - Daily Sun"
         },
         {
-          "title": "Police in Haiti tout victories against gangs as human rights concerns escalate - The Killeen Daily Herald",
+          "title": "UN calls for humanitarian access to Haiti amid violence spike - CP24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLWM0YUlwb1BkOWdOeV9tRXpCTVZPd01obC1LZXV3YWFBWWxsWVVvUzlaQU5GWl9qaTFXQ2VpZkZ3X0YzdWEwZVd2TXdzR0Q4Y1VGZDh1cFlqOGtaM3hzYnBlVGliZUdrTVg1WGdVejg5ckFWTGszb3g0WmdHcDE2NmYzUENwN0FFVXJxS19GaVQyZUVmcV9Za2hNMERpY3VydDNEYjdkU1prU2tzZDhJV3Y0dXR4Q3BpRFQ1UTJYZWFXb3IyTlpFU3JONWVRSExiNFJIeFN1S0F0SzBzbjhlZHJ0TTlXYTVDQWpaMWZHZUE?oc=5",
-          "date": "Thu, 17 Dec 2026 20:24:53 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWNLeG1jZUtVT3lBN2tzQ01JLU5CR2FVVk03RUxWWWFxXzBIUkRyTl84M1VDMjI0TXJwRk80OXJxMWdGTjQxcGtvVkFjdTRtR3M1MVVUcXhtZVEyeTBsVk9hMFA4c3VRZmFqSzEtcjQxd25naGptME1GU1FVQ1F2Z2toZ0wtREVVY3RuSllYRnhiV1VwMXVSeFozV1lUWERvbDNzaHBPM0c?oc=5",
+          "date": "Sat, 19 Dec 2026 03:08:00 GMT",
           "source_country": "HT",
           "country": "HT",
           "category": "neutral",
@@ -14920,7 +14920,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "HT",
-          "llm_subject": "Police in Haiti tout victories against gangs as human rights concerns escalate -"
+          "llm_subject": "UN calls for humanitarian access to Haiti amid violence spike - CP24"
         }
       ]
     },
@@ -15129,10 +15129,55 @@ window.WTI_DATA = {
     },
     "KR": {
       "name": "South Korea",
-      "index": 3.03,
-      "raw_score": 1.07,
-      "status": "STABLE",
+      "index": 4.61,
+      "raw_score": 2.13,
+      "status": "ELEVATED",
       "events": [
+        {
+          "title": "12/19/26 National Security and Korean News and Commentary - Small Wars Journal",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmM3OUpVbEl5am5EMXBaMGJNR2FfQWIxQjBuZXpodTRJQlVRTWNfNXNFdUQzNE92WTJReEhPUVNfemQ4UWtOU1ZfaE0xUUdfVEFnY3l1b1RtcEhrc3BWSmxHOXpUY0NXVVNNV0doVFhOZ1ZKZHVrVTV5dTFPd3MyU1BQRU9EUHJaWWM0TW9mM2ZaS18yXzBjMWhYYndzenc?oc=5",
+          "date": "Sat, 19 Dec 2026 22:17:45 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "12/19/26 National Security and Korean News and Commentary - Small Wars Journal"
+        },
+        {
+          "title": "South Korea Hacking Penalties: 10 and 20 Years - shattered.io",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDhZd01ibmFyX1IzT2tjTEd3VWgtbm5mWDJxR2hxdWVwNlJqeTlwZXh6MlZ6UWx0Tk15Tm8zdzI4dzg1X0ZZdXJDUnJoSFRMaXZUM3hoc3U3eEZITW5VMzF3QjNUWm5FUjUxVGEzTGdfYUNUNDV2TFJBVUxDX0tPbHotN2VoclozN1E?oc=5",
+          "date": "Sat, 19 Dec 2026 13:18:13 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "South Korea Hacking Penalties: 10 and 20 Years - shattered.io"
+        },
+        {
+          "title": "Seoul Changed Its Security Team, but Trade Problems Remain - RealClearWorld",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0w1THVEUXJfUWJEOFFSckloalJMajA4OE5hQUtKWUpXSXoxajRVR3JRaW1CN3ZnQURaZ1VYQkctRlRsUEFYVDBvVTJGOTdsRjVKTnItckNWN0NldTA0U3Q4UXJkMmhLSkZmRlRMZmhGRHlLNUdVRzRFUThGZ200VUVjbEt4UGp1azJfMUpLQmF0alRIUGhiQkpYRzdxRkdmUk94ZHFEU3JYS241YjgxYVlJYW5jSmo0U2RhVU1R?oc=5",
+          "date": "Fri, 18 Dec 2026 13:00:23 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "Seoul Changed Its Security Team, but Trade Problems Remain - RealClearWorld"
+        },
         {
           "title": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security - Yonhap News Agency",
           "translated_title": null,
@@ -15149,154 +15194,19 @@ window.WTI_DATA = {
           "llm_subject": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy,"
         },
         {
-          "title": "South Korea's small businesses contribute up to $720 billion a year - upi",
+          "title": "US troop withdrawal from South Korea possible amid trade dispute, Trump warns - AzerNews",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXE5amNINU5rbk5RYXVkQ2NyOFZiUXZZUGdwVGdGU3FFVTNkT2xlaURLNlE2U1FTUnNyRDBmazRNU3FXbFBiRi1LSTJKaV9wb0lDS1RFVldJazAwLS1yM3kyWTMyQjdzLTU2emxVVTFDajBaYTVoVFZGcGZ2QmxyVExjNzdhTUZTNTRsVmJPR1RNUTNlU3VhZWg1cjJQZ9IBowFBVV95cUxQbTY5YTZQekZETlFWd1h0ai1LXzhrTkNhZmhUWEFBenJvYzJuUzRIeXNVRzVvdHE3ZkFMVGFIVzRyYTZJYmVxREVwSUFWTC1oRmRUd3FoRWhqQnJIRXd6WGlRSHB5dWdPQTFSR2dkTmU0RUhia2VZTWF0NTZOMmNVSVgyRWpTNjEtM1IyMl9SNG5CSDAzanluMG02WTR6X2htUFdJ?oc=5",
-          "date": "Fri, 18 Dec 2026 01:12:18 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxbWpkTWhUdThqQlJrOTVCSm5xN2JEZ05UTmhVUG5wQlFiOHlvekJxQTVVV2RZZGVqNW1VYV9aQlNWV2UxNjZaNkw1TXExSmo2a0lYOQ?oc=5",
+          "date": "Sat, 19 Dec 2026 09:57:00 GMT",
           "source_country": "KR",
           "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KR",
-          "llm_subject": "South Korea's small businesses contribute up to $720 billion a year - upi"
-        },
-        {
-          "title": "South Korea's Lee says countries should take responsibility for their own defense - US Muslims",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVFta1VUcGxIdENfQy1rclVIRlJtcllYUDVHN0pkZm8wTDAwdnN0VjZSVVBRbnlhSEV4VlJINkNfejFMTnFBLXg0UEFjazI5bm10LXI1bTFYak85TVowbGxwdXAzOXhCU0pqaDZsVUNvT3dCaVc2S1ZyZjUtY2JzeThxTERjZG9yY3NfaU1Ick55VnlkbXlhTEF6Um9qdHVNSzZDZVc0NjBxSkNnNHA00gG_AUFVX3lxTE4wV3Q1aXZVdEZ2Ui1BeUI3SVZtZEk2OGpYd1RJVDMxZ0ViLWh2NXdoX1ZJeEZVdHBkX25USlA0V3IyR3lQaWVITWQ1MmRacDF6YlR3Y1dWRE90SUk1N2dpSVhHOHdwYzR4Y1RFWG5sLTJaZFNDNjdCbUs5eGVqU2p4TjJLa1AyeEZNTHRIb2k2Rmh2M0I4VXROQXI5NUlfMUZMblZjdlFXbGt5TDhZODE1dmpwM0M2UmUyRnM3ZmNV?oc=5",
-          "date": "Fri, 18 Dec 2026 22:28:12 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "South Korea's Lee says countries should take responsibility for their own defens"
-        },
-        {
-          "title": "Lee says US cooperation stabilizes South Korea's economy and security - Chosunbiz",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjl4QVZodGV5SU9kNHQ4dnJ5VnZJaXRPV0lhc1dOUUhjMkR2VWprcGdWZVkxWEduTGNYZ2NxWUZfeDg1dF9raHRPVjh6XzBreVdLbHZWdTdNZi0wQndTaG05T3ZKVGVubEFzWFd3bWlNTjhzN2RnN2Vxc1dWUkMwREt0MlMtQWZ10gGcAUFVX3lxTFBjN3paOW0zOXZXZXVBN3hLRWxjemZhdmREb241RkJTOHExWW5nVTUxc2xhRkR4RDlSRkFkdS1NeVpqX1JvU2VwRU9XVjlTSUdNcm0ySWJUcmJzUGoyV3pUXzZqaXl4VTd3Z1p6bVBWQ1d3b1hqbmVJeVZ3cGVmVVd4LTNfbUVMakhaUVNIaTBUYzRKVk1ERkNDTVFYNA?oc=5",
-          "date": "Fri, 18 Dec 2026 22:01:00 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "Lee says US cooperation stabilizes South Korea's economy and security - Chosunbi"
-        },
-        {
-          "title": "Trump Signals 2027 North Korea Meeting, Highlights Economy and Foreign Policy Stances - Forth.News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5saG5mVC1rOFBIanlpV05WaWR1Y3luWnRqdGIwclRjWWpzYUtvQXdZSlo0R3cxRHVWWlRLMUd1VXlaaFZCTWNsbXkya2ZsLS1aWWZnLXVVakgxUFZ4dFd6clR3?oc=5",
-          "date": "Fri, 18 Dec 2026 23:12:11 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "Trump Signals 2027 North Korea Meeting, Highlights Economy and Foreign Policy St"
-        },
-        {
-          "title": "President Lee: \"South Korea's Economy and Security Stabilizing Thanks to U.S. Cooperation... Trump's Great Leadership\" - news.sbs.co.kr",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JM0NMbXNSVTRoOTg1OThINDllU0FXWjZ5ZFJJYWRsSHI0RFA5N3BzOC1sX3BENTJBSUZwZmd2QWV3WDdpQ3pobTJoa0NSeUpNeTB0bWFOMEhxN2ExMHhPZWFNaFcwWW9QM0ZPSGNB?oc=5",
-          "date": "Fri, 18 Dec 2026 21:47:42 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "President Lee: \"South Korea's Economy and Security Stabilizing Thanks to U.S. Co"
-        },
-        {
-          "title": "Trump floats U.S. troop withdrawal as he presses Lee on defense costs, trade deficit - Korea JoongAng Daily",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUdCZWFKVlU2UnVrZTVtMnl2LVJESUg3ZnpxS1VEc2pGUlRPLUliandST0JuRW9oY2ZUOTFEclA4V2dEQ3VqbWJaSjAtMVlnZkltLUk1LWxLUWpfYnUzTE9sQy1SN09WQTRtMVBldmZmT1pPZkVoVW5KbUx4N01kTVptcTljZ05vN2tjUTJZNFllYWdZNGNIT1R4bXROdkNTeDZqeVE5VmgxdnlDSUJMcWEtR0FjUXBfaThSRDZPSzhhMV91LUF5X2pzTQ?oc=5",
-          "date": "Sat, 19 Dec 2026 04:50:53 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "Trump floats U.S. troop withdrawal as he presses Lee on defense costs, trade def"
-        },
-        {
-          "title": "China to extend anti-dumping duties on synthetic rubber from US, EU, South Korea - South China Morning Post",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb0RkYmZaTWMxd0NkQ181TFY4Yl93Y0VWOTBQQ0NZVXBpYWpMR2xJTFE1S3VMdHFMQjhHNjBob1l5LVBlb1Jqa2xRcWNMdlFlVjY0dFZ1REtQMzZJWVpXdTMwUVNyYXVFMV9TX0hvd0RETkRwUW9COVFkTUNpZU1raU9qYjUySjkzVk12UW5KLVVMUGdiY0JMMkNEbHJiSGJ2MHJjZ1JyMDFjSkZ4aTY0LXZlZGItVHpDa2x4b3VjU0U5Zk5VUzBqetIByAFBVV95cUxOdHZEazQ4MGVtSDhJd09lZjgyMzljZF9EZEVxNWNqeFZ3QWRUYWg0UFZQU3RPTndSdDJpSkMzRldyWktSZ3lvRTZhRE51ejZ6M0JLYlRtRFl4ejFLeDBRZ2pqQ0JhQ3JXVUR5RTNtN2o1c0o1YTM4QWdVSzZ1OUUzU2tCOE8yb3dfNTNMYnBTbURob3NUMTdxZmR6NlZlSnVBZnlWNjhGaDZUQXdnemhTTTNjUy1KelN5SjlfWFFwQ1ZJNV9jaTF5Zw?oc=5",
-          "date": "Sat, 19 Dec 2026 09:30:53 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "China to extend anti-dumping duties on synthetic rubber from US, EU, South Korea"
-        },
-        {
-          "title": "South Korea's Lee says he will discuss economy and security cooperation with Trump - marketscreener.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWNra3Q2NEkzYjZfUktOQVkyLVZVUkVrZE5uZGpXTHZLcHRhX2x1Rm1uUDRuczlic2MwWE1SYmFrcnlpZGhQUkYyckdETUVvV0JmeTdWb2paY21IRUZXY0oxaW5tZW9jOHNMYms0Y2s4NUtadEZSQ0RWdTlBMFpKOVVSRVZhdURhaG05OGJWZUVyN1pvVjJRMFpsVFh0ZDNyUW5IWHItWGQ2THBnb2hIN2dGdDh5YXhMTUlEZ2NKaUtVVFlZTVd2TThTa1dRSElU?oc=5",
-          "date": "Fri, 18 Dec 2026 21:32:54 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "South Korea's Lee says he will discuss economy and security cooperation with Tru"
-        },
-        {
-          "title": "South Korean president discusses nuclear-powered submarine development with US president - Anadolu Ajansı",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQU9TS0pMVDg2TW1LVS03RkxPb0lRcWFSOU9qNVZNdTlnNHdKRjk2Mi1kOElVcGVxSk1McG5UM0xaLVBwM2RteThKQVRGWXd4ZEtxajlQTS1RTk9IMGdOQkplcG1RMjREeVBlT1VSYm9JbUVrU0Y2ODRqODR3SUgyby1lZVhRSVI1aTF0U0ZPay02U3QtcHVzZVZ6MXJkMU00RGpHWVZlX1BXaXVnbTYzRkRRWHg0MEF2dUdLdXZVdDBXZEdEYWx6bWk1RHo4c0U?oc=5",
-          "date": "Sat, 19 Dec 2026 08:18:20 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "South Korean president discusses nuclear-powered submarine development with US p"
-        },
-        {
-          "title": "EU Parliament approves digital trade agreement with South Korea - INSIGHT EU MONITORING",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3RkUm1Wcjl0cmh0OUYzV05UWXBQRDBWTk9FclAwZW5NazRhdi1HZExzblpKcnE0bkR5TlBGeHJqeFpwSnhsTWZTdzV5cV96dUNPOVlnZ2NpY3V0bkJTZ3RDZ2pDeEYzWUhZWEQzdUI3ZmFSVEN5dm02RzZtaFJYZVotTXZjcVR4RW1aR20zYkEtQXB3WXpTMFEtNENUQjhDcDE4RXY3ZV9yWTJHOUxGb2loZkJvbnVZdnBwUV9kUW5rZkNGanpHMU93?oc=5",
-          "date": "Sat, 19 Dec 2026 00:08:34 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "EU Parliament approves digital trade agreement with South Korea - INSIGHT EU MON"
+          "llm_subject": "US troop withdrawal from South Korea possible amid trade dispute, Trump warns - "
         },
         {
           "title": "South Korean President discusses economic and security cooperation with Trump - جريدة القدس",
@@ -15314,40 +15224,10 @@ window.WTI_DATA = {
           "llm_subject": "South Korean President discusses economic and security cooperation with Trump - "
         },
         {
-          "title": "Trump warns of troop withdrawal if South Korea fails to reach trade deal - Investing.com",
+          "title": "Trump Links US Troop Presence In South Korea To Trade Dispute - Arise News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3BsWGNvc3RoRmV1bTdnNUpOemVzUUcwUERuVEpvWXlxZ1N2aHRtNHBMaXFDYnppU3J6cENnbWJldjZ6MWU1NXZkbWxSQjZ2YVN6WXQyMkh6U2U0WGpQenh5WFBiMS1SaXFVeEZfajlMVGhPb0NIeGY1QWhmSjc5V1Y0eVhvaWQ3c2c4ejgyQ054YjRtMThYWEExak5xMEtpNlk5VTA1Tl9uZTBsVnpNVG13WTBZcUpGVmczSW5BRUVUdw?oc=5",
-          "date": "Sat, 19 Dec 2026 03:06:39 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "Trump warns of troop withdrawal if South Korea fails to reach trade deal - Inves"
-        },
-        {
-          "title": "Trump warns US troops could leave South Korea without trade deal - KALB | News Channel 5",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3F0YkVyZV9kLWZYYVNYN1RhcGc0RWMycWNNOGh1bGpmcmVMZU9WNlVlZFJuRFJUbTY5Nk04U2NBdlhNQllZYk4zTlNmNURfNEZNRHlEenNxSnNqV283Wk8yMGFWYjYwRWlsRFA4QUl5U2JxOU9RYzFwRjYtME8tTTJYMXBnVTY1Uzdlak5oeTJyRWkxS18yeDZxSGVBZ9IBsgFBVV95cUxQbUExTEplOVByQk40RkFOaGVxaWs5c3pDY1lHMDV6QWpYcnJvUDh5bFlTQTNLX3dhYkRqbThPT1lvTS15MkplUlFZS2NZNEpobVVnVkdDNVRCWmkxVkt3RFpfMEZON2UzYXRoVjhteFNabDJ3REFqLV9wZTJYRWllb251ZXpWcHRCSkEyRUZyakFCQlh5TnBueXVJbTgzLTVROEh3ZnZDUnBDbkoyMWk1ZUFB?oc=5",
-          "date": "Sat, 19 Dec 2026 01:29:00 GMT",
-          "source_country": "KR",
-          "country": "KR",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "KR",
-          "llm_subject": "Trump warns US troops could leave South Korea without trade deal - KALB | News C"
-        },
-        {
-          "title": "[2026 Stock Market Chronicle] March: South Korea | 12% plunge in one day, 9% rebound the next… KOSPI halted by Middle East shock - www.theconnectmoney.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jeXlRNjQzSTJQbHNKM3p4a0NqUFliU3NLX21JV1Q4WTZoQzFfVkVyTGVmN1luaV9GVDV6b2RaXzVMZUpvX1ZjWVRINlFubmJIVlJHd0ZNejNFUXpDR3p5bw?oc=5",
-          "date": "Sat, 19 Dec 2026 05:15:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdzBCcE1tZDFVMXNxWG00M3lNSXI3S3o1OEJrM1BjRnhPRkxaS3dmdWlvUFA5cGdnYWlGQ2pRbU5iTTRhMTFDekFDcGs3dW5tYVg5TEtsVFB1UHdMSmVZSVEwZkpDOC00U3pvWXdBc0VHRjdJQnNpbGhKTktBbnF3RWZPbEtBbHJSdXF3?oc=5",
+          "date": "Sat, 19 Dec 2026 13:21:14 GMT",
           "source_country": "KR",
           "country": "KR",
           "category": "neutral",
@@ -15356,7 +15236,127 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "KR",
-          "llm_subject": "[2026 Stock Market Chronicle] March: South Korea | 12% plunge in one day, 9% reb"
+          "llm_subject": "Trump Links US Troop Presence In South Korea To Trade Dispute - Arise News"
+        },
+        {
+          "title": "After Delaying Security Talks, Trump Raises “Trade Deficit”... What Were the Gains and Losses of the Mar-a-Lago Meeting? [Blue House+] - 아시아경제",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yM25IdHU4YVJURUllWHdLdXVzcW10UHZaaDhseG9QeVRaNFpTU0N1ME10QVA0cFVKX1RvcUxSeVVVRnY2RUd5WVFvOGo3S0lVR2h1NFpFdXJPaEFvWWNlUXp5Qk0?oc=5",
+          "date": "Sat, 19 Dec 2026 20:01:00 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "After Delaying Security Talks, Trump Raises “Trade Deficit”... What Were the Gai"
+        },
+        {
+          "title": "Lee asks Trump to move faster on Seoul’s nuclear submarine plans - The Korea Herald",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83WUJ3QWdUSXNjUmhSdTZ3aG55YjZXZW5PSnBwUU50dGFuQk5obmV6VWdMR2JPNy1kc2FvUl85eERoNzBOa0doRlUzUl8tcW1rSEtkOHh4RQ?oc=5",
+          "date": "Sat, 19 Dec 2026 04:06:10 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "Lee asks Trump to move faster on Seoul’s nuclear submarine plans - The Korea Her"
+        },
+        {
+          "title": "(2nd LD) S. Korea calls on Japan to align defense policy with war-renouncing constitution after security document revisions - Yonhap News Agency",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DWU5oTG5Bbl9pUnRuMU0zcVpKN3lwZnN6a0kzcFZFYTd5SGhXUHBQMXQ1MFVjYmNBcUVwbldCck54UlpFRVF4ZzVVQ3Z0RWNOY2dYMlhpTFV5Zw?oc=5",
+          "date": "Fri, 18 Dec 2026 11:19:39 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "(2nd LD) S. Korea calls on Japan to align defense policy with war-renouncing con"
+        },
+        {
+          "title": "South Korean experts urge U.S.-focused case for command transfer - upi",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQTZpTGM4M2h2NVhoYWdIMHZMUGZGTlZzc2FFbDB3TXVDb2RrZjBTX05SVkVFd1paZWFjb0hvUVJPbVlaLU4xcFNjbWFJVlQyWm5ZMm9nc3Y0cUxTUlRRMHBJUl9nWjFsOE4wcFdnajJhSHpLZlZCTUFmcmhKZUh6b2hLem5sSHZoczR0YXgwelVhaTNPZDhVbTRhWjVTdF9tNUpmdHg3a0ZfcW5J0gGyAUFVX3lxTE96WlFDY0NXS0xoa2VQa0hiY2tXMjlRSkpUZV9lcmYzODRWRGQxMmM0LTRnM3hmNDEwREdWcTF0ZTU4NUFBMXFLdHVUQVN2a1lTRmZyRno1WUY2TDV0MG5oOEJ6YmwtdjlwRjV6NkxQUmNBTU9WbnRnMDE3cjJ3YmFwVGF4al9zLTZiX2FMM19xb0pQMW1oSzVvaTFxQ3YwMXNmcFg4VlFkRFVaOWJUVFVQLWc?oc=5",
+          "date": "Fri, 18 Dec 2026 19:52:23 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "South Korean experts urge U.S.-focused case for command transfer - upi"
+        },
+        {
+          "title": "(LEAD) S. Korea calls on Japan to align defense policy with war-renouncing constitution after security document revisions - Yonhap News Agency",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UcEFmTjVMdkV3N3UwZkt6U2theXM1eG1iLVhPVjhhbVNYSl9LbHB0UThzZ0NUbTJxNUc1OEFocTJQRjFEWjI0N1owZGx3emFnTzVMZDV6a3RWdw?oc=5",
+          "date": "Fri, 18 Dec 2026 09:48:17 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "(LEAD) S. Korea calls on Japan to align defense policy with war-renouncing const"
+        },
+        {
+          "title": "South Korea's Lee says he will discuss economy and security cooperation with Trump - marketscreener.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWNra3Q2NEkzYjZfUktOQVkyLVZVUkVrZE5uZGpXTHZLcHRhX2x1Rm1uUDRuczlic2MwWE1SYmFrcnlpZGhQUkYyckdETUVvV0JmeTdWb2paY21IRUZXY0oxaW5tZW9jOHNMYms0Y2s4NUtadEZSQ0RWdTlBMFpKOVVSRVZhdURhaG05OGJWZUVyN1pvVjJRMFpsVFh0ZDNyUW5IWHItWGQ2THBnb2hIN2dGdDh5YXhMTUlEZ2NKaUtVVFlZTVd2TThTa1dRSElU?oc=5",
+          "date": "Fri, 18 Dec 2026 21:32:54 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "South Korea's Lee says he will discuss economy and security cooperation with Tru"
+        },
+        {
+          "title": "Lee makes self-defense pitch as Trump ties USFK to trade - Korea JoongAng Daily",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3B2cGdLTGRzRFpfSTJZY0hxWWxDSk5LYzlZNGZZZ1Ytbkx3TWpXaGZfWC1FTFNNTk0zRnJfLWtUNEs5blA0Uk1Pd2FjaVJUcmJzcF9zZHl1TkJoa05IazZFYksxTTFvLUh5Y1BHeGsyOVhOQ211T2pMNTFaSWZhX3ZjY1RDVzhOamVMTHJwc1RDLTg3b1VyanpYZFlDUlF1cTdhTWU2Qkk?oc=5",
+          "date": "Sat, 19 Dec 2026 05:56:03 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "Lee makes self-defense pitch as Trump ties USFK to trade - Korea JoongAng Daily"
+        },
+        {
+          "title": "The S-400 Shadow Over the KF-21: Lessons for South Korea’s Defense Exports - Modern Diplomacy",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnBrR3pzLVR5TGs2emwwdVdEMWFEOWlScktXcWRfMEROYko5ZnZ6a3cxZnlkMXFVWWVMVnhjUFRiUzZRcGpDSGRwUzVRVV83eGFtS2JUVi1ZZl85SE1TODFQZDd4QUZITmYzQ3BTbUo2VnlOMkpra2IxVzlkZFpER3d5aGlxWlN2UGNPRmlISHVnSXgyMVdjZ0xLQW9Kd2NKLUw5Zy1qRk1UOGFJQ1lCRQ?oc=5",
+          "date": "Fri, 18 Dec 2026 06:00:30 GMT",
+          "source_country": "KR",
+          "country": "KR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "KR",
+          "llm_subject": "The S-400 Shadow Over the KF-21: Lessons for South Korea’s Defense Exports - Mod"
         }
       ]
     },
@@ -18213,85 +18213,10 @@ window.WTI_DATA = {
     },
     "ET": {
       "name": "Ethiopia",
-      "index": 3.03,
-      "raw_score": 1.07,
+      "index": 2.08,
+      "raw_score": 0.53,
       "status": "STABLE",
       "events": [
-        {
-          "title": "Ethiopia: Lethal artillery strikes on civilian neighbourhoods in Tigray’s Alamata city must be investigated as war crimes - Amnesty International",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVHlHdGtkcFlkcG1DUExQVFoxVU5ydk1jbzUtTGtjeERhTHdoakktdWZNZ1phTXJFdVR5NS1zZEh4X202UnpYQ1Btc1Q2dkNadVhwY1UtOTFLTEJvRVBuOFd3X3hZc2Q1LUppRElaSUhNM0xwX3Q2TTFZdE1EU3ZjdGZyT2lRX3FuZkYweTA4SzhvbExrODNCVXA5UWxFcVY1TzRsWVc3Z1FUckduTzJIM2xzRW1JbERmNW9DczZzcU82ZFFLb0lsYlNYdEQweTFiMmUwZjFzMkR0N3Z2NHFsNzBkWkItVE1ac21ha2o4VVAwbjlvbW1EYTRuSQ?oc=5",
-          "date": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "Ethiopia: Lethal artillery strikes on civilian neighbourhoods in Tigray’s Alamat"
-        },
-        {
-          "title": "Africa news today, 27 Nov: Ethiopia Badme fighting - DNE Africa",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KOXlMTFlxZWNaSk93RTdreno3UktCVDVmcHVwT3dyZkJJWGZaU2hET2RkQ0VmNzhHb244SlZyQVNYbHYzU25WOWtMRWpudkt0WjlKZkFacnZLMGtmU2EtV1FtMENVYTZwRUxFUE1FdmFYZkU?oc=5",
-          "date": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "Africa news today, 27 Nov: Ethiopia Badme fighting - DNE Africa"
-        },
-        {
-          "title": "Ethiopia backs plans for Prime Minister Abiy to become president - BBC",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NGhsVHFnM2JENGd6b3BjM3RJMnJtMTZOc1ZDV0w4TXZGUlA3LXJ6RjdXM3V0anp5LUo3N0dvTUJKcHVRbkNwQkhuOVBmOGJZbWluNUZqaHZ2cVk?oc=5",
-          "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "Ethiopia backs plans for Prime Minister Abiy to become president - BBC"
-        },
-        {
-          "title": "Today's top news: Ethiopia, Occupied Palestinian Territory, Ukraine - OCHA",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0pRR2locWM1R0F4YS1OWE1qWmljc0FnYlo4TmxCNlg2cGNjSk9UNnNYN003V2xZZHQ5MFhrS0UxNFh5SW1COGF3NDdFSWdfb1ZLR0RWWFF3WURMaDUzOUhKTkg2TU00bVZhaGxJcmlJTXJPaWJIUkJURkhFU2c0VkNfR3hwSHZuZWxsRmxmVVFDMXNjbkE?oc=5",
-          "date": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "Today's top news: Ethiopia, Occupied Palestinian Territory, Ukraine - OCHA"
-        },
-        {
-          "title": "World News in Brief: Aid for Ethiopia, Abyei drone strikes condemned, extreme heat and newborn health - UN News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mX2NXUUJNLW4zdVRQcjhzWklXRlpoY2NNckV5QXVHZ2JnQkg0dGJPdjdlRkxSTGtLeFlKQVdFSnFxLXhxa0hWQUc1RmUzVk9TZXNUTGpBdw?oc=5",
-          "date": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "World News in Brief: Aid for Ethiopia, Abyei drone strikes condemned, extreme he"
-        },
         {
           "title": "#Video_News :- S&P upgrades #Ethiopia’s sovereign credit rating to CCC+, cautions against security risks to post-restructuring recovery \n\nwatch - Facebook",
           "translated_title": null,
@@ -18321,21 +18246,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ET",
           "llm_subject": "S&P upgrades Ethiopia’s sovereign credit rating to CCC+, cautions against securi"
-        },
-        {
-          "title": "#Video_News :- S&P upgrades #Ethiopia’s sovereign credit rating to CCC+, cautions against security risks to post-restructuring recovery \n\nwatch - Facebook",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2lqQ0o3UHI5eHNyc0FQNjRCT3cxS3FBTXktX2ROcmo3OG5JeTV2QnBqQXgwTXNGUVNjYWdLSmhvVnZaWERDRk1JMGhuMDJjekJLRkJGM1Ftcl9Qb3lJVUJPSkp6YklpRjNCRkNZa0pSNVpORlU2VmVlM2c5cWgxVS1lcy1QX3pxYVI2OXQyYkpMUC1aRnFaZG9ESGZTNDFhS3hUTVpmd2NVZmo1OTMxdnBCaW41cFZVQ2plajVadHZnRXV4Q0Q2RnNfT1QzNnRjV3RSazQwaGc4TlFBbmpr?oc=5",
-          "date": "Fri, 18 Dec 2026 11:11:47 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "#Video_News :- S&P upgrades #Ethiopia’s sovereign credit rating to CCC+, caution"
         },
         {
           "title": "Shifting Alliances in the Horn of Africa: Red Sea Access, Nile Politics, and Regional Instability - Borkena",
@@ -18368,51 +18278,6 @@ window.WTI_DATA = {
           "llm_subject": "TPLF accuses federal government of coercing displaced people to return to Wester"
         },
         {
-          "title": "#Video_News :-  #Somali deputy speaker accuses #Ethiopia, #UAE and #Israel of interference as foreign minister says government shared evidence over Southwest conflict\n\nwatch - Facebook",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb1RoZ1Nidl84OUJWQXI1M2gzQ0N5NXZfVFhvbl9YU3NKWVA5dUNfaWVRbVZVa1hPZmo1aXZ0YjIyNTJDRmtIX1hHVkFraHlfVEJwQzVybmxSSzdlSFlyYklzRDRwQ3BacXg2V2U4QVVDWTd5ZDRUWW82dDg4dVhUeEhLR0luczRfMlpPdWhVRW9PeGQ0SjVhZmctdmJ0TXBwY25XS1A0dFlHYkQydnVnZTNOc2drZUFhRDJkVktGWlhLUS13VEs5U1cyWGxvajl4WG5hSG9LNzZVcXFqSXdB?oc=5",
-          "date": "Sat, 19 Dec 2026 03:00:54 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "#Video_News :-  #Somali deputy speaker accuses #Ethiopia, #UAE and #Israel of in"
-        },
-        {
-          "title": "The Political Protestantism in Ethiopia backed by Ethnicity - Borkena",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVXFQV3lJWGN0NkRYbm4yR0tFYXB3eFJzY21sS0dKWE5kMUx5QmRqUmZPYjVDZ19fQWtRT2NwaDQya0Z3WlcweGZFU1RmQ2oxdndHYXo0RlEyb3htZTRTbkEtZVZnY1pPaTNHZXl0cDNQbEdHd182OWNCR0NUdTZDR1Y3QUs0dFU?oc=5",
-          "date": "Sat, 19 Dec 2026 02:26:15 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "The Political Protestantism in Ethiopia backed by Ethnicity - Borkena"
-        },
-        {
-          "title": "News: Somali deputy speaker accuses Ethiopia, UAE and Israel of interference as foreign minister says government shared evidence over Southwest conflict - Addis Standard",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWxJUHZZMWdxNmFTLURjTkVjVFAtSFFndVI3Y215T1ZUUy1WZ0lWYTZBZ29kYWIya0k1YVB6dUFYeVNPVzYxdmhhS21seUlMVEVFOHlNcDFhWTJjNGlJZGsteVlwbDluWDZ3V1dCLVNGRE5NN3RwMUZqeHV2X2kwSGRuRTFqVkd0cnRZYTBia1h5UGwxM0l2TjAzZnhXTHJ4b09rT1hRUGw3NGRWWTNHNm1KUTZlb1BuenJ1SlJYZXpUdnZGR1VoYVpucVJ0LVlNa201T0VGcjRqSlVhb2xUZXdXVE94RTJhUlpUTVNzV2tPMG0tOEZvUURpaVJ3cTFybnc?oc=5",
-          "date": "Fri, 18 Dec 2026 09:47:19 GMT",
-          "source_country": "ET",
-          "country": "ET",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ET",
-          "llm_subject": "News: Somali deputy speaker accuses Ethiopia, UAE and Israel of interference as "
-        },
-        {
           "title": "IMF Says Djibouti’s Debt Remains Unsustainable, Even as Ethiopia-Bound Trade Keeps Its Economy Growing - Ethiopian Business Review",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM0NKaGpjbTFvamlnNFVNc21vb1JNNFVhQi1WYmFEMDAxcTlURGpFVV8zZ3NRWWE2dFVnZEY1UnRfQmE1R1gxdzNwNzFOZGdFNE5ORTFBMm5UZUxhMWJvSnMzV2U3VUxSc2pwSF9FLUhnYkE0THlEdjhrVXlaZVNZbjhyRUJpcDZobGdpM2hwc3RHUDFQZXNCWUJka2VodGlNTEZCMW9KNkR2TGdKOEZvUUFnS2pvWlBqUXliT3FnbXpkSHVydGhhN3Zta05QOXRaZGtz?oc=5",
@@ -18441,6 +18306,141 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ET",
           "llm_subject": "Turning Clicks into Livelihoods: - The Reporter Ethiopia"
+        },
+        {
+          "title": "CORPWATCH: Russia's Wildberries-linked marketplace Wilbi hires in Tanzania weeks after Ethiopia launch - IntelliNews",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUpVbXgtaXpHb2U0ZjhGX0RCNlduekJqd0ZlOE1ia1JsRGh4SkdEdnZWSzRCTWx4bURIOXFZVlgwOWttUXBDdzNGVkRjT0VfUnZzNkVHLWQ1MXdlQUFsQmtTUERhV2drYTJEZ3Y2NkpDbjZ1Wm9Tclg2Z0Q3dU00NkpPWHV6OVdvdXl2V2VQUFkzcTJCTFkxN0JfM2N6UVphcjBneVcyQzBWTHBoTVlCWU5ocDBjSHR3M1AwZEZGTXRIRWNPUDg1SQ?oc=5",
+          "date": "Fri, 18 Dec 2026 20:10:08 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "CORPWATCH: Russia's Wildberries-linked marketplace Wilbi hires in Tanzania weeks"
+        },
+        {
+          "title": "Fitch raises Ethiopia’s rating to CCC+ on progress in debt restructuring - Al Arabiya English",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IWHF2XzgtTHF5UnNOb3RpeDV3YkEwY2tEbDBWcGVhbEF6bndLVmh1OHF1V2xoQ2NMV2RrcGlCanI3QTlaT215amVicHJaSkJOR3pHWG5mMzZMT1AzaTFHREZCdHo4YXdVVEIxejBCYWFqaXI0a2ZaWUhWaVV0clY4cU56YzJFTzRGSWtRUjRiZDlWVUJmQWhOdmNPMWh6MmpPdS00bG9HTGN3MS1Cay1uc043cTBIakJfSVQyZHpxaTVNZ2J4QdIBzgFBVV95cUxQMVNuY0syVHlFcHlpSTNBSlZTeE5YRHRaU0plQmNFd0gxaEZKWExodElPR1o5Vi0zenNvbldMNktMS29DSk9hRXphanFhaTRrM0dlQ1cwQURCZ3JMTG5NLUF5Y1VNRmdCOHlfRDM3VG9ncWtlSUc5QV9HcHI0cXRIbXpuZXhIS1hlN2V4bzhVQ0NrdzJwaktQRnl5ck96S253b0tzOXRWY0phOEh2VThBa2JDRWwwMy1RYVlKSDZNN0tSX2Q5YVhGVzRuTVcwQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 15:21:00 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "Fitch raises Ethiopia’s rating to CCC+ on progress in debt restructuring - Al Ar"
+        },
+        {
+          "title": "Ethiopia Credit Rating Upgrade Ends Default Status - https://kulu-media.com/",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81V0hHR1kyTDhicU9iRFZKYkFsTlhUMTBITUN5ZVVyQlZ6Z3p1UEJWZ1NCODAyMTBzejhzYzlBYXczUDVCUWxlMHdwRzNUUUlIMFlLbTdKZkYzUk9QU2Vucl9xZF9obEJfdVFlSlYzcXBRaGNLR1BXUy1FR2liMzA?oc=5",
+          "date": "Sat, 19 Dec 2026 15:25:24 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "Ethiopia Credit Rating Upgrade Ends Default Status - https://kulu-media.com/"
+        },
+        {
+          "title": "Moody's Upgrades Ethiopia as Eurobond Swap Nears Settlement - Garowe Online",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlZtSUQ2TlJRT1E3d0FNVW1pUFB3QVBxcENmMWNEWG00S1B0UGtRWDlNTVdhVlR4eXlpcjBLXzVsanp2Y1UwMjI3MlFtTjRBbVB1SFBFRklKckZ5UnJ6REpQV25zWnF0S2xXMWRmZHlnQklyaFRJNXhDNng3ZFRmNzd4RmNvMlZkX2RJV2w5bjZGUW9CV0I2enlaLUNTRkI0Sm9BdU9uTGhHeGs?oc=5",
+          "date": "Fri, 18 Dec 2026 07:47:05 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "Moody's Upgrades Ethiopia as Eurobond Swap Nears Settlement - Garowe Online"
+        },
+        {
+          "title": "Expanding Ethiopia’s Digital Payment Horizons Through Global Partnerships - Ethiopian Business Review",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkVnNS12S2V3eXNlOVlVMThyYTFZUEtlYTNYVkhrVmo1XzZaTlJPOV9XcURfTzBzaHNycnh3UWdlMF9yOUx5eWFnUXhGVTNjcjFNRUh4NG96Rmd5WEtEOEg4Wl93cjNMWV8yTUR4MktuQmx1RXZqVWtPRHExeTVOdW1vcWhjeDgxc24xWmhSUzFoSVlyVWZHd2V2TlMzalZfVmp2anZUbTl4MW1PUHc?oc=5",
+          "date": "Sat, 19 Dec 2026 16:46:01 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "Expanding Ethiopia’s Digital Payment Horizons Through Global Partnerships - Ethi"
+        },
+        {
+          "title": "From Earth To Industry: Ethiopia’s Rise As A Precious Metals Refining Hub - The Reporter Ethiopia",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xaHFTaVAycTVJR040TEpPVlJkVlEtb2swZ3c2N29NYW41bkx0T0NkNm1sQnZlVTRUXzB6TW80WXowQWpud2tZMUNoZUhhSTNKbTF1Sw?oc=5",
+          "date": "Sat, 19 Dec 2026 06:43:52 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "From Earth To Industry: Ethiopia’s Rise As A Precious Metals Refining Hub - The "
+        },
+        {
+          "title": "Pragmatism Should Meet Standards - The Reporter Ethiopia",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hUzBta2hzY1FyTTRDcml1U3IwVEpCLTJSaHhFRC1vdjBqbHcyVUdnbDNfT3ZSOGtvMWpWMU5vRlNBeXpHcWZjVE5leHlGUkYxY2g5Zg?oc=5",
+          "date": "Sat, 19 Dec 2026 06:33:30 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "Pragmatism Should Meet Standards - The Reporter Ethiopia"
+        },
+        {
+          "title": "Ethiopia Could Face Up To USD1.39B Import Shock From Middle East Crisis, AfDB Warns - The Reporter Ethiopia",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10dWNzWDNtaDhaQkJJS2Q4bVdzMWc0ZUhvLWRnREtTdExxekN3ZHNqVnh0Q1hhVFE2eGRNWWU5eHJET2hvc2dnTXlKYWZMQXpabWR1WQ?oc=5",
+          "date": "Sat, 19 Dec 2026 08:22:38 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "Ethiopia Could Face Up To USD1.39B Import Shock From Middle East Crisis, AfDB Wa"
+        },
+        {
+          "title": "\"Are We There Yet?\" The Question Every Ethiopian Is Asking the Economy - StockMarket.et",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pcWVoZHRsejFXQWExbzlDZWxya2ZVZ3VRdUp3Vm4tZXZLM2xiTHY2WHVjWGladk1rbWM3bG5SamxZR2MzTUROOFViSlhmdFFILTFsb2RBZkxVeHVnbU1RcWJIaF9wMUJHRE42Sm11VUhuZzNVbi1iNV9n?oc=5",
+          "date": "Fri, 18 Dec 2026 11:46:38 GMT",
+          "source_country": "ET",
+          "country": "ET",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ET",
+          "llm_subject": "\"Are We There Yet?\" The Question Every Ethiopian Is Asking the Economy - StockMa"
         }
       ]
     },
@@ -22216,10 +22216,190 @@ window.WTI_DATA = {
     },
     "ID": {
       "name": "Indonesia",
-      "index": 1.0,
-      "raw_score": 0.0,
+      "index": 1.69,
+      "raw_score": 0.33,
       "status": "STABLE",
       "events": [
+        {
+          "title": "Indonesia’s parliament installs new vice president - World Socialist Web Site",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16MTBaU0xIc3M2eW1QU0xXYkxTLXREYXlNc1BfREQ5bi1PQVFEQ0pUWkVBbW1BcDRsY2thQUVTS0hfSlFoT2JRN0NsVC0zRUtyUHdCQW9VaGRxVTdmalFmdm91N1JGVG9l?oc=5",
+          "date": "Sat, 19 Dec 2026 03:03:49 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Indonesia’s parliament installs new vice president - World Socialist Web Site"
+        },
+        {
+          "title": "Indonesia’s new vice-president chases trust after deadly Papua riots - South China Morning Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm1KcTJudVZYdzdnLXhtNGNBZXRCRjc0MGxMTlJCaDdVcmN3S0dCa2lRUnlfdjRoc1d1Q3U5WFVxa0RNWENYQkYxajRvMGJxeUdIOE4zLWNkSUlSc3g0dC1ucmlBbnVESGdLeWJYT2YzNDZJNHVkQU1RaUwxRDUyOFI3MWZER0lzY1ZjYVpBWi1BLTBLTTVFa01tNXp2QXVuNWlBR3Y2aVNTcnhJemVHUmQ2Mlpudy1fVjNmU0g3U1LSAcABQVVfeXFMTlk5OGZKdnFBYlVSd1htemxNUVFwcG5BVDRWZWdPWkxfZDVpZkt6ZmVTeTYtaUdJVHdjMkMwdnU0UFhsX1Y0Vi1kanVyYV8xQ1hpN1R0eHdCdHlpMmMydXdOdHVfUmZZamFHcVQ1X2lPTnV4QTlmVjJGVUFoak1RUklYbmFxbmtYYjB1MWYyU1RVYWc1UVFWWWhZaGFDNm1lbTlPRVRZeFJURGd0Y0tReTlMMlY3eUZkVHhxY25pcWto?oc=5",
+          "date": "Sat, 19 Dec 2026 02:00:09 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Indonesia’s new vice-president chases trust after deadly Papua riots - South Chi"
+        },
+        {
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing - CNBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
+          "date": "Fri, 18 Dec 2026 17:49:08 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Sena"
+        },
+        {
+          "title": "When Criticism Becomes Disloyalty: Prabowo’s Politics of National Grievance - 9DashLine",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZE4xSnlzUWtrLVlEdGVrenB4NFR1RmhEb2lTM3VaTE1rSk1mWUNzQm83alZDWjNpTldrZm1kUUl2akRWc25vRTM1d2ctMk9CNTJBd25IbjMwQmJ0a3U5ZW55SUFCUUlmTFRJRDJnMXlWdWY3VmVkLVZKcHpKczRodHpfNFVqcXVZRDdZd0tHTDZ1cDNOeW5GZkh4X3pZTWtNdkVHMnNLdEIwVk0?oc=5",
+          "date": "Fri, 18 Dec 2026 15:16:25 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "When Criticism Becomes Disloyalty: Prabowo’s Politics of National Grievance - 9D"
+        },
+        {
+          "title": "Is Indonesia’s Unique Culture of Forgiveness a Legal Loophole for the Elite? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3VCbUIyVWZIMVU0VmpKanlfWkJGTEJJSG11MkR6WEUxQkFhVGNoUHBkQW12a0NmcXpTWUFUYVZycm1MT0dJZ3kteGlyaG05WXdHZHctOWhmNS1oOFVqRGZzbkVqRk44SURuLU01cm9oc0c1RGhyUDJCYlZTdEd4anpnUkNHZlJ4Vk9Qd0dvdEt5NDJCTTVqajFpMWlZS2lrOG0ydjNzOVhLS1U?oc=5",
+          "date": "Fri, 18 Dec 2026 20:03:05 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Is Indonesia’s Unique Culture of Forgiveness a Legal Loophole for the Elite? - T"
+        },
+        {
+          "title": "VP Amran touts longer work hours as path to change - The Jakarta Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUd1ZnZwZ0FEUEZiSmlJUnNOcHlCRXpVLU4weFlZeUMtN1pVQjJXRXIxeDdZOUxxMDJISDI2MTJsMWt2NGVIdHZNOC1ZaTVHckNhVml0X1ZseWZ3alRIVURwaG0yaFZMczFZaUtrRFRIU3BpeTNNUFgzSDBEYm4yQy1ya1g2NzAwXzMxOXREVGxOT2hNVlRHM2p2LTlGV2ZQN1FGbQ?oc=5",
+          "date": "Fri, 18 Dec 2026 05:42:43 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "VP Amran touts longer work hours as path to change - The Jakarta Post"
+        },
+        {
+          "title": "Indonesia Politics: New Vice President Installed, But Economic Reisks for 2027 Remain - Smartkarma",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEdvdXNGTTRGYnc5SFl6YXZ0RVMzMUI5UDRSMnZRVHhqQ2V5RkpLU01xYnk0dEZWdDloUFMxMlR2N3gweGZQc1QwSzRJYmhEQl9wcHpOSlV4OURQVElaSkFoWWVjY19lUWxuMXpjeExvZ0g0eTM2WnN2TU83alhBd2IzMS1XNnp4R1BfMWZpb2VTVVBjUmlHSnA3OWM1Vk41SlFWR0R4UVRTV3BOd240bnFmbHJDLWVNaVRJ?oc=5",
+          "date": "Fri, 18 Dec 2026 08:15:46 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Indonesia Politics: New Vice President Installed, But Economic Reisks for 2027 R"
+        },
+        {
+          "title": "Rights groups demand end to death penalty - Politics - The Jakarta Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHpJamNyV3RRSzlOMnJJaHBubDE4ZFdtaGF5dW54aC1XdzdNcHo0STJPZFF4d1EyTHpkXzlNelRCUi05cWYyYlluLWozUkFGRzFON20wNkx4RW11NHZpRlVyaGVldVp5OWNCM3pLcHVfR2Jsenh4TkRWMmN1OGFIdTJjcU9ZWWhPV2l2T2htZ1BpMG0xbVhhaA?oc=5",
+          "date": "Fri, 18 Dec 2026 11:27:56 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Rights groups demand end to death penalty - Politics - The Jakarta Post"
+        },
+        {
+          "title": "The ruling oligarchy in contemporary Indonesian politics - The Jakarta Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmRqNWJiRHRjQ3NEZG4zS2YtV241djk4NFZHTmZKTUlLX1VPdGlhcndpS0JaWUdSVGhDTFV5a0h3SUVlQUM5OTFFRzVBQThIUzA4UnNjUVZBWTFuUkt1UzZaQVJlVkVKSzBrNmE3OU5qRlFzbkVtdExNc0J5Ykx6VDA1N29fVnRoSXB3NDQwOTRzcUxoRndxckNJM3lhdHdaTUdMMERpYkQtZw?oc=5",
+          "date": "Fri, 18 Dec 2026 01:47:42 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "The ruling oligarchy in contemporary Indonesian politics - The Jakarta Post"
+        },
+        {
+          "title": "Indonesia cuts another S$1.4 billion from free meals budget as deficit pressures mount - 联合早报",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2ZDQ1Z3V3hsLS1VczdDV3V1TFF2dERDWWYxWXJYU1dyRGtLUmQ4ZXBEb3VmcE5HZ3FpdkpLNUpSQkNGQnJ5ZmFuU0pONkVJeDVYSzdPV0hrWlk3RWpFSkRqVFptaXZrUmdvZFdpOG5NUWRXclpmS2U5SHVkS0FKWG9aVXMzVnQzaEVmWHczX3ZaM1FiaEJlbE1wQUZFb0JWYlBfMlFJYVFNSVY1RWpSZmtUcmRGdw?oc=5",
+          "date": "Fri, 18 Dec 2026 13:09:10 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Indonesia cuts another S$1.4 billion from free meals budget as deficit pressures"
+        },
+        {
+          "title": "Nepal, Indonesia discuss strengthening health cooperation - OnlineKhabar English News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMng4UWJlZXBxSktqbFd4ajFwUVBhNldNWG91bl8xSGQzMDhadmdUQzZoZk1sOFRZTXlqYk0yOW1uUDlGX25HX1Q1c1MtVHBmMjA3RTl6aU1sYmZmeUtBRE90QVR3dU55VkNmNUkxcVc0alQzOGNxTndvRGFkTmt1bThiUU96YjdieHVwQzV3Yjd2N3FBX0RhVkxn?oc=5",
+          "date": "Fri, 18 Dec 2026 08:39:17 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Nepal, Indonesia discuss strengthening health cooperation - OnlineKhabar English"
+        },
+        {
+          "title": "Asia’s care economy: counted at the border, and nowhere else - Devpolicy Blog from the Development Policy Centre",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdGZFUm9oTmdVaWtOT05STlV0dkdGX295dl94OWllSVZRY0pnWXY3NG1uUi1VU21ZeTRfbEhrRGVROXZJS2ZjSDRIU21Ya1hxRzRsYUtkSnQyUEo2MEJQaXlscWU1MXVDdWM4RkFrUmwxUThaYkFhMHh6ZE00NmxFS0dZUE1CSWM?oc=5",
+          "date": "Sat, 19 Dec 2026 19:09:34 GMT",
+          "source_country": "ID",
+          "country": "ID",
+          "category": "border_security",
+          "weight": 5.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "ID",
+          "llm_subject": "Asia’s care economy: counted at the border, and nowhere else - Devpolicy Blog fr"
+        },
         {
           "title": "Indonesia, Japan, Philippines paying price for hawkish Fed turn - Asia Times",
           "translated_title": null,
@@ -22251,10 +22431,10 @@ window.WTI_DATA = {
           "llm_subject": "Sugiono, Deliberative Consensus, and Moment to Heal Indonesia’s Political Divide"
         },
         {
-          "title": "Indonesia readies Rp31.7 tln stimulus to support 6 pct growth in 2027 - ANTARA News",
+          "title": "How IEU-CEPA shapes Indonesia’s trade and growth outlook - ANTARA News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2sxMTRwU0NjWUhQNDJyRFUxWnlpc0pLZjk4XzM1SHpMbEtORHg2aG5JZEkycTB6Q0RnX18tUVVUS21UVDk5RUhnRk42WUkxalQ2RWs0OGZnZTFWOHhpUGRiOThkeFAwN09Zbi1NODJDakhvSmV6YTlGbnNiOHdQaHBuZGhDZklhWkhLTlhuVllPMm1SWE0yRGJzbVFxSFg5akt3cmsyQlRvQdIBrwFBVV95cUxNd3l1VVJ1VEZxZ2t3XzhJd0N6Y1NnRmhLcDFGdGk5SG1iWE56STZyRVFmZlV3RGUzS004NFZDOHliWVlTREF2VlpGZW1DNWE5QUJSRk01b2ZHTm9CdGpIOUF4aDcyc2VVQ1d4QzdBeVc2cDdrdC16ZlJJVEphcU9uREZ2MG1uMURyaG9xbEFyYWZtTkMxRDRPekxlRG9XT192UjNjVy1od1FfN2xzejQw?oc=5",
-          "date": "Sat, 19 Dec 2026 06:24:44 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0JDbXNFSm9GcjZsNEhCOXMyaDlHbkFwTzQtTTc5Z3FLbE9SY2FtUUJJQ3FkMWh0UUY4VXFXY1Zid1UwLXNpRTlCRnJwdWVVVGtGUGhkNzBhRXBrVXQxNVFvQ1VVVHlOd0sxSHI4cmNhU2hlTDBaT0d5YmpWbEd4cjhhX1ZqMmFOMl91dVJDWjdfRlVkZ0VZT9IBngFBVV95cUxNWWo1Qm1aQnZVQUNpLXU0T2NuTi0ycWFkcXFjcFYtN0g5WFVlZDY1ajlJbjdGRkR2ckhhdzJOVEVQRVVQZ1FBalJKb0doUGRCcGJkMFZhWk1UZHZHU2tLYXU3Wm9lSmNIdWcxdGVUNWc2YUdJQTFyTlNQNlczYjk5YVZJSUhzSmRlclhDTG1jYjFuck8ycGYyV0k1LUJFQQ?oc=5",
+          "date": "Sat, 19 Dec 2026 17:37:47 GMT",
           "source_country": "ID",
           "country": "ID",
           "category": "neutral",
@@ -22263,187 +22443,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "ID",
-          "llm_subject": "Indonesia readies Rp31.7 tln stimulus to support 6 pct growth in 2027 - ANTARA N"
-        },
-        {
-          "title": "Tech-based industrialization seen driving RI resurgence: minister - ANTARA News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY056Y3JJZmRMelFfbmkzLVA3Ukt2bDZJeHlSQ1o4SzlQdXhEeVNJQUhhMjJtX1ZnbDBmZW9rNWgyczV5TFduWXlJOF85OE9PNHQtYXlTcHYwTWY4ckEzcmlLWXFCb1JydEh6LXNVRjRqUDJnaVh0TnRsWE1oZnV5aW5KVUV1Yy10bnlnd0dlbXIzbFhRWjVpZ1lvVjRqOWt2ODRJMdIBqgFBVV95cUxPMFFpb3ZzYUZpV2x0Q0JMWkNja29sRUpjQWtjcVZkOTA1ZHhISklIM3duMkJtUkhKUGRRb1ZYaElwZEhGN2x3Z0Y0bEpLRDZmSzdrTFo1dXo0QXV4UHVvNkNMRHlab09kZmhCMWhCYWs1MGlTclp0dTh5NER3LVplQTJOSnA1WDNERnVja1BlRjRCcXBaZU9GS0tsVDVhdUtHb3p5azRQZWlQQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 09:40:23 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Tech-based industrialization seen driving RI resurgence: minister - ANTARA News"
-        },
-        {
-          "title": "Indonesia plans to have new capital ready by 2028 - TV BRICS",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZExBRk9PUXhfaTFQdzNWdEZ3UjluSkkwOWhqUnZlM085TFo5SndfSEJjRWd5aTVIeERlMGJER21PS09CclFzNHhEVDNyMk9lSnpGWmdtUDVzVXlnZGlHUGZjNVF5dC1jSFM0WjZLeE1QME5HM2J1UVFHOUp1SlJmTUpLLXk?oc=5",
-          "date": "Thu, 17 Dec 2026 21:00:00 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia plans to have new capital ready by 2028 - TV BRICS"
-        },
-        {
-          "title": "Indonesia's Q3 Economic Growth Reaches 5.6%, Second-Highest Among Group of Twenty (G20) Members After India - 파이낸셜뉴스",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vQ3JwR3E0d2JXWHdQYzlpZDZSZnJyUG04LUdWNS01dExQbUhqMHJZV1pKLUlkRGpBcWxXMWw5MEhQMkZLR0luRm56UjEyRXJ4aUljZ01waE8?oc=5",
-          "date": "Fri, 18 Dec 2026 04:32:04 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia's Q3 Economic Growth Reaches 5.6%, Second-Highest Among Group of Twent"
-        },
-        {
-          "title": "Airlangga: Indonesia-EU Trade Targeted to Increase by 30 Percent Along with IEU-CEPA - VOI.ID",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56UmRldGIweWdDQ2NJV2x2ZkpvWnpITThTVmk4UW9KVnlnZ1Q3UE9MZkNwVmhsS2EtY1dISS14YVJ6ZzM4SEZ3?oc=5",
-          "date": "Sat, 19 Dec 2026 00:12:55 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Airlangga: Indonesia-EU Trade Targeted to Increase by 30 Percent Along with IEU-"
-        },
-        {
-          "title": "Indonesia Politics: New Vice President Installed, But Economic Reisks for 2027 Remain - Smartkarma",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEdvdXNGTTRGYnc5SFl6YXZ0RVMzMUI5UDRSMnZRVHhqQ2V5RkpLU01xYnk0dEZWdDloUFMxMlR2N3gweGZQc1QwSzRJYmhEQl9wcHpOSlV4OURQVElaSkFoWWVjY19lUWxuMXpjeExvZ0g0eTM2WnN2TU83alhBd2IzMS1XNnp4R1BfMWZpb2VTVVBjUmlHSnA3OWM1Vk41SlFWR0R4UVRTV3BOd240bnFmbHJDLWVNaVRJ?oc=5",
-          "date": "Fri, 18 Dec 2026 08:15:46 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia Politics: New Vice President Installed, But Economic Reisks for 2027 R"
-        },
-        {
-          "title": "PERHIMPUNAN HOTEL & RESTORAN INDONESIA - phri.or.id",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdk9zYWVySnFBWWV3RDlNU3ZwMDlZakpvX3hnNjFJT1o0aUR3Z1NRbllRN2ZqMXU1UVpRQy0wZ1JTYmdyMFlHa0NiS3A1RTN0QWFCTGVDQ1ZKVlBUNzhUb1N5eUdYSm1fRDVJOWNOODQ1QjJmOUVTMUZjRC1odmlVWGxxMVp6TDVxZXRYeFg5a2NZMWlzbzNNTjZ6elpieVpOdUp0bXptN3VxY2VnNHR1ZC1JWENVUURGbkZTN0ZpUG95eGtXR0VIYlpodEFuT0J0ZjBFQ2JrcnJPRllXZ1RURnBxM01QdFR4blAw?oc=5",
-          "date": "Fri, 18 Dec 2026 09:22:26 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "PERHIMPUNAN HOTEL & RESTORAN INDONESIA - phri.or.id"
-        },
-        {
-          "title": "Indonesia targets 1.67 million jobs through new entrepreneurs - ANTARA News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTlMYmE0TUhOckpZS29vZUhXRjd6cWlfOXRZNkM3YWNiSEFrR2xXb3dhaG9Xck56RnpNNTl4ck1EeU1WZlBEMDhjSVM5YWVQNDVmWHMzaVBpYXZoT1dSSnM3bDl6ckQwbmwyYTRqeTd1cWhLOHlDNGhfdlFTWnB1SDEzaEg0dmdzU3pGd0txNktjWEZmc19ZejNabkpXd3PSAaQBQVVfeXFMTXZzMm9aTWVrTUZmbmttUXUtRTRiX2VLQ3lQS1RIc1Fab2UxRnJtZDRVY21HbDgtSGt1QkItNkJMWllWWHJMaF9sZjh5R2xiME5WeEtITjZzM0dtOWhucXFSem5icUZ4czZqVGR5LVhkQXRQUERiNFM5c0l0QTJiN0ZzUmpYUmdaVHllT3RqZ3BkT3E2RmQ2LUFUWDVISEEyeFB5NFk?oc=5",
-          "date": "Fri, 18 Dec 2026 02:44:39 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia targets 1.67 million jobs through new entrepreneurs - ANTARA News"
-        },
-        {
-          "title": "West Java is designated as one of the leading provinces in creative economy development. - Jabarprov",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTzRvejZFY3p6Z0lVZUNUV0pKX1BoSklQajRuVzNUQVM0ZHR6dF9KWUpOUW0wb0pTcjhvWGYzVlExWW9TYndNdnFJME4tQnBRTWE1aVlRcGJ2VlFaUzhKeG9TT1B2d19VSzZvbVI0aHJ3anRQQWw0cHM4YmJMVDJWbnpORmVMeWVIc04xaE9EcWVfTHJMYVRyTURKSXc2eC11cU5fOS1xOTkwT2tuWXFINlc1Q3N6Wm1zdUo3RW1NZUZNTGRydGZzdA?oc=5",
-          "date": "Fri, 18 Dec 2026 06:13:16 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "West Java is designated as one of the leading provinces in creative economy deve"
-        },
-        {
-          "title": "Indonesia seeks forestry business reform ahead of EUDR rollout - ANTARA News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3Q5YlB1Qm5FdmVpczdCVDJpdERSTGdYUFdjbWRsS2s0cmZtaHhpbTlnbmo4dVJ1VjgzdEkyTGVxZnFncWZYZEdMbGhmWThieUlQbFd0bThpV1c2Q3FWWFNYbDFpUmxiRFVvam5SdDNvbUd0Q3A4ZHdMSzdKdVE4VG5ncUFPYk5naF9ZOWh4NjM4eXpHeUkzeXZkZ0pSVmdkNFHSAacBQVVfeXFMUHVQZk43cXVmTkVoYUdrc0JyQUhpRC1tTndjRnZyQnNsOGhyT3JraUpNMEFjR2VGd3NRTXhQdks0VHJwYk5MUlVDOGtTSlh5SEhpSFlNUlZITkd1NllGbFZTT256OU9DOFVsQUxVOHpkSXJKUkowMkZfR3YyVWM4d1Nod3BGUkVZWTBBMjI2TE1mU3dsWkxTcUVhTk9DUjlqRnZidTgwbDg?oc=5",
-          "date": "Fri, 18 Dec 2026 05:37:29 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia seeks forestry business reform ahead of EUDR rollout - ANTARA News"
-        },
-        {
-          "title": "Viet Nam, Indonesia boost parliamentary, defense, economic cooperation - en.qdnd.vn",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ2YtVFZSUDRMX2llTk9qSUxNbkRxV1NUZW5fM0pubkVNMUp5N0xsZDNqZW9tTE5wZGdDNVZJRXpEOTBPcjVEQkZtNGFRVWNINzJteHViN25taE9Va0FMMGczR1UxWTQxNTBxMXhzYzh0b0g0T2NhbHc5SUxsendFTkpHT1dMNE5EQUg2YXhuM2lNTW9GNHNtVkpSS19ITDhTNnEwQnpHa213UW9wTkh2b0Y0eGM2WnRlRTFSbGlTUGwtdWFoWmc?oc=5",
-          "date": "Fri, 18 Dec 2026 12:22:00 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Viet Nam, Indonesia boost parliamentary, defense, economic cooperation - en.qdnd"
-        },
-        {
-          "title": "Indonesia’s parliament installs new vice president - World Socialist Web Site",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16MTBaU0xIc3M2eW1QU0xXYkxTLXREYXlNc1BfREQ5bi1PQVFEQ0pUWkVBbW1BcDRsY2thQUVTS0hfSlFoT2JRN0NsVC0zRUtyUHdCQW9VaGRxVTdmalFmdm91N1JGVG9l?oc=5",
-          "date": "Sat, 19 Dec 2026 03:03:49 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia’s parliament installs new vice president - World Socialist Web Site"
-        },
-        {
-          "title": "Indonesia’s new vice-president chases trust after deadly Papua riots - South China Morning Post",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm1KcTJudVZYdzdnLXhtNGNBZXRCRjc0MGxMTlJCaDdVcmN3S0dCa2lRUnlfdjRoc1d1Q3U5WFVxa0RNWENYQkYxajRvMGJxeUdIOE4zLWNkSUlSc3g0dC1ucmlBbnVESGdLeWJYT2YzNDZJNHVkQU1RaUwxRDUyOFI3MWZER0lzY1ZjYVpBWi1BLTBLTTVFa01tNXp2QXVuNWlBR3Y2aVNTcnhJemVHUmQ2Mlpudy1fVjNmU0g3U1LSAcABQVVfeXFMTlk5OGZKdnFBYlVSd1htemxNUVFwcG5BVDRWZWdPWkxfZDVpZkt6ZmVTeTYtaUdJVHdjMkMwdnU0UFhsX1Y0Vi1kanVyYV8xQ1hpN1R0eHdCdHlpMmMydXdOdHVfUmZZamFHcVQ1X2lPTnV4QTlmVjJGVUFoak1RUklYbmFxbmtYYjB1MWYyU1RVYWc1UVFWWWhZaGFDNm1lbTlPRVRZeFJURGd0Y0tReTlMMlY3eUZkVHhxY25pcWto?oc=5",
-          "date": "Sat, 19 Dec 2026 02:00:09 GMT",
-          "source_country": "ID",
-          "country": "ID",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "ID",
-          "llm_subject": "Indonesia’s new vice-president chases trust after deadly Papua riots - South Chi"
+          "llm_subject": "How IEU-CEPA shapes Indonesia’s trade and growth outlook - ANTARA News"
         }
       ]
     },
@@ -22920,40 +22920,10 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "Thailand’s National Security Council weighs new rules for Myanmar nationals after Kyaw Han’s Dec 5 detention - Nation Thailand",
+          "title": "Old VOA Burmese report resurfaces alongside false claims about Myanmar's currency - Yahoo Finance",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02Wlhqbi1ra2o2bkdpNWpoS3hST0hJbnhUbm4xMng0YkNmSVRjdHlTd0w1NzVtSG5ZbXY3YmFvN0J6SExpRDl4c25XSXpGdnN4eFV4SE1yRGE4aGM4UDQwS0NuWQ?oc=5",
-          "date": "Sat, 19 Dec 2026 01:57:00 GMT",
-          "source_country": "MM",
-          "country": "MM",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MM",
-          "llm_subject": "Thailand’s National Security Council weighs new rules for Myanmar nationals afte"
-        },
-        {
-          "title": "Thailand and Myanmar strengthen cooperation against scams and river pollution - jiji press",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZa0hfZ0lYd0RfM1VlalgtWmFKaGFnNHdtTkdBc2YtNzRCdDBPbEg2WWRNYlNNdUdvWlYwenRiNzhfTHVHSGNuS1ZfSXhhcE5RNWdBaUJua01iQ2VyenZKWnBvdXRYOTRWdnFQal9B?oc=5",
-          "date": "Fri, 18 Dec 2026 06:25:25 GMT",
-          "source_country": "MM",
-          "country": "MM",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MM",
-          "llm_subject": "Thailand and Myanmar strengthen cooperation against scams and river pollution - "
-        },
-        {
-          "title": "Old VOA Burmese report resurfaces alongside false claims about Myanmar's currency - AFP Fact Check",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84R0NpVzFETm04ak5SVnc3T3RLempDSFUxUEFPbFlwUU12TlFFZE01QnRwM1E2S1UxRS1mNXRpQ0hzUHp4NU9wYU5TMTdGZXB5bEtpTC1hdVk?oc=5",
-          "date": "Sat, 19 Dec 2026 08:16:31 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZGZwN3c2QlNBc1ZVUEoxU1l5VjZ4WDRlMG9LOGphYlJwUXNHQXNjN0UtdVBpZVJKZGtUVTFja21BYUxqVWlzTF9MSENBNkdNaEVlWUtzcURqWElsRjNTNGJlSzQtdHp3SFowNm94V3VsT2s4S3M3OGlXMW1WalFTd0pRS2JFMF84MGlFM0lJcTFid1Zod3c?oc=5",
+          "date": "Sat, 19 Dec 2026 08:12:31 GMT",
           "source_country": "MM",
           "country": "MM",
           "category": "neutral",
@@ -22995,10 +22965,10 @@ window.WTI_DATA = {
           "llm_subject": "Regime Expo Exposes Beijing Friction, Conflict Tin Flows, and More - The Irrawad"
         },
         {
-          "title": "Japan cabinet approves revisions of security documents - Myanmar International TV",
+          "title": "Thailand’s National Security Council weighs new rules for Myanmar nationals after Kyaw Han’s Dec 5 detention - Nation Thailand",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0xDZ0NWRUdHSi1xV1pjZXdMazdWR3lMZlBkY2xQcEtyd1lBOTg5MWd4MGMzWGlKSGx0aHpRbXRJR2VIVkxiVmwzZWEtcnRnRFFZanRwZm1GbkNKUFB2QjdoamJHUWtBa21pYlEyQU5RTGMyQXB2ajdweXo0QzRNU3B3LS1DTUN3a0tB?oc=5",
-          "date": "Sat, 19 Dec 2026 05:19:37 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02Wlhqbi1ra2o2bkdpNWpoS3hST0hJbnhUbm4xMng0YkNmSVRjdHlTd0w1NzVtSG5ZbXY3YmFvN0J6SExpRDl4c25XSXpGdnN4eFV4SE1yRGE4aGM4UDQwS0NuWQ?oc=5",
+          "date": "Sat, 19 Dec 2026 01:57:00 GMT",
           "source_country": "MM",
           "country": "MM",
           "category": "neutral",
@@ -23007,7 +22977,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MM",
-          "llm_subject": "Japan cabinet approves revisions of security documents - Myanmar International T"
+          "llm_subject": "Thailand’s National Security Council weighs new rules for Myanmar nationals afte"
         },
         {
           "title": "The Mindat Frontline: Where the Myanmar Military Struggles to Breach Defenses of the Chin Resistance - The Diplomat – Asia-Pacific Current Affairs Magazine",
@@ -23040,6 +23010,36 @@ window.WTI_DATA = {
           "llm_subject": "Thailand and Myanmar strengthen cooperation against scams and river pollution - "
         },
         {
+          "title": "Japan cabinet approves revisions of security documents - Myanmar International TV",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0xDZ0NWRUdHSi1xV1pjZXdMazdWR3lMZlBkY2xQcEtyd1lBOTg5MWd4MGMzWGlKSGx0aHpRbXRJR2VIVkxiVmwzZWEtcnRnRFFZanRwZm1GbkNKUFB2QjdoamJHUWtBa21pYlEyQU5RTGMyQXB2ajdweXo0QzRNU3B3LS1DTUN3a0tB?oc=5",
+          "date": "Sat, 19 Dec 2026 05:19:37 GMT",
+          "source_country": "MM",
+          "country": "MM",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MM",
+          "llm_subject": "Japan cabinet approves revisions of security documents - Myanmar International T"
+        },
+        {
+          "title": "Thailand and Myanmar strengthen cooperation against scams and river pollution - jiji press",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZa0hfZ0lYd0RfM1VlalgtWmFKaGFnNHdtTkdBc2YtNzRCdDBPbEg2WWRNYlNNdUdvWlYwenRiNzhfTHVHSGNuS1ZfSXhhcE5RNWdBaUJua01iQ2VyenZKWnBvdXRYOTRWdnFQal9B?oc=5",
+          "date": "Fri, 18 Dec 2026 06:25:25 GMT",
+          "source_country": "MM",
+          "country": "MM",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MM",
+          "llm_subject": "Thailand and Myanmar strengthen cooperation against scams and river pollution - "
+        },
+        {
           "title": "Today's top news: Afghanistan, Myanmar, Libya, Mediation - DPPA",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDZweWg2MndGeU04eC15Q1otMmZxLVhMRHZuZS1JQUNMNGd6c2FycTd0anZQVGdtNWItY2NjQzIwM1lJRmNVaW51NUFoNFZ3WUd0ZXc4Z29PS0ZVNktGZ1FGVXNhSnUzTWFwZmNUc0VvSV91Tm9LVVY3d0RqeG1MWmtpcUMtZw?oc=5",
@@ -23055,21 +23055,6 @@ window.WTI_DATA = {
           "llm_subject": "Today's top news: Afghanistan, Myanmar, Libya, Mediation - DPPA"
         },
         {
-          "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan - OCHA",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTg1cG8wUDcwdE5aRElkWnUzeFpHbUR2LWxXT2FtWFpqOEN5dFhqQ0IzLVUzOXROeUlqS1dtQ3NsM3RRUER3dVdrbUIwN3BBdU1Ud1RwdnRobXc5a2pNM0c1Z1dOLWVjeGhvWEtvSzFzYVFRLWl1MW5PM0loMlhyeXpyZTdZdFhfaXI4TkVReVNxdTlUYnZuUkZsWDFZYTV3R2t4LTBhM1lFZ0xqWTJmQmlVYXMteTFqUHZQaQ?oc=5",
-          "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "source_country": "MM",
-          "country": "MM",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MM",
-          "llm_subject": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine"
-        },
-        {
           "title": "Live: Myanmar crisis in the spotlight - UN News",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4bl9WeFN5Q2dEaDJvNFY5RlJQWC1ja19BX19JVzNla2JiWHJuNjdTOWdCRVA5dTAySi03NWduUnUwLTEwZVBBN1J4dHRzRHBkYkRSUGZKSQ?oc=5",
@@ -23083,6 +23068,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MM",
           "llm_subject": "Live: Myanmar crisis in the spotlight - UN News"
+        },
+        {
+          "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan - OCHA",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTg1cG8wUDcwdE5aRElkWnUzeFpHbUR2LWxXT2FtWFpqOEN5dFhqQ0IzLVUzOXROeUlqS1dtQ3NsM3RRUER3dVdrbUIwN3BBdU1Ud1RwdnRobXc5a2pNM0c1Z1dOLWVjeGhvWEtvSzFzYVFRLWl1MW5PM0loMlhyeXpyZTdZdFhfaXI4TkVReVNxdTlUYnZuUkZsWDFZYTV3R2t4LTBhM1lFZ0xqWTJmQmlVYXMteTFqUHZQaQ?oc=5",
+          "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "source_country": "MM",
+          "country": "MM",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MM",
+          "llm_subject": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine"
         },
         {
           "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears - AP News",
@@ -24747,10 +24747,10 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "China says Japan’s security strategy overhaul violates defense-oriented policy - A News",
+          "title": "Did Trump just call Taiwan part of China? - CNN",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNazZMWmFUWW1Md0NfMV9WSVloSVVoZEpuQVJZekwtbnRlSHRROHpvaG0wYmNQOXN4Q2NQTUFHcTZTZkRkRHNadDV3OTZvaEFlOGhmYVBod1FxanBlcXhzMDlENEhpOHZ6VVB4V3ZzU2Q4OWs2WVh5NVQtTEViQVpHMjlFaTBtYm5JVG1WMmpCR2pkTUtsTlRSUDdMMUxBQjF3MkV4b3ZpTGIwQ3pVV0VUVTBOZzJ0azd2bGNr0gHAAUFVX3lxTE0tRm9GT1hRY1VpeWpjZ2dOMmtKUW9Xa0FWSTJkVU5GNXgtLU9OazUzUVhoRC0yQ2V4TEV3aGNObzFsdnVSYmpkVjVRQXRtMUh6LWpsZDE4RWZITmVNdDlDaVJNMGR0YktGaUlOcDM2X1lORkstSkVUc1k0azFYQ3YzcC1mbnRxQkEtcExTSS1JUkdHUzFWaW84ZkdkZm1BNExzcG5nRlBjem5GQ3JIVEtBT0JnR1NkMDlUTGxrcmczTQ?oc=5",
-          "date": "Fri, 18 Dec 2026 18:16:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
+          "date": "Sat, 19 Dec 2026 16:49:00 GMT",
           "source_country": "CN",
           "country": "CN",
           "category": "neutral",
@@ -24759,13 +24759,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CN",
-          "llm_subject": "China says Japan’s security strategy overhaul violates defense-oriented policy -"
+          "llm_subject": "Did Trump just call Taiwan part of China? - CNN"
         },
         {
-          "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
+          "title": "Trump to meet with Putin and Xi in China next week, US officials say - ABC News - Breaking News, Latest News and Videos",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5",
-          "date": "Thu, 17 Dec 2026 22:58:06 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+          "date": "Fri, 18 Dec 2026 17:54:46 GMT",
           "source_country": "CN",
           "country": "CN",
           "category": "neutral",
@@ -24774,13 +24774,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CN",
-          "llm_subject": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Fo"
+          "llm_subject": "Trump to meet with Putin and Xi in China next week, US officials say - ABC News "
         },
         {
-          "title": "Taiwan debates security vigilance after street filming row - South China Morning Post",
+          "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi - AP News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHNCeDJyNWtBVy1ndkhCSExrbG5YRlJzbldwdHRqZmwwZ0tzTzdxVnM3QldVZDRsMmpCTDRkalpsUEVZVk4yR0tVTG9JT19mSFBjSmRzYjFTdUJOR2FhdWtfRkVUdXJyWnM4RVQzOUlYREt4RzdkbU9BbkRGUWhjX3JLWVNNQS11REY5RWVCVWM2SUJ1M3RXSHV2bWpSMGdOcDd4QW40MmNVME5FRkVPMHRxUE5YamFxVHoyby1LQ3F3UUpidFVnNUh3dG5NaHBY0gHQAUFVX3lxTE9sSzlwRkxhTzJGWllkZmREUndVSm1FU3gtdkJlT1NKN2FlaTVSTGtVSW90OEJTaHZjZzBQR25STmdxVFkyblpsZTFEOWotUGVVZm9PdnZTYWdaRzJ4T3NpVjkxQi1RMUhqOGtLZ0I2SHZQUENackh4SDVfWWZ5a0pTTEZuZlV5SW5ONUdsVzJZVXFjUXBRU3JSQXNMQXVVa2pJYlR3TWdrdU1Bb1RLcWRtX2JVQ1F5Y3N0N2I2YTA2YnY0azJrUWVzMHBuMHVUU1U?oc=5",
-          "date": "Sat, 19 Dec 2026 04:00:11 GMT",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5",
+          "date": "Fri, 18 Dec 2026 17:17:00 GMT",
           "source_country": "CN",
           "country": "CN",
           "category": "neutral",
@@ -24789,163 +24789,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CN",
-          "llm_subject": "Taiwan debates security vigilance after street filming row - South China Morning"
+          "llm_subject": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner"
         },
         {
-          "title": "China pushes greener, smarter farming for food security - Modern Ghana",
+          "title": "Trump Warns China, Russia Against Involvement in Iran War - EnergyNow.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qM3RNcFNsalhROHh0dDhpSTA3eHVrY05pZllFdUdlb0RQNjMtR2ZybWNsY2hZVlEtV0lQVlMzVG1jYXFEUV9Zc1c0WHlQeFJWbUxvS2VlajhyVjM5dlBxedIBXEFVX3lxTE95VTZqMDhkZFRVZVJPakM3TFlDdGNpQW5va29JeUpIQmxmVmI5bzNPZTAya3JwTXQtd0RvMHB5NDc5UTRVMjdtVEtqMnNzbmxjVUxYamZTWHRGTjI5?oc=5",
-          "date": "Sat, 19 Dec 2026 11:20:00 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "China pushes greener, smarter farming for food security - Modern Ghana"
-        },
-        {
-          "title": "The Significance of China-Vietnam Counterterrorism Exercises - The Diplomat – Asia-Pacific Current Affairs Magazine",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcF93TzRNV1NJYlFDTlBDb2VwTERCQXN6aGoycmdKNUVpTzRzWHpvYUowOGVHY2laeXJzOWVBX1VqcGZhSU96NVJMbWxGay1Uc01HOUxYT19JVVFzc3c3SHRZaXBlSmFsWmpod3lPSkJKckI4Z0lqb3I5LUtQUWRyWE5UUXdKYmVJeFJlZkJjMy03NVVRNUpyZg?oc=5",
-          "date": "Fri, 18 Dec 2026 19:44:36 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "The Significance of China-Vietnam Counterterrorism Exercises - The Diplomat – As"
-        },
-        {
-          "title": "Why It’s So Hard to Spy on China - The Atlantic",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTZpRW56UnRnbDNqeE01bFdVRll1SVJNY2Z4LWxWbk9DSXZpS2hDRkNRd0NfWW45QWFHcUFzQVZ2ZzV3NEdqeUZHT3VfTWFoUV9RM3JZcHJYeW9kQ0ppWjdIa0NXR3dRMVJGMUlIcTJUNnFIODNFTFFVZmlWaEpZWkR6QjdXQzZFWjJZOVdzUTdnaW1ZeEE?oc=5",
-          "date": "Fri, 18 Dec 2026 14:11:16 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "Why It’s So Hard to Spy on China - The Atlantic"
-        },
-        {
-          "title": "China deplores Japanese government's revision of three key security documents - Global Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybHhqblVKZUx0bjdUVzJfUTQweV9HZWJQQWtRRGluWjBkc2NaMFNGZVFlMUZOMElYVlFURzV6NFFmb3k3T0xlT2tfcGRDOU95ZHRpU3J5Z08tNXZlMllfaGV3?oc=5",
-          "date": "Fri, 18 Dec 2026 15:34:00 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "China deplores Japanese government's revision of three key security documents - "
-        },
-        {
-          "title": "Top U.S. Banks Suspect China-Linked Hackers in AI Cyberattack Wave - The SOFX Report",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRmxuUGhYRDI3QmlUZ0VhYW9tMGNURmFTMGMtQ2xqQ0JKMDY2VHJQeENyeEYzNTZjbkc1dGFWUkdkVE1LcWlUOXVpYllINThFakRiamZZcFViOHY4dTlzV25BQmdjR0VaTDRXVG1wSndTRlJkWEZnNWZJYTdwYTZ5LW8teTMxMW1NaFBIdmpyNWY?oc=5",
-          "date": "Fri, 18 Dec 2026 21:51:59 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "Top U.S. Banks Suspect China-Linked Hackers in AI Cyberattack Wave - The SOFX Re"
-        },
-        {
-          "title": "China slams Japan's new security policy as threat to regional peace - Nikkei Asia",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUlVcmtDakNQa2tvaGlDTF9jSE9odXM4bnZ1ZVViZENCNXh2ZTZXNWRkR3J3YWVSOUpGSmRwNE42OVM0Q2duUkNPVlFBRld6RnpkelVHWkg3YzJxZzBsdUJqU1QwX1Q1WHFGbnBWRGRvT2pmX010Y2xnRFNsSTRCcDdXbWJQbDdPTGtGVjlFYmRwcHp3WDdjcVpTQk0wYVMxNjhUUjhaOHQwdHNKVWdWYnBZNFhaeVhUNzRfakpHejE2dw?oc=5",
-          "date": "Fri, 18 Dec 2026 18:49:00 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "China slams Japan's new security policy as threat to regional peace - Nikkei Asi"
-        },
-        {
-          "title": "Congress passes bill to ban Chinese vehicles in U.S., heads to Trump - CBS News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHBZbHJjbE94R1dhNHJKaE9aY2hNUXloME9wU0RVNENsRTdVSjVaQUhSZVFTWWY3cHYtR0FwNEhjZHVvMUpkWEMzeVNpUk81dldCeDB0VVpGR0RKWXJDZHpVeER2ZGgyUHRDd29xS2h0d0xoeWdJOHU1eUdtc3IzMjVkVV91c0dNZlhjSlhn?oc=5",
-          "date": "Thu, 17 Dec 2026 18:42:00 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "Congress passes bill to ban Chinese vehicles in U.S., heads to Trump - CBS News"
-        },
-        {
-          "title": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China - CFO Dive",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmJJOTN0WFF5em5zSVhVSVdNdkFFdl9lTlAtZU5hOFU3M3ExZVVhS19UWkpwY3R5LXIzOVQxU0RpY0R0dGxBNEllWTlXd2NoWnczYUM3VHl1WTBrcWhyb2prMlZZcUhzQ2ZlSnlLaW4yZnk5SThTQlh4eGdZQ1YxbXMwNDVseGw2ZnlMNjBPNi12R1NNVWIwUzBQR2pRTi13MzhLSWF5ZDRZdw?oc=5",
-          "date": "Thu, 17 Dec 2026 22:05:58 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China - CFO "
-        },
-        {
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHFnaU9CQ0pGeVhzS1kwVXczMWFuX0E4UHVYOWtsX0RrUnE0SFZtN2NXRkJ6NE5PVFZlQzluVnhUS2R5RDRtYUNCMFMySkVHNnpRNFhsc0tucjNtU2toMjhudlNnMXdKcEVFQklvZHJFbFpkN1pza2d4Qjl5U2o5YmVIYnNNYmRUZlpJUHJobGRSNWIzM2tRedIBngFBVV95cUxNdUpOVUlwZTB3LVF2LUY3Rk5iTDZvZWpZTkZIeWpocGJQQzZVbURUZDcxMHdnYW54NUlxb2lDU2JWOFVDWm0yemxlSkRBT21mWTdnMkpGR1g2WU9CVms5czVGYzlrc0U4Z21nX05Kd2VKeXJlX0lSVFE5NHJ2V2pXOUU5VTk4UjV4cjliSmx5My0tMmsxZmZhX25DYW1Gdw?oc=5",
-          "date": "Thu, 17 Dec 2026 16:08:22 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC"
-        },
-        {
-          "title": "China steps up food security push as strong El Nino threatens 2027 harvest - South China Morning Post",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGI1WEFBT0RsejljOW5KU19zUFVBemthYko5c3duUnVTanJfVDhwdUVOS2JDZVlpNlR5UllXLVlOel9RQnllcnBUaDA0VGE0aWpJUDJhcDQ5LVBNTVc0eER2ckRzZjBBTVFtd1g2WUw5MjY0S3hPbXJwQXJUUzI1aUc3VWxvWGw4OW1YZk42eHl3TGFvNk5kbjgtMEdPLURIVVFWUjZ3ME41czVvdk9vamY5ZFlLZkl5eV96M2RUekVlQkRtanfSAcYBQVVfeXFMUFhDSDd4WnFsV3FwaG1BS0lTU0ZlMzhicW5pQnBDcUxFTFZIRklLa1piLU9QTG1qY0x3eTdCaWRrVVNIN1h1aU9EOW9iUU1LV1kxeFk4b3lQY0lYeEhPVUM1MmxFOUZrRG5CNkJnOHljWjJCNmtMZWZacENLclVkcEMxZWN4M05sRllIQm15dGVBeVZ4d3o2b0xlZ0lUU3B4dFN0RVdLX1JYb2EzYTY4TmFtZEhrTVJxcm8tV0k2bUdpMGNPbXBR?oc=5",
-          "date": "Fri, 18 Dec 2026 12:00:12 GMT",
-          "source_country": "CN",
-          "country": "CN",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CN",
-          "llm_subject": "China steps up food security push as strong El Nino threatens 2027 harvest - Sou"
-        },
-        {
-          "title": "Watch Hugh Hewitt warns of massive national security failure over AI chips in China - Special Report With Bret Baier - FOX One",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObzVtb1NpTjAzSlJ3VUdhb2M5eG1vdmdXRVhZalpHLU16MDZGS3FkZGM5X01pTDJzSVdxWmdnSkpVMU5qNXM1Ny1fa0x3TFR0MzNObVk1d3BFNkJQNkxFY1NwVmcwelBlN1k3MzI2TWlnY1JEblRfaTA4WVFUVThRMC1feWRkdEhITUVGcjh1ZzRLYkR3Undrd2wtVUtDYXFWUVphQWlwdFFaeUhlcmQ3Q1FwN2ZzWUxKTm1rZ1dyRVhPRFZVdkZIdA?oc=5",
-          "date": "Sat, 19 Dec 2026 00:39:30 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVZwd3g5MVF5U0Myc2tTamFTOW1mNjBGdm5PZWdsaXc0Ym5IbktKYmlNUlo3WmJiOUVRYlJiYjJSSkFtWk1WTDFDd09MQjZjZEoxVWczelBjQ2NCMkE1NjFUck9pRXYzLWVfa0FrLTM4QmlGek1PNGNQZjZ6RlF0aEdUOC1PaDBGSDlJZ0RiYnM?oc=5",
+          "date": "Fri, 18 Dec 2026 22:14:52 GMT",
           "source_country": "CN",
           "country": "CN",
           "category": "military_conflict",
@@ -24954,13 +24804,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CN",
-          "llm_subject": "Watch Hugh Hewitt warns of massive national security failure over AI chips in Ch"
+          "llm_subject": "Trump Warns China, Russia Against Involvement in Iran War - EnergyNow.com"
         },
         {
-          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
+          "title": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for U.S. automakers - PBS",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
-          "date": "Fri, 18 Dec 2026 17:07:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0ZZMVVfSzZ1S2c2MHJtUWZpN3pSTDR4aEpQQjFEU2tpMGZXeUNBeTVWc3FzVzNvczA0Y19CN2drSXpfSnRqZ05xSE9xTk9ZV3E1WUJoRmt3WXRyeGFLT1JRcE9qTkpBa1VaSVJCdWZBUXZYajZUZHE2QUtTVy13bklYM3Btb3NzNEN5OUQwWkRQNGp4bnJjeENlblB5UkFxN01FRGdxN3FuQ2VlUVNQVmwtc3pVSl9VcEhSMjE4QjA0RThxQUE?oc=5",
+          "date": "Fri, 18 Dec 2026 14:40:13 GMT",
           "source_country": "CN",
           "country": "CN",
           "category": "neutral",
@@ -24969,7 +24819,157 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CN",
-          "llm_subject": "Japan announces record defence spending as it tells citizens to prepare for conf"
+          "llm_subject": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for U."
+        },
+        {
+          "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack - NBC News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckxXTDNkeFAyZHlkdmNpVzFjaUREaEtSSzdkdFBTLXA1YzkxZGg0NmZJVFRkYWJYNzQtOVh4SFVfZDg0V2EwWDdnTU5QLUk4QVNVUlNVbW1jMno0MW84OHRxSHFQa3B6VUhvMXJaRTlvRWN5OF8zVWw1bzFLQ19QWFZpWmRYTzZZNVk1Slg2T2toUk82QUVTQzFWTHIwNXBKWGF2OUIxcS1CVldUV3huTFNxWWZUWkdh?oc=5",
+          "date": "Sat, 19 Dec 2026 14:52:00 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in"
+        },
+        {
+          "title": "Why Are Dune: Part Three Screenings Being Canceled in China? - Around Prague",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFdEUlBtMTdOZVdnYzMxNzVuNVhfSXJuaDBRbm1lMHBueUExY2lucGJJZm5FS3JZVUIweHQ2SVVVM3lvZVBWaVNjR3g0UUowWE41bFNjM2R1OFBTZzYzZEx1ckpVRlE2UlpRZ1N0RzVMQ1A3cDN4Q013TDVueWZ2OW5wY1hUU29oTVdQX194S3BZX1ZnTlJtdg?oc=5",
+          "date": "Sat, 19 Dec 2026 14:46:17 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Why Are Dune: Part Three Screenings Being Canceled in China? - Around Prague"
+        },
+        {
+          "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn - Crude Oil Prices Today | OilPrice.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnhOUHlKQkN3NFBDSmlGWUowdHVUN1hmV3FFX2VvWDhieUtDOE80dnRURHJTX05nV0h0bThKRlZWWXhvRGdHNVhVRzNsa1pwMHlST0F2YXBITF91M09FOWxfd3lEM3hScE9BWjVTc3psN0d3MVNoeDJ4Z19FaHJNenk3WFNlTTZ0Z19WM09JajdPWGJnM25McF9oVW5fT2dSa0M3dDhabnc2bkRhTU5vZnRZVllUUnY3M21ZbnVRT0hhb3FNU1VxRTFzTkJVZ9IB0wFBVV95cUxOV0s3bWFoVkNBenRmZlcyeWFCd3QycjJrbFBLZjFQS0phT19pbDhoVGxuTktGS0FQT1lBTEpGaWlMTl9NQTFFZnhjWGgtVlBaR1hxd0NzRnRNaVVRY0ZPR3dlLWU4X0lCUXNNclN2VDlEaExubGdSZFVUQVEyeEFzOVVKeFUzeTVIYVJ4NURQQ3I2eFZpS1I3TUY2aEdjM2FlR1JoaEw1dzlObXZNbm9iT1R5M0k3WW40elFOdEpsbkZTTW1IUTFkbkdtRHJmUE1VenBZ?oc=5",
+          "date": "Fri, 18 Dec 2026 11:30:00 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn -"
+        },
+        {
+          "title": "Trump welcomes Xi to White House for state dinner - ABC News - Breaking News, Latest News and Videos",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTNrUzJTVEpkRndLRnFSRGxkNEFpdkFDWGdiU1hRUWk2endubGNXVUdsYVVKYzRYbzkzUjk0cHVYRDRTM1pSbEwtajl6TEdnd19JaGdFUmdmdGVGZ21LejhXOGMxT3BYX3FIb1NpeE13VUpLM0JMQWFPVDlfNUl5ZmNZMklRRXlNMnE5TS1FRnBoUGZvZzJDNNIBngFBVV95cUxNeDZHdFhHemNiZnp2Q3RkdFN0RzQ1aHk5ZmdERFlLZm53aUxYWUdwVHNnZm9ZdmZHOW5wS01BUWNNb2JrSEN3cEhVcnZXR1M0RWROMThMaXM1bGZvNjY5QUhfdU80RDFWZ1Nnc3pXNlZvajJWMG9DMmR2aWQ4RllRYThneWlSQUNJZTlTVVowUTNiejVOT2JUcjM4UUs5dw?oc=5",
+          "date": "Fri, 18 Dec 2026 15:03:53 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Trump welcomes Xi to White House for state dinner - ABC News - Breaking News, La"
+        },
+        {
+          "title": "China's surging flexible workforce raises youth job concerns - upi",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnNKaWotT2JtUHNQVW9qS1RWR2puNndPQnBrajgyQzJ0eEpQczRLUkdydEJCQWxrdnpDeWNlYkVrZWpkRU1CcnZJTHIwaTJoSGwyOURoekxkQU5qWVdpYjNSNzdWeURsOHdvc1FaQnZ0QnRiRWUwdXp2OVdJaU5DOHlVbHpwVVhzVjlwR01xVmxuejNtZE9UVzI1Z0xCUTdqT3RKLVg5cTlTdzR0cTg40gG0AUFVX3lxTFBSMC1IYzBtYllKenhhQjZQT0x1TXRTT2d6SkRlY0ltdWdLN1NTRFV4ZlIzcVhFQzRmejBXUUR5eEY0dDloRzEtQU13VlJSeGUzc1duSTM5T0ZDR0dET3Z1ZzJnaG9rdHZoSDR4YXBfUEJhVDNVWU5OZl9GN3k1NUtNV2dVbS1ib1FBbDlfcEhlNmZTbkdYdkVsNjJEVERyajVjVHNwUDZ3WHBndEFGT1Z0TzNpWQ?oc=5",
+          "date": "Fri, 18 Dec 2026 00:46:06 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "China's surging flexible workforce raises youth job concerns - upi"
+        },
+        {
+          "title": "Ban on Chinese cars makes US auto market envy of the world - West Hawaii Today",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnhpTHJfei1qOS1mSjRRaWZYckZRZVZRN1ZYUGNHT3FCTkVwSkY2S3dEdktmWjdsejJpZDFDck1MLUNPRlJsZU0tanFQMjFfSEVpNlpKbUhlTWxKdGM0LVhHN1JKWUpadEFpSnRLYmdWRVBVck9DV1VBcGF5OFRiNzExRHNRZUhvWHlURW9oRkFIZFJZMldJd1ZXM29yN1pyeGUyUnd4bVo1NnNpeHJtbE53bnhGd2VuWnFnag?oc=5",
+          "date": "Fri, 18 Dec 2026 10:05:00 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Ban on Chinese cars makes US auto market envy of the world - West Hawaii Today"
+        },
+        {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - BBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
+          "date": "Thu, 17 Dec 2026 23:22:33 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fie"
+        },
+        {
+          "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China - PBS",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnp4dlJrbURBNjA0LUtrdDgyaVdRRjRYdU10QTBFbzU1VGI4Q2NYVWxTQmd5WGt3X2xTVW05dFB1QWNlNEl3SHd3M0V3Ry01aDJuRjNtV3BmQVUyb1dlOGVQa1NibVFaVDJSZzJ2VTkyM0hsRl9pd3RBUFMxVlpQQ0lueXVOemNxNjBudFpMVUkyc0MxVEljNjY2UTdrZjdLYjdRbEJsTl92bDFNcVhPZQ?oc=5",
+          "date": "Thu, 17 Dec 2026 23:45:39 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China - "
+        },
+        {
+          "title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station - CBC",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdjNrTldVQVpmLVhlQWRWZU5iLUJLYnk0Y0FHaGNaZUpBZDFGNU5mNmZsSG9xVW95OGxveXpCd0s2TTRHSHJESVFQV0J2ZG5GeDlUblRlbWtURWpLTUVLRHgxaTdCZ2UwNlZtR3dEQy1ZOHh1NE5pMW5YaHdrdHc?oc=5",
+          "date": "Fri, 18 Dec 2026 18:47:56 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway sta"
+        },
+        {
+          "title": "Trump labels Taiwan-made chips as ‘made in China’ - Free Malaysia Today",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjBFTkw2U0hoSTFLbTcxWDRhTjFJOU92QU9tTVRHVlh2NVlhNUZ4SklZb2duLTViNVhjU1JWREVyRHJLVWkzRDVDU1dJNU9xTUZHbXR4X1BVU01WWjFLRlRqd2p3LW4tckVsUUFudnAzY0tBZlhIcUtuckEwY3ZTdXBGMWx3T0NaX1Nla2hhTURkZFh0SjdGOHJ3eUxyR0w1MTRCR25oRU94WE1rbVpZ?oc=5",
+          "date": "Fri, 18 Dec 2026 22:21:27 GMT",
+          "source_country": "CN",
+          "country": "CN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CN",
+          "llm_subject": "Trump labels Taiwan-made chips as ‘made in China’ - Free Malaysia Today"
         }
       ]
     },
@@ -28170,15 +28170,15 @@ window.WTI_DATA = {
     },
     "AR": {
       "name": "Argentina",
-      "index": 3.03,
-      "raw_score": 1.07,
+      "index": 2.08,
+      "raw_score": 0.53,
       "status": "STABLE",
       "events": [
         {
-          "title": "Argentina’s $20 Billion US Swap Line Won’t Fund Bond Buybacks - Bloomberg.com",
+          "title": "Argentina's senate approves tech tax incentives - Yahoo Finance UK",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUFlXb2FNNXlldTB3VlRxRmRfcExmUkY4SXpGZ1B6cVc4Y3llRFdqdlhmMW5hZXNvNkg0WUlsbDJWZ3NYTThEbXJ5QXRkRUZLRmFaYldXb1dMZGxIQTk3U1VyRW5wMlAtUDNYdTRDdWZRVEF3SWFFd19XNmhNeVFKSzJnblhGeEZjYVpFOTUxak1URHJJX1YyMGhDN3pqMmtKLTUxbHRMQ25iTXdsRy1hUA?oc=5",
-          "date": "Thu, 17 Dec 2026 18:01:20 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajhEWmt4ZXhjUXVzWWg3MXhqU0tQbExvQmpiSGhWT1JRamk4dlV6dUlNMDk2M19ZcS1vY3BBTEhwelJwdEN6T01mMGdaeVVlcUdPZnpzNG5uWmxxRlJTOXdraUt2bXdqTnJQY2F6UEhlSDQ4a2VvMVFQS1JPMkRPZExYa3R4WDdvNkdnYg?oc=5",
+          "date": "Fri, 18 Dec 2026 12:27:29 GMT",
           "source_country": "AR",
           "country": "AR",
           "category": "neutral",
@@ -28187,7 +28187,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AR",
-          "llm_subject": "Argentina’s $20 Billion US Swap Line Won’t Fund Bond Buybacks - Bloomberg.com"
+          "llm_subject": "Argentina's senate approves tech tax incentives - Yahoo Finance UK"
         },
         {
           "title": "Unemployment rate hits 8.3%, highest since 2021 - Buenos Aires Times",
@@ -28205,51 +28205,6 @@ window.WTI_DATA = {
           "llm_subject": "Unemployment rate hits 8.3%, highest since 2021 - Buenos Aires Times"
         },
         {
-          "title": "Argentina's senate approves tech tax incentives - Yahoo Finance UK",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajhEWmt4ZXhjUXVzWWg3MXhqU0tQbExvQmpiSGhWT1JRamk4dlV6dUlNMDk2M19ZcS1vY3BBTEhwelJwdEN6T01mMGdaeVVlcUdPZnpzNG5uWmxxRlJTOXdraUt2bXdqTnJQY2F6UEhlSDQ4a2VvMVFQS1JPMkRPZExYa3R4WDdvNkdnYg?oc=5",
-          "date": "Fri, 18 Dec 2026 12:27:29 GMT",
-          "source_country": "AR",
-          "country": "AR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AR",
-          "llm_subject": "Argentina's senate approves tech tax incentives - Yahoo Finance UK"
-        },
-        {
-          "title": "Argentina Enters Recession: How Javier Milei’s Austerity Drive Is Testing His Economic Reset - Outlook India",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOXZUby1SQjRFSzdFZUxyRkVWc2lpejFRN3llMFBWaEdXYjktelVXcG9TZWFJQ04xb05ORWhoRlpHc05PNXEzN01FVXFQRDBsVi1yTUFFWkt2Z0VzWDUxSlQ3QmlyVDVkbDVwaUVGZWxiTnI5Z01VNU9HcjBBdDBXMWpRN28yemI3RXhRSVlodUpqdHFmMW5CSEwxc3gyamU5OU1SOEdRSzdKZ0s2djNEdzA3QmVaTEo2ZEFjNlM1eURCUEnSAdABQVVfeXFMUFF4c1JqS1V3OHFfQlYzT2xUZFNaNkxHVHV6SFQ5V3FBd3paemFPeGp1RE1rYTFKQ3p6YkhOdzJxQWRFTGV0d09XTzM2cG5FTFkzcmQtaWFYUjM4VDU1RkpmOHhPOW1yTUd5TG0xLVhBSFExNnlMYmJvSVhNYnM5OWE1VjQ2WVZYSjd2dThoalhaaXlhZFNxaFlfS2JNYzZYcEN2NmxyRW5vVFpaOER0ZUFzN1BHU2RRcEptSDZ6aUNaMUJ1VnJEaGIwYThER0VWNQ?oc=5",
-          "date": "Thu, 17 Dec 2026 18:25:48 GMT",
-          "source_country": "AR",
-          "country": "AR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AR",
-          "llm_subject": "Argentina Enters Recession: How Javier Milei’s Austerity Drive Is Testing His Ec"
-        },
-        {
-          "title": "Argentina Moves to Add Sudan’s Muslim Brotherhood to Terrorism Registry - Modern Diplomacy",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXJCVmwwMklvdmVpOGlqd0Q2QlF0OTZIRExPVmV3Uzg3NzJEQUt2cGsxTm14N0dSb2NRbjRhRUl1N041SXp4UTQ4cGhnRmdmSDk5d25jSEh0YXhrRGtWM2FUb1Jqa25fdFRIUzlRcjUzWE1rQ21VbTBjQm9XNHhhS0JubXhvQmJ2bUdXZzU4SkhmaGFkSUNWR19raWpKSnFzdnBMUW12OXh6TjZiWHc?oc=5",
-          "date": "Fri, 18 Dec 2026 16:37:41 GMT",
-          "source_country": "AR",
-          "country": "AR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AR",
-          "llm_subject": "Argentina Moves to Add Sudan’s Muslim Brotherhood to Terrorism Registry - Modern"
-        },
-        {
           "title": "Argentina Blacklists Sudan’s Muslim Brotherhood as International Pressure Mounts - EU Today",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vYUF1VVRLSDVPVm1maUJ2NWhYTXpzd3Z2dGtYVjFZdVRSREpJX254blQ1dTJRdk9ZUFE0MlpCenUxdkJpY1ZySTMtc1JFRFQtTWVrc1haU2xfVWFmck5KTFNhQXhObUczaW9URXViVHJUdHBC?oc=5",
@@ -28265,10 +28220,10 @@ window.WTI_DATA = {
           "llm_subject": "Argentina Blacklists Sudan’s Muslim Brotherhood as International Pressure Mounts"
         },
         {
-          "title": "He was convicted in Russia for founding a controversial religious group. Now Argentina is investigating Konstantin Rudnev - CP24",
+          "title": "Was Maradona killed by negligent doctors? Argentina court set to rule - The Bangladesh Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNjB1TUY3TGE3UHBNdkp0Vkt2SEE4U0JiZ3pZYV9zaGViV3loSUtFTEppVVVFcUxUeDdsc1E5c1ZsZWRwUUNBZXBHRUF5RGExN3RJdUJnYld1QnhsRVVvbm55RjFfSEVjd19ySW9wVHBCalg3ZG1fVE90NHpHdVktb3MyVjYxa3JFUV9pTkV1QU9EYl9RZEYwYUFub2x5WW5xOEROb3VfR0N6T2R1NFkyM0xSbjZWQzMtTUNvVUlYS0Y1N2NGcEFmdm5HeTN6N0FIcTB3Q1gzbVNMUi1PM1E4TTFVaTAtc2Q2LWRuTjBBWF9SSXRabzlR?oc=5",
-          "date": "Fri, 18 Dec 2026 18:23:43 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93TWdvUGZhN014WllBN0E1VEJpbEtsWkF0ZHBGWS0tdU5BMGk0dExJVjBRZTBubGtsalBFT1Y3aHZFUjc4ODJqazNFQXM5aFNzaGFFSEVfRWJwTk1oaDlPeUs5dzc?oc=5",
+          "date": "Sat, 19 Dec 2026 14:32:12 GMT",
           "source_country": "AR",
           "country": "AR",
           "category": "neutral",
@@ -28277,28 +28232,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AR",
-          "llm_subject": "He was convicted in Russia for founding a controversial religious group. Now Arg"
+          "llm_subject": "Was Maradona killed by negligent doctors? Argentina court set to rule - The Bang"
         },
         {
-          "title": "Argentina advances sovereignty bill over disputed islands, but critics warn of political crackdown - Courthouse News",
+          "title": "The 2001 crisis: Two days that changed Argentina forever - Buenos Aires Herald",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZndXQ05ndjVVZ05OTENuMTY2dS1UQUpnX1E5OHNvQkdUeVpQSnlUMlphQjRac3ZyNXp2Q1pZbmxDVVdMTDYyb3dUTWhlUlhickJwZ25WNFpIYXd6d0xZUGd3X3BfMmRSLTRGcGdNTlYtaUZ5b1FCYWlYYXdDd1RiS1JwWThub05MelNkTEEwWUJidk1LR2h6dGZRVVZnME1DdEFlTHgyNFJFYnYtbjZmeHZzT0FfNmVvbUhNWmljWmZ6WFpNRHE5cQ?oc=5",
-          "date": "Fri, 18 Dec 2026 18:21:07 GMT",
-          "source_country": "AR",
-          "country": "AR",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AR",
-          "llm_subject": "Argentina advances sovereignty bill over disputed islands, but critics warn of p"
-        },
-        {
-          "title": "Argentinian MP rips up Union Jack during Falklands debate - The Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZU5xLTJfY2lSOE1Pam9GbEM4V0tkSGZvLU5jQTFZSUtpamUyRGlsMG12MEozQUdTWFpXellNX25DcGI1c05mekNCTFF6T3JBNjRiVjlWZEsxdko2Tk56NDJMblZ6Y2V6UlFWWS1fZUF3ck04N1JmcXJjLXM3V3ZsdVhoRHdRNi1FT0E4MFpJUXBwM2NNNFJCSDZJMG1fSFVMd2VnUlBfc1ZPeW9lT0E?oc=5",
-          "date": "Thu, 17 Dec 2026 16:40:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUdlRllyUFlWdk5FTnRlZWdGSWFiNjZ0cm11T1I4eUpKNzlTZUpMUTdoOEU1bXdsSFphNllFa3JyWkQybkZXTDcwdW1pcGxYUWs3TkpOSzhXandZRGo0amY0RF9DZG55M1dXX2ctZVJqVUJENGlTam5mSnR5djV4MGo5OWJZVGN4OW9oYmtXUTFnbWhoWnB4Uld3?oc=5",
+          "date": "Sat, 19 Dec 2026 13:56:11 GMT",
           "source_country": "AR",
           "country": "AR",
           "category": "neutral",
@@ -28307,22 +28247,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AR",
-          "llm_subject": "Argentinian MP rips up Union Jack during Falklands debate - The Times"
-        },
-        {
-          "title": "Argentina: Milei reignites dispute over Falkland Islands - DW.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkdNZDdzTGN5VHIyVjlYcWtqa3hSVWdzNTlETkVOZDBDMlBia2VyWlNMc0RDNnY2UDhKa2lnb3VKdmxXVWpiZW56c2ZrZE82QlRuWmQ1NV9LSzM2aWNEbWlEY2xKUEp2UTF6eWx1bEU4cTJ2ZDE4am16d2N5TGdzaVVud0s3Y2ZwaGNMbEtHd013Z9IBkgFBVV95cUxOSjNxQ3ZlR3dyaVdmUWxIOFU3MEtVenBJM25IV0JUODk3ZHZLQU1VUDllNXdPb3JBOEZLY1Q0Z295dUJxaDA4RnE3SE1WVzVYc1M2eVBMbHdNLTJyUkhaSVA5V1FNTzJ3bmRRM1ZkWFpQQzV0QjgzTFp6ZG5iQm1SdHVieFFwUjlRVGpXbnZ3UFA5UQ?oc=5",
-          "date": "Sat, 19 Dec 2026 00:07:54 GMT",
-          "source_country": "AR",
-          "country": "AR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AR",
-          "llm_subject": "Argentina: Milei reignites dispute over Falkland Islands - DW.com"
+          "llm_subject": "The 2001 crisis: Two days that changed Argentina forever - Buenos Aires Herald"
         },
         {
           "title": "Argentina advances sovereignty bill over disputed islands, but critics warn of political crackdown - Courthouse News",
@@ -28340,6 +28265,36 @@ window.WTI_DATA = {
           "llm_subject": "Argentina advances sovereignty bill over disputed islands, but critics warn of p"
         },
         {
+          "title": "Argentina: Milei reignites dispute over Falkland Islands - DW.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkdNZDdzTGN5VHIyVjlYcWtqa3hSVWdzNTlETkVOZDBDMlBia2VyWlNMc0RDNnY2UDhKa2lnb3VKdmxXVWpiZW56c2ZrZE82QlRuWmQ1NV9LSzM2aWNEbWlEY2xKUEp2UTF6eWx1bEU4cTJ2ZDE4am16d2N5TGdzaVVud0s3Y2ZwaGNMbEtHd013Z9IBkgFBVV95cUxOSjNxQ3ZlR3dyaVdmUWxIOFU3MEtVenBJM25IV0JUODk3ZHZLQU1VUDllNXdPb3JBOEZLY1Q0Z295dUJxaDA4RnE3SE1WVzVYc1M2eVBMbHdNLTJyUkhaSVA5V1FNTzJ3bmRRM1ZkWFpQQzV0QjgzTFp6ZG5iQm1SdHVieFFwUjlRVGpXbnZ3UFA5UQ?oc=5",
+          "date": "Sat, 19 Dec 2026 00:07:54 GMT",
+          "source_country": "AR",
+          "country": "AR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AR",
+          "llm_subject": "Argentina: Milei reignites dispute over Falkland Islands - DW.com"
+        },
+        {
+          "title": "From Washington to Buenos Aires: The Expanding Terrorist Designation of Sudan’s Muslim Brotherhood - EU Reporter",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUFFUWpsYTR3d2Y2cTQyQTFrdFFUczlydzhJd09kVTF1S2dvQndfaUhud3Y2bld1c0lQMmpYNWljakViemJsSy1PRVpNZTRhZ05kUWNPQU5FbHh5NHctR2dNWHA3TGk1S3pRMDhHb05EYjNkaTk5U2U1alROSk9CTjFWczlrcXZoeEtYR3JXV0lkU3lwS1o3R3dOOUJOZ2FscmZqem1TcWpNOElUeTJuOUNMd0tseHJVdm8yV1c1cjYxYVlRblYxdVZiXzVlZkU0QnFlYVBxX1kzT3hfemVGLVVuZDI?oc=5",
+          "date": "Sat, 19 Dec 2026 16:19:26 GMT",
+          "source_country": "AR",
+          "country": "AR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AR",
+          "llm_subject": "From Washington to Buenos Aires: The Expanding Terrorist Designation of Sudan’s "
+        },
+        {
           "title": "Argentina's Senate approves amended Super RIGI incentive regime for investments over US$1bn - BNamericas",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3I3T21OblVhNHRoLWVoc2I0c29hMUpmcFg0Q245cE1vZ3dBZTFfY2xQdTc0Y0VEek56Wll5MmZoLXVYeGk5V1lrWFBYTGZ3T0FVYlgwTmRQM0JlY2FaSlBlSkVHTHFuX1h5YnFkUl9PSmZDTGV0NnlkRFpuOTN6a1dIenY5TW9zWkhfSEFTbHBOVHR4ZjRxdmlORWJCWG9OWHJzVWdmMXcxMVZOT3VVaGNUendacDY0bGtQd2drUW9idw?oc=5",
@@ -28353,21 +28308,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AR",
           "llm_subject": "Argentina's Senate approves amended Super RIGI incentive regime for investments "
-        },
-        {
-          "title": "Argentina tries to take a seat at the world table - Buenos Aires Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1A2ZTdTeE8tWXBLLWhqaXV2TDI4c3diLXVjakxySmdTRXlHZzJjSlQxZlNtMkx2bGlSY2N0S01ndExxVEtJNDJTdG41cGhuZWUyNGVhQlp2djFYLXMtdFFDV2dORjVyVjNzdDU5MVBiNFJQSHB3M1JNRXFXMjNjN2dmMzd5R3JsY1ZGWXFGaVgwQnpYV05xcDlob3Rpcjd2aXl1TjNKb9IBrAFBVV95cUxQdUUwZ1YzTGZZMXVRc0xHb1M1MERtWi0zQmxaLXo4OEdKbS1RdlVVcmhlV21nQl8yanhoRFlMVE9RSGw5d25BbHBNTTVEWVZYakVQNVJQd3FRX21RTXhwVkkxcldJbEdjN2tLNFZqakdvVC14MWJSZ0RvNFM5b1AyU2hZR09ncHNJOGYta0tCMlJVRUZLN1ZfbU1vTmo2elRhMGxSX1FhdUFDMl9T?oc=5",
-          "date": "Sat, 19 Dec 2026 03:07:00 GMT",
-          "source_country": "AR",
-          "country": "AR",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AR",
-          "llm_subject": "Argentina tries to take a seat at the world table - Buenos Aires Times"
         },
         {
           "title": "US renews $20 billion swap line with Argentina through 2027 election - MercoPress",
@@ -28385,6 +28325,21 @@ window.WTI_DATA = {
           "llm_subject": "US renews $20 billion swap line with Argentina through 2027 election - MercoPres"
         },
         {
+          "title": "Argentina tries to take a seat at the world table - Buenos Aires Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1A2ZTdTeE8tWXBLLWhqaXV2TDI4c3diLXVjakxySmdTRXlHZzJjSlQxZlNtMkx2bGlSY2N0S01ndExxVEtJNDJTdG41cGhuZWUyNGVhQlp2djFYLXMtdFFDV2dORjVyVjNzdDU5MVBiNFJQSHB3M1JNRXFXMjNjN2dmMzd5R3JsY1ZGWXFGaVgwQnpYV05xcDlob3Rpcjd2aXl1TjNKb9IBrAFBVV95cUxQdUUwZ1YzTGZZMXVRc0xHb1M1MERtWi0zQmxaLXo4OEdKbS1RdlVVcmhlV21nQl8yanhoRFlMVE9RSGw5d25BbHBNTTVEWVZYakVQNVJQd3FRX21RTXhwVkkxcldJbEdjN2tLNFZqakdvVC14MWJSZ0RvNFM5b1AyU2hZR09ncHNJOGYta0tCMlJVRUZLN1ZfbU1vTmo2elRhMGxSX1FhdUFDMl9T?oc=5",
+          "date": "Sat, 19 Dec 2026 03:07:00 GMT",
+          "source_country": "AR",
+          "country": "AR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AR",
+          "llm_subject": "Argentina tries to take a seat at the world table - Buenos Aires Times"
+        },
+        {
           "title": "Argentina's senate approves tech tax incentives - KMVU FOX 26 Medford",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQTFtbXVaNG5qdlVyQ0FUUHd0M3QzVWh2MjlkTUlYaGowc3FuSEhGdERBWDJNcl8xRXViZkZXQXdzS0YzeEQ3ekduUlBqcklUQ01YWHlJZ2pNZzFYVUFQNFg0dXgxMzV3LUtlcmU3RWpOSlBJbTZvYkN2eS0zLUZtSlU1TkJaZDhCWTk1REJ3SDE5V3FtcWpFVDFZTFg2YXVNMEVaUlh0RlQtdXk0V0RMbElNWWNFNE5SWHhLNFRDdWpHd1hLeVFkQ2dDblJTRnJNdlprQm1B?oc=5",
@@ -28398,6 +28353,51 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AR",
           "llm_subject": "Argentina's senate approves tech tax incentives - KMVU FOX 26 Medford"
+        },
+        {
+          "title": "Argentina will hold its first presidential election without nationwide PASO primaries since 2007 - Latin Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDlFRlJHTHNqVFVER252NjdPSWtGdDJHN0hZbVpQeklYQVo2Nk0tZVJLMnZIS0wwRmRQS2c4cTdPS2JXbjEyUk51b1BlZTJZbDliT2ctMlU2SXVRN0dfQ0dpekl3VGZrYmVWVUpTVFNXS3pXano5cmhYM19sZHdlQkJXNFVWV2Nq?oc=5",
+          "date": "Fri, 18 Dec 2026 14:41:25 GMT",
+          "source_country": "AR",
+          "country": "AR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AR",
+          "llm_subject": "Argentina will hold its first presidential election without nationwide PASO prim"
+        },
+        {
+          "title": "Argentine expert praises Vietnam’s rising international standing - Vietnam+ (VietnamPlus)",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalhTai1rb2MyTVFCT09aOEVZUU9jem11blRRWlo0ckNxMmhydjh2V181dENqNVZuZ2ZONzFwcDVDSlVOdEdlVUdqZ2N0SUFOREpiYmZZcVAtbHdQc2lqNENoR0VOdUdwUU55ejVacTNzR25iVTdnRktHUFlES1FqbTlMZkJhRWMzbjJqRVl6ZTVxWk9LY25rSzdzZXdrSWR1MXNpVHRQSQ?oc=5",
+          "date": "Sat, 19 Dec 2026 17:08:00 GMT",
+          "source_country": "AR",
+          "country": "AR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AR",
+          "llm_subject": "Argentine expert praises Vietnam’s rising international standing - Vietnam+ (Vie"
+        },
+        {
+          "title": "From Venezuela to Cuba: How US ties with South American nations evolved under Donald Trump | Hindustan Times - Hindustan Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR3MwVURYa2JQR1pUNW1KYjFqWC0xMjFJeDVLOXlRQW0xNmZfRVFqeVY3VUJSOWt2eEx6TzhBWWVuVmxFUW11TC1kdDVFQ0JrdlM4VUVNbkk3M2V3VnJ1WWNlUTVZUl9ic3lGblZydkhaelpFTDJSNTlTaUVtZ3dCVE9Bek9LemdXdXdlcXlXTi1TVWJ1NE9TY3h6R0p3UXU5bHpIeEg2Y1EzRjJVQkltVGJERnkzWk1FaFA5M2lQVk5yNldiRHptYzczR1FFX3JuVF91XzhpVTAyZGFUak9FRWtWZnV4clZiMktJMkVkcUJJd9IB9wFBVV95cUxPMVRFbVBZVm1YemRNZklZVzBtYV9VaWVXOFZUaVg5clIzbEZSZXRPUk9rOWVyd2QycHR2RS1pNUNBbkNkY1dPdVQxME8wbGhJcmVOR2hBVVAyRzA5aXllUkZZeHNhdTBiWURHWFFubEtQTmRwZUJGcmRkQTI2d0JKcmMzMzJUc2dBS1RlYUFURUNGN2dNR2ptMkY1RklnVWdYS29DTm1paks2dGItSHFZRldJdzhWdFBaX1M1RVEzRVQwTFpnelJYeVdZN2VoRVY1elE2MTNzMEZyaFE1bEQ2U0RUVmNZZ2t0VDNfdExiaXBaV2hSRnA4?oc=5",
+          "date": "Sat, 19 Dec 2026 20:26:07 GMT",
+          "source_country": "AR",
+          "country": "AR",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AR",
+          "llm_subject": "From Venezuela to Cuba: How US ties with South American nations evolved under Do"
         }
       ]
     },
@@ -28644,10 +28644,85 @@ window.WTI_DATA = {
     },
     "CO": {
       "name": "Colombia",
-      "index": 1.0,
-      "raw_score": 0.0,
+      "index": 2.81,
+      "raw_score": 0.93,
       "status": "STABLE",
       "events": [
+        {
+          "title": "NATO ramps up security collaboration with Colombia amid uncrewed aircraft threats - The Brussels Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYndvSVFsTVlxVUcxTGEzTTFfcldsejU3eUhMbVBCaTZ2SW5BaWY0eUZsY3RROFFmWl9FZXVGNC1Dckt3Zmp2YllHQVhkd3VodTdQTzhBanpKaUYwMzk2TlpIa0d5WG5iclE0bDJwUlcxcFZsdTZBY1diOHpjZHhLV0NDclpzN05tXzgxeUdkUlpzcnZFbGM4ZVp3a0dJU2FDb3hJMEhSN1E4dS1XMzdBM2hNSENKZURiT1hV?oc=5",
+          "date": "Fri, 18 Dec 2026 21:56:15 GMT",
+          "source_country": "CO",
+          "country": "CO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CO",
+          "llm_subject": "NATO ramps up security collaboration with Colombia amid uncrewed aircraft threat"
+        },
+        {
+          "title": "69 injured in Colombia drone attack as promised anti-drone defenses remain mostly on paper - Latin Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTk9OWU1nS3BIeHhxZ1ZnMlFiUW9RT2w1RzE1N29PcExZNG1TZGJOVUJhM25xSWVFc3kzSkhnV2lLQ3dwOGNEUjZFNUxCMEk2R3hSRWdxSzhneEIxbFAxMktEVGZVeGloXzRmQllocTBlTXJWWlhFbG9nbGt4SHk5ZUN6YkR3T0k?oc=5",
+          "date": "Sat, 19 Dec 2026 04:09:37 GMT",
+          "source_country": "CO",
+          "country": "CO",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CO",
+          "llm_subject": "69 injured in Colombia drone attack as promised anti-drone defenses remain mostl"
+        },
+        {
+          "title": "Attack Near Presidential Palace Leaves One Dead, Four Injured - ColombiaOne.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rRXd6TWZic28tSGtpbmI1VEFleHk0RUtvNkR6bTJaMzRCekRmRDlwajdSWi1aTmhIYTRNdzhJNGxzOEgwc3pZcVd2SlN2WmF4UkU3TlVDbk45aWJwRWF2WFJMaWp0ZWdEcWd2YUVQVTQxbTdMcFE?oc=5",
+          "date": "Fri, 18 Dec 2026 13:12:45 GMT",
+          "source_country": "CO",
+          "country": "CO",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CO",
+          "llm_subject": "Attack Near Presidential Palace Leaves One Dead, Four Injured - ColombiaOne.com"
+        },
+        {
+          "title": "Is Colombia Outsourcing Its Justice to the United States? - ColombiaOne.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHF2azdSZHNyRHlFWUdrallfNUp1WDZuSENEd1Z5cVFRVWdRdE1KTmNyLTRMSmlNRzRKZnU5V3FYMkNxREtLdnBjdnVlQ1NUbUVNcW1vNTMwdWNycFlsSkxmNUUxUXdyYzlzS2RCTGNpcXVJbDNxUDFjUXJ5UTJsNA?oc=5",
+          "date": "Fri, 18 Dec 2026 20:31:21 GMT",
+          "source_country": "CO",
+          "country": "CO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CO",
+          "llm_subject": "Is Colombia Outsourcing Its Justice to the United States? - ColombiaOne.com"
+        },
+        {
+          "title": "Colombia's Congress passes watered-down tax reform bill - Reuters",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2JNSFY4Y0xqZGdvejNBVzJ3VVhQd1B3MVVjRkJFYzNIMENFSThjaXpPVEFMOFFVQkk4QVRNUHV3VG5uYlhvRUZJaHdha3dEVkgxeFBpWER5N21nV0phcnZ5Sm1WZlptU0lOOHRTN0pvTnlVc3RpdnprUU9vd005anJKTzh5dnRoSUVVUEV5aVpoaFlJdE9yU2wtemhqTGRPX3JBTWQ2RWw?oc=5",
+          "date": "Sat, 19 Dec 2026 15:02:22 GMT",
+          "source_country": "CO",
+          "country": "CO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CO",
+          "llm_subject": "Colombia's Congress passes watered-down tax reform bill - Reuters"
+        },
         {
           "title": "U.S. and Colombia Announce Reciprocal Trade Agreement - The Presidential Prayer Team",
           "translated_title": null,
@@ -28694,6 +28769,21 @@ window.WTI_DATA = {
           "llm_subject": "Colombia Pays the Highest Pensions in the Region, but Few Receive Them - Colombi"
         },
         {
+          "title": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide - Bloomberg.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTkNTZTlhb1p4UnVQQ2lvRjljQVJDZ19KU1g2cXc2QXRvYkp2RFBZNk11SzlPazJtdm5zcE0xdkZ2SVBNYTV6dmJGMGpYVWdmdUxGMUp0TUZDNkpaSzNtaEtxSGFYTnEzOXdkREpqY3gzY3JKcnRjRjFDZ2ZoTEN5bG16VklMbTdWdXI1T0NZaUg2dzB0UjU3R1h0ZEpBNFV0U1pMNjRqYnZZZHZvOElfMFMtMA?oc=5",
+          "date": "Fri, 18 Dec 2026 10:00:00 GMT",
+          "source_country": "CO",
+          "country": "CO",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CO",
+          "llm_subject": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide - Bloomberg.com"
+        },
+        {
           "title": "Colombia’s central bank raises key rate to 12.5% - IntelliNews",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnpDbEdYRVl2VG9aeWJhQVRFLTJDNkI1RGFzUlpGQ3FkTS1NVUJJVnZnWVRTS01RZmN5NWx5SVlpTk1HM2VFTWpRZkcxa0VkeGZuM2YzU3V4eW1hdjNWcGM4ejNsWGpLZndHSWlPRDBCWHdxWWY3OWhGa3lWX2VKOA?oc=5",
@@ -28707,96 +28797,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CO",
           "llm_subject": "Colombia’s central bank raises key rate to 12.5% - IntelliNews"
-        },
-        {
-          "title": "US and Colombia Substantially Conclude Trade Agreement Negotiations: how 14 outlets framed it - NewsCord",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY3B5YkhKUDFwQ3pFazRsMjc5NGRqbVpHbDdTOVQtX2xZaUszQ01GanRYYzhrUUFYVlNNc2NjVDR3M0ZJQ2Z4c0VYX2t1TDFYeUtkVDRlUHV5VGE4bFMtMk9fTUpJZ3JNWk92Sm5CNUZqTEpOcFJhREtSR1BiRVg3eFZIandIU0JRTlZrcDdSdFBJcWQxSjVVbktsWEZPQi1nWWs5bjJZOTVmeUtBQWZMaWx4U3N0LUwwWHl3RW82YWpYWkQzeHU3MjJSeHVXeWdfVWFiNkRtaC0?oc=5",
-          "date": "Thu, 17 Dec 2026 14:26:27 GMT",
-          "source_country": "CO",
-          "country": "CO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CO",
-          "llm_subject": "US and Colombia Substantially Conclude Trade Agreement Negotiations: how 14 outl"
-        },
-        {
-          "title": "Colombia and the United States Conclude Trade Talks That Would Lift a 12.5% Surcharge on Flowers, Apparel and Emeralds - Finance Colombia",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMmFaZ0hxMm1Ma3ZoSFdfeThhcHRzcGFHS09uT1NTWHo2MHF0VkxZc1ZkaVBOQ2dRT2FndWJFc0RoYkp3MHNlQ2VXdW5CN3NnYTVEaExTXzJwa1d1aHNtdmJEVi1FMVQ1TFBDTnRKd0FKamdaWlVfV3l0SUhJS2h4dmJDLWZoRjFHQjdCZVM3UmlsZ0R5YnVoMXAtQ0hFWFhFTUltZmgtczJDY2h2Z2hVaER4dDF4VWFCaEg3blVwcm9qM2hOWEFUckRlY2NHRHgyT25tSGhhR3p0TVltcjh0bTFfcw?oc=5",
-          "date": "Fri, 18 Dec 2026 20:07:30 GMT",
-          "source_country": "CO",
-          "country": "CO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CO",
-          "llm_subject": "Colombia and the United States Conclude Trade Talks That Would Lift a 12.5% Surc"
-        },
-        {
-          "title": "Colombia notes - December 2026 - Latin America Risk Report",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50ZkRDMUFIVzJDM1EyTzFxMWVERHJtUndVRFFXUXJhQlJOdDdJOEdtVjdjZHFBcmJvRXZyeUc0SVEydDFkQ2I0R0hGRHAxRDBNM004cHBEd0JBWC1venkzNjRLazhjdw?oc=5",
-          "date": "Thu, 17 Dec 2026 15:33:19 GMT",
-          "source_country": "CO",
-          "country": "CO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CO",
-          "llm_subject": "Colombia notes - December 2026 - Latin America Risk Report"
-        },
-        {
-          "title": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide - Bloomberg",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTkNTZTlhb1p4UnVQQ2lvRjljQVJDZ19KU1g2cXc2QXRvYkp2RFBZNk11SzlPazJtdm5zcE0xdkZ2SVBNYTV6dmJGMGpYVWdmdUxGMUp0TUZDNkpaSzNtaEtxSGFYTnEzOXdkREpqY3gzY3JKcnRjRjFDZ2ZoTEN5bG16VklMbTdWdXI1T0NZaUg2dzB0UjU3R1h0ZEpBNFV0U1pMNjRqYnZZZHZvOElfMFMtMA?oc=5",
-          "date": "Fri, 18 Dec 2026 10:00:00 GMT",
-          "source_country": "CO",
-          "country": "CO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CO",
-          "llm_subject": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide - Bloomberg"
-        },
-        {
-          "title": "Colombia’s Central Bank Raises Interest Rate to 12.5% as Inflation Rises - ColombiaOne.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjZoNkRwVloxT25ndGpZUVdkNzM2ZEJRYllBakQ0MFF1Q0lFZEsxbmtMelJDbTF4MWN3eUMxRVFxUmJ0dnV2TGE4VWJqcDJlX2QxZ1lNcm9HZWw3OGxBMnpRN0xfdVNYN2lQdnBESWw5c2VxelpDSWdUbnJFWTFPLWswY1JDNUdnVm9lMzVNdEJtYXg3TnpnY0p0b1h4QXhEM3FRSFdTQkhzQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 19:52:57 GMT",
-          "source_country": "CO",
-          "country": "CO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CO",
-          "llm_subject": "Colombia’s Central Bank Raises Interest Rate to 12.5% as Inflation Rises - Colom"
-        },
-        {
-          "title": "Colombia’s Tax Reform Explained: What Could Change for Colombians Abroad? - ColombiaOne.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3drblF2ZWp0YjBrekdxOGNZeXlwbENQUUZSaXdVVENvX1BCTzhZQklHZ0xUdTRoX05IUmVlZ2M0cDBoX2JXaTBtZ3g1M2Zic3VaalRHVlBfRFJhSVdFMG5KUzdjTExTZkdzS0VtZENpUlViS1ZLcXp0TXZIR0NtQ0RiMFJWZGJlMjlj?oc=5",
-          "date": "Thu, 17 Dec 2026 16:15:17 GMT",
-          "source_country": "CO",
-          "country": "CO",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CO",
-          "llm_subject": "Colombia’s Tax Reform Explained: What Could Change for Colombians Abroad? - Colo"
         },
         {
           "title": "Moody’s Puts Colombia on Negative Outlook, Threatening Its Investment Grade - ColombiaOne.com",
@@ -28814,10 +28814,10 @@ window.WTI_DATA = {
           "llm_subject": "Moody’s Puts Colombia on Negative Outlook, Threatening Its Investment Grade - Co"
         },
         {
-          "title": "Air Canada Expands Direct Flights From Toronto and Montreal to Cartagena, Colombia - ColombiaOne.com",
+          "title": "Colombia’s Central Bank Raises Interest Rate to 12.5% as Inflation Rises - ColombiaOne.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2ZGVDI5bTJ4Mk5TdVM3WmJxdkhCVHp1b2pJbmNJQWdRMW1BN3NoYTQ2VzRrSElFbm5xU0h2Vk55d3Y3WDFncGExSGt5TTFBd1haQ1RuR2lGY1V4SFR3eEVneDFZMmhtRWRIZ0xsMlU1REJMbENNNzlxU2hmd1BMcjBtMm9wb3U2dTk5dXhUYWdGaTJ4NHNMYXp5QzFjMW1EamR5Z19BQnNhNG5RaVRDOVhLYmhvTC1D?oc=5",
-          "date": "Sat, 19 Dec 2026 02:59:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjZoNkRwVloxT25ndGpZUVdkNzM2ZEJRYllBakQ0MFF1Q0lFZEsxbmtMelJDbTF4MWN3eUMxRVFxUmJ0dnV2TGE4VWJqcDJlX2QxZ1lNcm9HZWw3OGxBMnpRN0xfdVNYN2lQdnBESWw5c2VxelpDSWdUbnJFWTFPLWswY1JDNUdnVm9lMzVNdEJtYXg3TnpnY0p0b1h4QXhEM3FRSFdTQkhzQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 19:52:57 GMT",
           "source_country": "CO",
           "country": "CO",
           "category": "neutral",
@@ -28826,13 +28826,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CO",
-          "llm_subject": "Air Canada Expands Direct Flights From Toronto and Montreal to Cartagena, Colomb"
+          "llm_subject": "Colombia’s Central Bank Raises Interest Rate to 12.5% as Inflation Rises - Colom"
         },
         {
-          "title": "Colombia Says US Trade Agreement Will Be Extended to El Salvador - ColombiaOne.com",
+          "title": "Colombia and the United States Conclude Trade Talks That Would Lift a 12.5% Surcharge on Flowers, Apparel and Emeralds - Finance Colombia",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1Z3bkp5WUo1cEdxWVJLNmRwRjg4cWQtZTd5QnF3b0hCWHpValYxV2lzMExCMk1lQWlJUnY4Q0hLTmFvd0RpWVBnd244bDZrVDB1M1AzMDdFMVB2emlqblRuVFBYQ2stc1diUzNHaFprclJuTndyWjVPdC1zZjV0RG9DZDU0YlRCZE5Ccg?oc=5",
-          "date": "Thu, 17 Dec 2026 18:22:43 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMmFaZ0hxMm1Ma3ZoSFdfeThhcHRzcGFHS09uT1NTWHo2MHF0VkxZc1ZkaVBOQ2dRT2FndWJFc0RoYkp3MHNlQ2VXdW5CN3NnYTVEaExTXzJwa1d1aHNtdmJEVi1FMVQ1TFBDTnRKd0FKamdaWlVfV3l0SUhJS2h4dmJDLWZoRjFHQjdCZVM3UmlsZ0R5YnVoMXAtQ0hFWFhFTUltZmgtczJDY2h2Z2hVaER4dDF4VWFCaEg3blVwcm9qM2hOWEFUckRlY2NHRHgyT25tSGhhR3p0TVltcjh0bTFfcw?oc=5",
+          "date": "Fri, 18 Dec 2026 20:07:30 GMT",
           "source_country": "CO",
           "country": "CO",
           "category": "neutral",
@@ -28841,7 +28841,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CO",
-          "llm_subject": "Colombia Says US Trade Agreement Will Be Extended to El Salvador - ColombiaOne.c"
+          "llm_subject": "Colombia and the United States Conclude Trade Talks That Would Lift a 12.5% Surc"
         },
         {
           "title": "Colombia central bank seen torn between rate hold or hike at final meeting of year: Reuters poll By Reuters - Investing.com",
@@ -29487,15 +29487,15 @@ window.WTI_DATA = {
     },
     "IL": {
       "name": "Israel",
-      "index": 1.95,
-      "raw_score": 0.47,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
         {
-          "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel - BBC",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
-          "date": "Thu, 17 Dec 2026 17:51:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVml4ZW1mYXpKQjlzbDdsSVB5Y1loOUY2VjdZXy0zS3ZsbG5XZWh5UFJkN3h6ZWVGU2hQMWpzU0NRc2c2SmNONDZoSUJHS25CNHE2VTliUFg5SGc?oc=5",
+          "date": "Sat, 19 Dec 2026 19:12:38 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29504,13 +29504,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its"
+          "llm_subject": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel - BBC"
         },
         {
-          "title": "Trump officials approve $6B arms sale to Israel over Democratic objections - The Washington Post",
+          "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets - CNN",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5",
-          "date": "Sat, 19 Dec 2026 14:02:50 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1SbXdHTmZFVXUyeG13TlR4MFlUZ3MzZUJJam0xTVA5eW01QXlDTjNiZk1DUGpubm9SQS1MS1Y5eHl6a1ZzcTNiOXJQWGVRdkI1TUZ0dllhRUdGZUZLNy1VSC1aWTRjWFQySWRyaE5TOEVDTXZnQkE3NV96TXRMb3lxLU5tc3piS2FHMjNQUTY?oc=5",
+          "date": "Sat, 19 Dec 2026 20:07:14 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29519,13 +29519,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Trump officials approve $6B arms sale to Israel over Democratic objections - The"
+          "llm_subject": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to"
         },
         {
           "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel - The New York Times",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kSERGaXFCbTVGUnp4X1FHVExLVXhkdllIbUY4aFdySlQzZGttVmJsUVdSZl9paUZ1bFFON1Y3MzZnZUJkNnRiYmNwajNpU0hsNXhMZHJDZk5sOE05UXlZSUI1MVFsM3NaU0ZOQlVhb0FKTnR3UFVuY1RQZS1XYTQ?oc=5",
-          "date": "Sat, 19 Dec 2026 00:58:50 GMT",
+          "date": "Sat, 19 Dec 2026 01:00:51 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29535,6 +29535,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
           "llm_subject": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to I"
+        },
+        {
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office - PBS",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnJYWTl5UUhDczVUYlE1TmxaRmUxaF94czFwM0RPRGNvZkxtNDdSZWw2SWI1XzQ0c1NiMm5GZjluanJYWjA3Rk1CQ0NpR0swSTcxN0V2QkNyQ3lMTHNMd2JYLWVrNlJOam5fNldmRjlDVnptOC03bFRKRDRKZ1M5SF9pYkVLazhQRWZzMlhmdkx0bHdfYjhZNjhFRW1Wb0ktWUlfVS1kX043MkxpclVxYmNiSXkwXzhWVVdPM05KU0dQOTA?oc=5",
+          "date": "Sat, 19 Dec 2026 20:35:41 GMT",
+          "source_country": "IL",
+          "country": "IL",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IL",
+          "llm_subject": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot "
         },
         {
           "title": "Israel's Arab Leaders Split Over How to Tackle Mounting Racist Violence - Haaretz",
@@ -29552,10 +29567,10 @@ window.WTI_DATA = {
           "llm_subject": "Israel's Arab Leaders Split Over How to Tackle Mounting Racist Violence - Haaret"
         },
         {
-          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes - BBC",
+          "title": "Israel News Live Updates: Politics, Diplomacy, Security, and Breaking News - The Jerusalem Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQ0NKYU5fZG9zSUtGcFBjanhYUTJ6dzNMYklWaG1CSHRFNGZLM0hvZFdQSHJic2FvMXpPVFh0RUdvTE1EUnctc3FwbmptRVJlR0wxMXQtZnpfVlE?oc=5",
-          "date": "Thu, 17 Dec 2026 15:55:52 GMT",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKN1haVzQybGhxbllpS2FrakhQMmtjUlUxd2ZWM2QzczdZNWRPMEV6TUJsVWQ0QWI2N19sZkRFN1prd3Q2djlvbVJhdXhZZ3pkTzM2WnhNQnA5eEdFVDlGVFo4Y1ZONENBQzc5dzVITkxRdw?oc=5",
+          "date": "Sat, 19 Dec 2026 00:00:05 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29564,28 +29579,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Israel's new government condemned for advancing plans for 3,000 settler homes - "
+          "llm_subject": "Israel News Live Updates: Politics, Diplomacy, Security, and Breaking News - The"
         },
         {
-          "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians - The Guardian",
+          "title": "Israel’s new PM plans sweeping changes at the top of Mossad and Shin Bet - Yahoo",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzJrVTZ6WkN6Y3FjU2V5R0RCZE1SSS1WVGM0Rjk4VUlyOHJXWWVCbUpJZG9KUlBOaEN0andhM3pnR3RFSXhiVnZoODllaXVNVko5SUd6WkFaQ0U2X3pGSl9hUUdtY1RiZWg1ZFZKOUxhNEptY2hxclVZeHlNcVhwX1ItQ2xTaG9xSV9rdFJuZzhtVWY2TUpKNDh0VGxTcDROYUpERG1fWC1RY25kcElHaEJjdw?oc=5",
-          "date": "Fri, 18 Dec 2026 17:00:00 GMT",
-          "source_country": "IL",
-          "country": "IL",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IL",
-          "llm_subject": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attack"
-        },
-        {
-          "title": "Realignment in the US, Reshuffling in Israel: 2026 in Review - Jewish Currents",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQlJmNXVEYTFCdnFBYjZKZGw5MEZZdEc3Z19CdmRtQjZyQmxTYkgzU0VNZGhET0RoZnpxRjRPTFBaYl9xX2hkR0ZNWktOTkpnV3Z3TFB4R3lRRlctc25GMUdIZkF6ZFgwZ0ZtUTNrZHBvN3NsX3JaVXlQZ2hNRnRPMHpDc0NEZWo1S1ViRHVR?oc=5",
-          "date": "Thu, 17 Dec 2026 20:18:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3JDZTNZanI2QjMtU19GRzJVZVpSZ0pmc0VxTEFYUTN2OUZPVGNPWlVWM1RvMVpzYklpbWJLcXcwcy1ELTBHSnhmenhKNnhuZFNqQmVMN01Da2c4bE1NQjZ3OTYzaVBZWjU1Q2VPUmpkVmJ1c0FLRkhnYnNBMkV1ZWU5UEE5RkdmMVR3RjlmcEkxOHNTZE5Z?oc=5",
+          "date": "Sat, 19 Dec 2026 18:30:28 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29594,13 +29594,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Realignment in the US, Reshuffling in Israel: 2026 in Review - Jewish Currents"
+          "llm_subject": "Israel’s new PM plans sweeping changes at the top of Mossad and Shin Bet - Yahoo"
         },
         {
-          "title": "Who are the 10 women ministers breaking the glass ceiling in Israel's new gov't? - The Jerusalem Post",
+          "title": "Israel Politics - Dayton Daily News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QenZ2RmludklBWXZuSTZIdUJvWkFJQkRrTlZ6RExxUkMtTW8yM0ViT3JpS05zRm1CN2JIcVpSX20wMzRFR2JWdnNXX0RxRzNDUlhseENsRFJ2S3JDdzNmUGRIUklhejJubk4wX0NXdzNiZjY0RkRlLWNkaw?oc=5",
-          "date": "Fri, 18 Dec 2026 18:58:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1FoUHY1WEMtV2JCeF92eTZ1bF9JdUVsMWMzeEJUMkRQazVNYzEwUTh4WnFIbW41R0NFaDZXclZzd0dzbjYtUlMzMGE0c1pkc0wxQ25FR2Noa1JlOUFpSDRtTFBtaWZGa25JVTJqNHYwQS1iY2dQeDlvSC1aMmpFVWhwQnJpdkVlUlp4TGpjWm1HU3A0bjRmMS1KcndJelVmaFBfRkMzUy1ReWFH?oc=5",
+          "date": "Sat, 19 Dec 2026 18:50:58 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29609,13 +29609,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Who are the 10 women ministers breaking the glass ceiling in Israel's new gov't?"
+          "llm_subject": "Israel Politics - Dayton Daily News"
         },
         {
-          "title": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning - Middle East Eye",
+          "title": "Thousands are expected in Israel’s biggest protest yet since Eisenkot took office - NBC News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2ZsUmUtd2RaQkZzaGMxa1l4T0FaMnpRYlVENFVnSGxsdXFPQjR3azJMV055empwUGNpVkdYODJyRW5KRXZicDVnbnhFc1B0WDQ3T2xMd3FpbExRX1J5cUlSNDAzUTNmTFd1eGgzUURfMHZqbjhFTmR3NXVxUkxDREpQNHJTdjlEV29sTE1VSUs4MW40LWc?oc=5",
-          "date": "Fri, 18 Dec 2026 15:14:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVDRfTFI3bFZhUXBRYjFWSVZBS0xfc1I3b2JsLVR0QnBybDRxRGcyUkNsM1Z1VXlxTUlLcDkxYUZtNHMyTm5Xc3RKMWVxcll4YndxTWtMTjY1ZmY0Qm5sclVLZDI2RXRkU3NUZER6VjVjZTloWHdoSlVzZkFXemo0WWxmWG9lQzJvc19oVmlwVS1JLUhycXZlYVFhNVhxOU5lVVJKOHp4VExERTVRTEVIN1psdHp6M1dkcGc?oc=5",
+          "date": "Sat, 19 Dec 2026 19:37:01 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29624,13 +29624,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning - Middle East Eye"
+          "llm_subject": "Thousands are expected in Israel’s biggest protest yet since Eisenkot took offic"
         },
         {
-          "title": "Israel's Netanyahu eyes comeback by splitting coalition over Arab support - Al-Monitor",
+          "title": "Israel Politics - TelegraphHerald.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3ZmNGotTHBZMi1qQXdzdUNwUlZlbzdCT3JsSnp4NlVaQXFUcE1Ha08xR1lhY09xZHFDN1piR2JXcXN5WTdUQUtNcEFQdHRhd0dNZXNyNG15WHFnUzhRMG82Rk9nMjNiMWFtaVVXX0lGenA5VHljM2RtX2lvOEFNUHNDX3doM1JCWV9QdUpiN0JNREgwekhTRnNNS0lBQzFWXzlONHlFbG9DVWJnQVBzZkViXzY?oc=5",
-          "date": "Sat, 19 Dec 2026 09:12:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPck1JRnJ3c2JCU0g4VllJRkdBLTBnbWNFcjN3UXYtSXNsSndmUXpjZlVJYzdJRHRnb0dsTzVJOE1jbnU1UHgyU2NhQTNFOUFXX0I1R3gtaEdERFRRSF9HeUlzRHRGbDhTNXV2QXRJTTU4VlBsSjQ5Y0RUOVl6dE1CVWU4bnM1QldXZ2R4UnphdGVSNGlQcFNGbENldmc?oc=5",
+          "date": "Sat, 19 Dec 2026 19:53:05 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29639,13 +29639,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Israel's Netanyahu eyes comeback by splitting coalition over Arab support - Al-M"
+          "llm_subject": "Israel Politics - TelegraphHerald.com"
         },
         {
-          "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel - European Council on Foreign Relations",
+          "title": "Netanyahu rallies protesters against Israel’s new government - The Washington Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0NQM3ExRm9SME1YLU01WWtTTGIyQ2tGd3VLMFRvRmRyUlhreFhXS1hQbVVxVHJ6QWpMQWlCY1Vua2ZNS0xWaTNXMFRsaURta2pwUndvNEYzUEhRQTVqdWp5UE1ydWY4cVZfbjI4bDJVZ1hGa1FYR2lzV3ZmQ0pEQ3hDS0ZncTdOQkZlX2pfX2tKRnE2UEhTaHBEWURYSldBaVR4OFdn0gGrAUFVX3lxTE9WMWFYclVqYmY3aG95WkZXNV9pMGhvNTFrZldRZ25Tck1JUzNUeDhoSVM0SmRCZ2U5Z1hPWVA0dXJ6RnJKMUNrbUtyNzFvZlg3Y0RnX1g0NFdBN2tiRnVqcG9vUDZWQmZLcVVDcUlrZXB3bW9OcXBoR3NMLVNiVmh2eTN6emRsczJaQk9DZHBDcHp6TVVkWXFVbXV6YnpyejhiamkyVERNLUxoMA?oc=5",
-          "date": "Fri, 18 Dec 2026 16:15:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYXdUUjFlclB6SzU0eFlVeURZTEZyUm1SX0NYUHgxLTNQdTNhSlljT1dVdE42dkY5anBsc3JHVWhXdWVFM0Y5bkFGMnJONkFhMGE5RWwyUjNIMlhKeFFyVFY1eXd6VmRidkZ3cjIxRERndDRmYVRBLXhjeDRxRzZhLTJzZ1AwaldTdGs2aC1VUkR3Rll6MWFvcHM0b0pBXzFxVWd0SlRXQ2V0RE1J?oc=5",
+          "date": "Sat, 19 Dec 2026 21:56:15 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29654,13 +29654,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel"
+          "llm_subject": "Netanyahu rallies protesters against Israel’s new government - The Washington Po"
         },
         {
-          "title": "Israel’s New Government and the Lapid Foreign Policy Doctrine - Arab Center Washington DC",
+          "title": "APTOPIX Israel Politics - The Herald Journal",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWNEZGgzeUFYXzhrY2I5emkwcnlta3J1d3k5S01ueklEWE5pakRoY2hGQU5EY0M5ZDlDZHlwRWl1MGxkWHVNUDBWcVFnWkpmTzdhcm5ZNExEeFNiVHowcXVMTEFoWnY4U05maFRVWmRuV180bmcyZTFoRUMxeWN5bzBPN3V5bEEtN2VNUC1rV0RFUWpXTXJjUF9Zbw?oc=5",
-          "date": "Thu, 17 Dec 2026 17:33:20 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3ZkUDdsa3dfVzBMbkZ4b0tlZUY4WjkxVTlKY2Q4UUZxU1MxNzk0aW9PdkdYOV9ZQnZIVm0xLVFPblBsMjFhV3FlNHpUWGN6WktpdGVHclpnbnI0dFZQTmV4NHI3Y0tKVVdoWWRUWjhLTmFfUlBoSktzZUZxUE5Lb3hmbXRiRDUyT0VLZVhUbUttTkp1T1dzdk9BWk5nT0pqSDVQdjhLMXVZa09s?oc=5",
+          "date": "Sat, 19 Dec 2026 19:04:02 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29669,13 +29669,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Israel’s New Government and the Lapid Foreign Policy Doctrine - Arab Center Wash"
+          "llm_subject": "APTOPIX Israel Politics - The Herald Journal"
         },
         {
-          "title": "Donald Trump pushed for earlier Gadi Eisenkot meeting, PM sought more time to prepare - The Jerusalem Post",
+          "title": "Israel’s New Government Is Based on an Illusory Agenda - Jacobin",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Xd1o0bGV6N2RxancxUXlRUXRnNjVJcy1IVGdrNkNIRndWemg3YUEzWDRlOVYyNzV3SUs0N1hMVzNHSFg1MzhDRFNuR1ZqU1pSZE9IQnlIMkI3c2FwbmJManpQbFhMMzM2M3BvR1M2WFNyb1JoejhYdjF5Yw?oc=5",
-          "date": "Sat, 19 Dec 2026 12:59:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpaTNjclhXb2IxZTEyNHRkSy16WE41S0tPZ2xNYVVtTE00UTU4TVVPbUQ0d0I3NmhoMGZOaDA3QWZJMGR2OXduYWFWRDh1b19RQTdjWWdhdHAyeDhvUjhWNWlOZFF2QzMxSUdiQmN6MkE5R2YxZEE?oc=5",
+          "date": "Sat, 19 Dec 2026 16:44:51 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29684,13 +29684,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Donald Trump pushed for earlier Gadi Eisenkot meeting, PM sought more time to pr"
+          "llm_subject": "Israel’s New Government Is Based on an Illusory Agenda - Jacobin"
         },
         {
-          "title": "In a post-Netanyahu Israel, people of Gaza and Lebanon are not yet ready to hope for peace - America Magazine",
+          "title": "Israel Politics - dailyrecordnews.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkg4TXRMUjYxZEVkVjJZajQzVVREU3dva05HY29lYnFIcVBmY3lXQ3ZjbUN6eE8zd1lheGRXc1daUzJuckJNUHZMV1VzWXZ2V2N6cTlEVFBQOWFfRV9PcHVaTzg3TDhZSkdyY3k4VlV4TWZoTjlEWnMwOUhfY05VWTg2YXlhZlJ6eEZLSU54R095dnRyNTVMZjIxVDI3YlpuWVRFWHlKSFVoT3BsTkFhb0diMTlDZWIzUXFlQXBvRU8teTZKcEJr?oc=5",
-          "date": "Fri, 18 Dec 2026 20:27:22 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVBuVTdaanNSenhZQUk1aTZQVjVXYnBtSFFIdDN1VTNrMXVsemR2NFlGWnNGOHFra1BuaTd1cEZmRnBwWHNkT2hPN1Rxa3BRbndhNFRlNDQyRy1nYTgxdEdFNlByWlJTUE1meG1yemx5RDJDT0NXNzN0MEtRRjNIcWF0eVNiUW1ndE1tUzZDUjhSREtPSWlRSHNtWWRNRjNITG00eXZWQWZLTVNVY05ldkowY08tTW9y?oc=5",
+          "date": "Sat, 19 Dec 2026 21:37:05 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29699,13 +29699,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "In a post-Netanyahu Israel, people of Gaza and Lebanon are not yet ready to hope"
+          "llm_subject": "Israel Politics - dailyrecordnews.com"
         },
         {
-          "title": "Israel's new government gives Trump fresh shot at Saudi normalization deal - Al-Monitor",
+          "title": "Israel Politics - WV News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU9IMGp0bHFhMUFYYTZyUEd2ZzltaUN1QUh0TmdSVDlmdXdfLV9QV1hFMTVNZGlIa1p0TzBqOEZsNXNOcXJWN0FzTHNzXzZQTURiVW5Xbi1ialBsX2ZFLVoxY1lsT0tXYS1qQ3pVUnZaMFhMNUtnejNvYXpCYkNSMjdMNDRaclhBbFE2X3dVQk0tQ2FxYlBkRWk2YWgzVzhzdnpYY0JSTzlEd1EwOXlNSWZ1ZkJyQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 15:19:30 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZF9yYzAxM1Q0YjluMFdHWjBRaV92Q2pWTFlrcHhYbE9ZVFFOeTVISXdGb3RWT2xYSllJSjhYZEh2YnEtc3VaOHk0b1hURmR1c1NVVmk2NjdRUldqRWs3d2U3aWduM2VHcU5VSldlV0RRZTBYYldab0NWc1hCbGhBRzBVQTRnMEMyaUZXWWNRQlhnNnl4VDBGckgwNTd6SERwODE4?oc=5",
+          "date": "Sat, 19 Dec 2026 21:42:51 GMT",
           "source_country": "IL",
           "country": "IL",
           "category": "neutral",
@@ -29714,7 +29714,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IL",
-          "llm_subject": "Israel's new government gives Trump fresh shot at Saudi normalization deal - Al-"
+          "llm_subject": "Israel Politics - WV News"
         }
       ]
     },
@@ -29953,15 +29953,15 @@ window.WTI_DATA = {
     },
     "LB": {
       "name": "Lebanon",
-      "index": 1.0,
-      "raw_score": 0.0,
+      "index": 3.03,
+      "raw_score": 1.07,
       "status": "STABLE",
       "events": [
         {
-          "title": "Why Hezbollah is strangling Lebanon’s economy - Al Majalla",
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1g2akpaUi1ENFNlNnc5Z21Id2ZjTzE2WEZicVhDVU15TTBRWlB1OFE5bzl1WkZkYnRiU2dIQ2ZKRnFtMTE1Y1RNTU1kcXFYNzA5MWJ0eHJ1d0xpUVlYaDdPVWM1Zjd6N01QQzdNRENtclUzSFhlTTY2SGxXU25Id2QwRkpoQTFsbnF4M0JxOEpKQTkxeDBkTzBrSXlhbjloSE5JRA?oc=5",
-          "date": "Fri, 18 Dec 2026 06:26:50 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+          "date": "Sat, 19 Dec 2026 14:02:39 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -29970,13 +29970,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Why Hezbollah is strangling Lebanon’s economy - Al Majalla"
+          "llm_subject": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters"
         },
         {
-          "title": "Hezbollah protests dampen Christmas tourism, deepening Lebanon’s economic woes - The Times of Israel",
+          "title": "UN Security Council approves expiration of UNIFIL mandate in Lebanon at end of month - The Jerusalem Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTldzeGVtRWZWQnRIdGk0cTBDZDM3bXN6TFJ4WGxfZFpldXdqenF4bldTczRCbjVEX2Z4WGJ1ajV6WS1FLWN4eWJPSWprYTM3R3BVUHdEWEtUaXJjSGJDSG9pNndSVG84OHk1TEJrRDJ2dlgtOFFWRFhUYnNiOVR4REl6RGU2aXhIT2ZuajdxdTUwa0c0VDNPVmdOUGlzWm0xUkNUYTk2YmQ5WmPSAbABQVVfeXFMTlpvOF9FUmtiai1CZkpfQVB5QktEOTVjOFhCeDNaMGtmTmp0MVRtUWRxNmc1WFB0VUliX0JidjVkMmhJcFVrODJRNFdaLTZuMVh1RzlMMVNyb3Y5TVFhZDdrZVpiaXdDNHh1eUtwcnNtSVBNdGIxc1FpSDZ6d3pyMEE4VUJIc1Zjclc1eEd6V0pTd2FuTHpkZDlNY3FNTnM1NV9kSE5BSHgzbGliNC1UQUE?oc=5",
-          "date": "Fri, 18 Dec 2026 13:54:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNV9XVy1Cc2czdTluOHM0YXJJaTVIaFRfWE8wc0FxSFp6MU9FQXVZNUVnOXlIZ2ZlMU1aUXFMVnB4Nk1TZzJVYUt6cm1JaFhtd0p2RzEzSU9Gb0tl?oc=5",
+          "date": "Fri, 18 Dec 2026 17:54:50 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -29985,13 +29985,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Hezbollah protests dampen Christmas tourism, deepening Lebanon’s economic woes -"
+          "llm_subject": "UN Security Council approves expiration of UNIFIL mandate in Lebanon at end of m"
         },
         {
-          "title": "Syrian, Lebanese economy ministers discuss trade, investment cooperation - سانا",
+          "title": "Lebanon PM says UN resolution on peacekeepers helps avert ‘security vacuum’ - The Times of Israel",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lZUhwbGZ2eEVIMmREUEhPT3JJMFA1WS0tSVhNRnR2bzZzaGU2V0VTUktLSnh2VE9jRkc4dzR3dTlyOE5jUkd6bGt0SG0?oc=5",
-          "date": "Sat, 19 Dec 2026 13:46:32 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3E4bTV2VldtbHFOeFNnZHNyRVUyZEhDMk1hQjFKSlBrTi15Ymx4SnBaQ3FZb0c2WE5yV2ZoSFAtU3pkdUVzQkYxR2kwR1Bxb2NBTVotUm5fY0x4dFR2aTBLXy1qc1hhMWI5Z05mUnBsaDFvU1I4Y0s5WndzamJTZUlpSFJyVDBxUzJucm0teGd5RWdBOVBEcTlIdm9sWTRxdjVoOG4wclhHSHU2QmhQd3QwM0FUVkU5dTA4?oc=5",
+          "date": "Fri, 18 Dec 2026 18:05:57 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30000,13 +30000,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Syrian, Lebanese economy ministers discuss trade, investment cooperation - سانا"
+          "llm_subject": "Lebanon PM says UN resolution on peacekeepers helps avert ‘security vacuum’ - Th"
         },
         {
-          "title": "Is Whish Becoming Too Big to Fail? - Middle East Transparent",
+          "title": "France seeks to slow Unifil withdrawal and buy time for new south Lebanon security force - The National",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBITS1FQnhoMWRodkhKTTE0c2REbWpLUUhIN1BZeDRIaGVINWF0d0tOdWlmRWFXQkw3S1ZjTmFFNFdYVkhoeDdUX0oyR1dCeFMwbFI2bWxvN3l2R01xcW5hY08xejZYMlRESVIxbENMbHVua0x5RV84?oc=5",
-          "date": "Fri, 18 Dec 2026 16:23:33 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORmtQYURNbi10SnJxdDA5NWliUEppUllMbzM1Z1RIaGlHeHkyUFZaeUtFYjU5QmpIZ1Mtdk9pQ0d2dS1JSjhZLWNfbU1WZHBOYnItXzdMb1k0NTJ3N2NyWUF5Z2xTWXo5X0FfRmdwSWZnYzBjeTg4eTNOeXFPUUFZUVMzVXFxdVNQbWI0VUliTTlNOVd6NWNMYmpGWldYWVlVaVNzNG5IbFJhRXI0bzVPc3pualdueWR4bUU3aXcyUmZxSWZJRklSMlhDZmkyaUQtY2xjbjl6UEZOMGJy?oc=5",
+          "date": "Fri, 18 Dec 2026 03:45:39 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30015,13 +30015,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Is Whish Becoming Too Big to Fail? - Middle East Transparent"
+          "llm_subject": "France seeks to slow Unifil withdrawal and buy time for new south Lebanon securi"
         },
         {
-          "title": "Lebanon's Shiite Crisis - Al Majalla",
+          "title": "UN Security Council adopts resolution on gradual UNIFIL withdrawal from Lebanon - Anadolu Ajansı",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12UGE1YzRiZGNfaVpLWERGczNsdURhRzhfamEzTkRMNGFZZGpLclBxTlJHaEhHT0MtaGZMOTJJYmY2ZnUyNjhxYnZ5a1FXUkFiNVlzRmkzX2lobTJDaVU0VFRla1pqd1FuZURMbi03T095OVpa?oc=5",
-          "date": "Fri, 18 Dec 2026 06:46:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVBWSVdqeDVKMGlWU181c1laZTE2bHBkbk5iQXVXbjNMaUwtc2s4LXJod3E0UVkxZGVPV0c1eFhPSEk0TXZ0R0VRYlN0OWxSSUx3bGk4OTlYWm5IUk8wUjhsbGsyb2ZjeUlKWml6WmJWTXp3SHE4eTBoQTJGMmVaaVJHTjduRGhXaXVfbWV5WW9MVzV5al9uTDNNSXhPWjdJdFlRaTZISTdHd2xJcnpSMUhjMVV2Z0s1WUE?oc=5",
+          "date": "Fri, 18 Dec 2026 17:43:10 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30030,13 +30030,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Lebanon's Shiite Crisis - Al Majalla"
+          "llm_subject": "UN Security Council adopts resolution on gradual UNIFIL withdrawal from Lebanon "
         },
         {
-          "title": "The Economic Scene | Lebanon’s purchasing power is among the weakest in the Arab world. - aljadeed",
+          "title": "Peacekeepers will exit Lebanon. Security Council is making it gradual. - Reuters",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTWQ0djZiSXlPeHhRSEZyOUNkMXI2TlBHX2F5SlJERW9ka0xkN2lING5DQUVyekNFUnhETTZwZU0tLTZhUVUyVlJBTFBWYmtNZXI4TzNNbk9yNHBsYmd4bzJtVjl1OUVpbi0xcW9GRjUzOWJ4dXJWc1Y1TTRyT18ybGxhcHdBRVFJdDdpVGRvS3JjQ2F2d3lLOXcxUllWSnU0TXBzUExNWUpzSDlvTWc?oc=5",
-          "date": "Fri, 18 Dec 2026 14:05:37 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3V25qR1JndXpQSDdBcVBUSU9CWnZRYV9PSzR3ZWlXT3RHVWZzRHZFaERoeUJpMEpLTGJPVGEwcUQ2ME16RVBBdFZ4dV9SS1dFdDB3U0tjVGtOZkRIaGxfaXFtM013ZlU?oc=5",
+          "date": "Sat, 19 Dec 2026 14:14:13 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30045,13 +30045,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "The Economic Scene | Lebanon’s purchasing power is among the weakest in the Arab"
+          "llm_subject": "Peacekeepers will exit Lebanon. Security Council is making it gradual. - Reuters"
         },
         {
-          "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon - Al Jazeera",
+          "title": "Security Council sets terms for UN peacekeepers’ exit from Lebanon, strips them of monitoring role - アラブニュース",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2hvVUM1Z1lMZnAyd19NSElFV19FRjFISHlVRFRndncwM180WVBsdkFLZmx0MXBwTzZPOExDS2J6RHNQaFp3SUFJUEVGSDFnYkNXOFZOQllRWk55NE1TR1g3c1A0a1JYMEF6RlRVbFhyMW9hLVhsN0szQzlCcW90bnVIcDNNZ0k4RnZWbTFqbkVHcTM2ZGpKNnNRVWVVTXJQeUpTUHFsN1V0aDdG0gGyAUFVX3lxTE9oLUFsMVhQLUZud1kwako5bFFzYnJZTC1CZWoyNG5yNEhHSEpDU0I1RktaRGNLckpTTHpiRFhvbkdndEFWUWNjWDZpTzdVMVA2TTF6Y3BCazRubF92em5xTkVfUURobFp6dmhYY3htMGhpSUJLS3BjclViV3p5TEdiQlhObF9STG1QcWZ6b1VDNHlYWVdSLW96RzRrZzJUVE1YVGJhTGFSckJtM2p3MVZvQkE?oc=5",
-          "date": "Fri, 18 Dec 2026 12:10:34 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU21MN0VyN0o0MDhHbm9ZMXBNZl9UMS1IUXJiSkFhcGRVZkcxOVpQSGNQSUtBTTQ1Y3Z4MTRrN01VcnY4djJYZlZaek5uMEJDTzBCZVJSZHhhVlVwc0xZVHdkcXppMlV0Wnh3X2U2VVRRSDlLV1B3Vm80b253ckxwUVc0amRCem1EdlByNTNQZko2ZE5DMHY5RENjMzczSERaQk9iZU9TeGlGeElMRGtpbzMtMUQwTHZYbXBNQjRvbFAwdzlmaThWbkQ0bEd3OWljakpYb0sxemJUTW8?oc=5",
+          "date": "Sat, 19 Dec 2026 12:35:41 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30060,13 +30060,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon - Al Jazeer"
+          "llm_subject": "Security Council sets terms for UN peacekeepers’ exit from Lebanon, strips them "
         },
         {
-          "title": "UNSC adopts resolution to proceed with withdrawal of Lebanon observer force - Howl.link",
+          "title": "Security Council Adds UNIFIL Tasks During 2027 Lebanon Withdrawal: 5 outlets compared - NewsCord",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80bVJJcDBjZ0t1b3IwMEI2dFFzQS1vZkVRcjFoeUdFcGVTVm45SVd5YjZSWC1QT0I2NG0w?oc=5",
-          "date": "Sat, 19 Dec 2026 05:22:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd2NKX196UTZIeGloTng0VFNWcWxwd2ZPNGR6eTlRS2w2SnUwNExPNkpxZ0FLNkYtOGFGVWhuOU1Fbnk1THM1SDlReXd6OEJGV3BHbm54THZnMnpWRkhCYmlfSlE0MU1rNTNYa1dKQjJnLTM5eXdqdUEtRll2dUJ0bFBzRmE3MzF2cElwTDMyX2hBUXBsaXlweEY0N1pLUGw0Wl9PMFhsQS1MUUFIZ1lQcExyOXZrT0NJOEx3SWdKNWV0MnFYandQQ253Z2E0X2c4bC1VcHp3?oc=5",
+          "date": "Sat, 19 Dec 2026 12:40:42 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30075,13 +30075,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "UNSC adopts resolution to proceed with withdrawal of Lebanon observer force - Ho"
+          "llm_subject": "Security Council Adds UNIFIL Tasks During 2027 Lebanon Withdrawal: 5 outlets com"
         },
         {
-          "title": "Woman shot inside Mt. Lebanon home, suspect arrested and charged - CBS News",
+          "title": "UN Security Council Sets Terms for Peacekeepers’ Withdrawal From Lebanon - The Defense Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM21fN0piQ01qSnZKdzh0bFdhU3hXdmhhMzk4UUxlQjNNZm55WDBKdkk2Z193Sk9CelJ1bXAybGJfRGg4NzB0VTc4VHctbTVsWjRHN2REX2p5SjctNlZ6S3EteUdwZnZBZ3ZnNnkwTFpkMXpNanRqa2s3TmZwWVNDMF8tQWRyczNWRXl1UzJ1WGFJVkU1VTZQb2xpNA?oc=5",
-          "date": "Fri, 18 Dec 2026 12:33:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmlIT2tsVHN3YmVJMTBOX0ttVDZEOXA2WjB4dUw2QUYyU253Y3ZveFZSM3IyZUlLaHcxdjE2enE0TnhYRmpYUzUzSXExb3VKeEhiNG1DTHY3YnBtMEIwbjRDYlRBTEdiVHJ5dEZ5TkQxaHMteGNiRFQ4dm4zekdia0tNZFNsQmZMQ2F4VHlqQ0pyQVlTUHNtVWFIZThzVFdvRUU5Z3ZJd3RENnJBN2l3?oc=5",
+          "date": "Sat, 19 Dec 2026 11:54:02 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30090,13 +30090,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Woman shot inside Mt. Lebanon home, suspect arrested and charged - CBS News"
+          "llm_subject": "UN Security Council Sets Terms for Peacekeepers’ Withdrawal From Lebanon - The D"
         },
         {
-          "title": "Lebanon Farmers Market listed for sale - ABC27",
+          "title": "United Nations Security Council backs phased UNIFIL exit from Lebanon - France 24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EODljMDlxd29rSE9kN1dOU0RnSmVWTE5Ga3VocmtaYzhUeWlid3VTYWxtVnFTNFA2YW1TeFRCSmVfUmpCcUNDdjByX01DbWY2Q3dYeGF4dEZZcjlrR1dBU0lSc2tRMG1XS3p3OTlPRTBFNUg4aTZ3ZGZ5YTg?oc=5",
-          "date": "Thu, 17 Dec 2026 19:57:33 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNenVzeHk1VmVlYU9UUVlmZ1FsbXVZRVVHZzdfSDJzYU9MYjJWcW1Rdll5OEtWOGJEQmVVaUpxbFZrclg4U2FKcUVwY19tVEdIUHNoN1pSMDlxVUZXUC15eFpIcDkwdGdlWFF2NFdhX1B5bFpQWFRBQmhmVUhwUmdRUHdvd094bDdPMGxaNS1B?oc=5",
+          "date": "Sat, 19 Dec 2026 10:04:08 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30105,28 +30105,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Lebanon Farmers Market listed for sale - ABC27"
+          "llm_subject": "United Nations Security Council backs phased UNIFIL exit from Lebanon - France 2"
         },
         {
-          "title": "France Seeks To Keep UNIFIL In Lebanon Through 2027: 5 outlets compared - NewsCord",
+          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al Jazeera",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOXFXSTlyV2JYSTkyWGJ6TkxrcmpmQk00Qk1sSF92Ukl5bE90MVdUeGhYV3g1al9YNkkwNTZ5NzRXYmV2djFkZWJtWTctZ0kzOVZoNE9tdzBPOHVhMVhla1NuTnJQMEpiY05EbVByX3NvbW16TnNKZ2VkR1RsdVhMbzVxQ043NzFXd3hvNUZST2oxUVBoX0VzeUZ1M3pOOUtGUmFyV1c4QUQ1Q21TUjExN1FlQVR5SDMwNGhVLUZnTFJKYzNtYWc4UWRLWQ?oc=5",
-          "date": "Thu, 17 Dec 2026 14:38:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3lXdElHSGVDbzEzZzBNVGlObTFxMmwzZkpjR2ctTm1QbzFVVHZJNTV4V3pRRzF1REJaSzgyTGZMT2V2X3BjdXdDVkpXMWNRVzBNX2lpVDlzTWxySlkzN05DSmIybFRDdlZxcjlhR2ZqTFdla3hfSWY3SjhLS01pY0RWWWxnZFZ1MlNfZTJkRF9jcDhVaklvcDEtM1l0QTBXejJWQzZNd2t1MXhRQVMxVmV1cFVGNGVr0gG-AUFVX3lxTFAzcy1teGZ1ZXJUQlJKMy1FRzF4eWt0ZjdINGJDS25rU0RkSG51bDZRdzgtQlkwa1h6dnF6cUwyOWNULXJIRzBjNmhNSG54SC1JRi1LUHpHeHNISm43UFdlMGVJa2VlVUdtVWpWV3NLN08tNkx2dzZ3bzdpcXpjWXVNSXhGLWtWbjI0YmtRclZZVzYyR2EzeGZmSHJrWVJDYm9RcHQtQ21Ba2JjYTNFdm9mcmhNNWV3OXVHajRaTlE?oc=5",
+          "date": "Sat, 19 Dec 2026 16:12:53 GMT",
           "source_country": "LB",
           "country": "LB",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "France Seeks To Keep UNIFIL In Lebanon Through 2027: 5 outlets compared - NewsCo"
+          "llm_subject": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al"
         },
         {
-          "title": "Evening recap: Security Council authorizes UNIFIL to continue some missions in Lebanon - L'Orient Today",
+          "title": "Peacekeepers will exit Lebanon. Security Council is making it gradual. - Yahoo",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM1U0a3hLTGlpUmN5aWE4ZHF5N0lfUnpEa2NIZkJPSXNIaEtfR1NnQkxfU24yNzk2akJwSFJEOUFPSFgtVFFZTkg2OUhhTWxSZ25UbnZ6Wkk5S1lSUEFjOU9ER2hocE51VUJCNVJlNWVwS3B2ZVY5VzI0UnU2UE1fNjFfUkRMNEoyUzVYbzVQcW1qM20tZ0MyNEpWbEg0Z2gxdWg3b1ZCWER2SjlLRVVxWVd2SFA0dkN3QmdrYUFWSzVDZWdrSmJ6OXBLUmNybGZTTU9WZA?oc=5",
-          "date": "Fri, 18 Dec 2026 19:48:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVl9BSTRQQUNEdVBJT3I2UjQtVWsxSUYxWmh2MU9EUXlWNXd3VjdsTUFmcmdlcGh6bnc5VDRHSldWdlNwQ0NDVzNNY1Z5RE9yM2FNaWRwWGstS09GMXprVWhEdkJwSXlnTUFsODFsQW9CMWxTRF9FXzdsMkNTS3hmSDQ4OWR0MmJ6OEhURXJOQ0VBRFFoZlE?oc=5",
+          "date": "Sat, 19 Dec 2026 13:45:35 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30135,13 +30135,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Evening recap: Security Council authorizes UNIFIL to continue some missions in L"
+          "llm_subject": "Peacekeepers will exit Lebanon. Security Council is making it gradual. - Yahoo"
         },
         {
-          "title": "UN Security Council adopts resolution on phased UNIFIL withdrawal from Lebanon in 2027 - L'Orient Today",
+          "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council - Al-Monitor",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbjc3UmNSeEs2dGJoX0E1TlZOUVZDMWVxN0EySEphcEdEZEx3X2V3ZDhWdWNaT2Noa2d2ZExrUUVNWGI2RFR3bm1RUDJnUjFTcmdMMTdKVXdXUi1HaGtneWszVlh1TFdQengzRHNlS0otdWhKZUx6a045VUJCM0NvckJWWkprZmIxcG92bmdtamQ4enY5dnlJUlk4T3BDVzJzejFLMnFWbFMyN2Z0b3lDSFJkekNud1RtandsTjh6MVdRV0dlSG9NV1RTeDBIT2xWTDh1RXpR?oc=5",
-          "date": "Fri, 18 Dec 2026 19:28:38 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnhrVS1jYlFhdkVkNGliM0NUV2tkdGJmYmhFb2ZmMm91MmROOU1NVkd6OXhST3pEcFdJOTFmSE1WcWFwaE14bnN4Y2dpUDhoUTFXSmpFSktKcFF5c2V3Z1FwS3J2Q0xJdmxOVnRNY05aVmRwSklyenpwbTJFZW5waldoNkhkWjRWckM0aHE0Y2lqTE9YMGVWeFJnbUYxVlZZdXgtdVpKR2V1eUR0ZzVEeXRObmJGZjVhTlctZHhrMUNJZw?oc=5",
+          "date": "Fri, 18 Dec 2026 19:50:54 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30150,28 +30150,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "UN Security Council adopts resolution on phased UNIFIL withdrawal from Lebanon i"
+          "llm_subject": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Coun"
         },
         {
-          "title": "Hours before UNIFIL vote, Aoun calls for 'multinational force' in south Lebanon - L'Orient Today",
+          "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave - UN Peacekeeping",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTGJhZzNiRThhMVROdGNBQnFMVWNTa3hFTjJ5SjYzTkt0ZzBtd29NVUJrOVAwZ01SLVZCTVYwUlMtbTlkLUhIMl83STVRcFJlZm1QR2psRGRqZGxncUpBemRqM3JtMnBqM1M1N19hb21nd0dQS0FUdzUzTldBNGhzVktPVjhTelNfdldmcHBuTko1RTNlQmJhQk9saFlOYmdhaUUzUFlnbUo2ckN0dGZYSUdpQUk0RjJpWVFoWW1fWUZDSmdTQ3I4ZQ?oc=5",
-          "date": "Fri, 18 Dec 2026 11:47:06 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY25nT3pvbXBidWZ2VXdOU3B1TnA4ZVN6QnVQVXdtTjY3WFRVYUpIM0FzYUFNZ2w3em5QaVJDZGkyV3RnUzFOdENGbjJMZFBOVlo1QWR5V09JZmFqWWEyalZacldHZEhLTGxEd3F5TDdpVmh0czdKaGtFZDFTaHBDMWZXQ3haYVJqWTI3dE12R21lZnJ3NEdybDhzNG1yTE1iMXJyNTRDbkF6SFJWaEE?oc=5",
+          "date": "Fri, 18 Dec 2026 21:51:49 GMT",
           "source_country": "LB",
           "country": "LB",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Hours before UNIFIL vote, Aoun calls for 'multinational force' in south Lebanon "
+          "llm_subject": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave - UN"
         },
         {
-          "title": "Lebanon remains 'privileged partner' in the new Silk Road, Chinese ambassador reiterates - L'Orient Today",
+          "title": "UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force - The Times of Israel",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMkZEU1hUX01sdzBEM0xTYUxqckQ4ZW1LOVliYTBFaEZNVlBtRGd0NGZLcE9abTYzTmtnUXpESG1LU0g3QmpYa0RvclJLdnI5QUhCNU9PeTliSXhUSnZsTDJudjF3WU9yTTZUekdIenctQ2d5TVloeUpaUnctbHpWODFUVDRkcTVNUk5IR2U4QnZDaHV3dmFUc284RFFHUVNfVFdscTNTSlpJTzdleHJNQ1dTWXBtY01jWFhQWG1mUF9ZcnlfTzJYRHFSTHFudUt1V1BoMw?oc=5",
-          "date": "Fri, 18 Dec 2026 16:20:08 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0c0VThOVUlfYlMwOUhlUDNEcTZLOEZjRGpBUDV5YzZtSHZwMmlCaS05ZlBaNjVJcl9SLTk5bk9NMXZrdjc3RzFTbzQ2NVp3ejRpcFRESE40ZlVTX1JDQTcwUUxGYWZGb3otMDVpb0V5S2FXOVYxZEhoMXE5M1ZGRjZKR3cwd2Z1OElLMU5yOF9ZTEowWXBleTNheDZNNV9tVjZROFpkT2ZnQkZHVEZzU0dtSXQ4QnRlWEFPUjlR0gHDAUFVX3lxTE5CZ0VUT0xwZnAxQl9OX0kzOUlhdlpEX1ZIaE1BcW44Y21DT1dlQVJJdXBkT1AwWVlLZ1VLU3NlalFKdVFVd1RPYm4zRUVfNFFyS09neVlMVVFCUnRPTzZ2Mzk5eHV3SFlsUmtZS285MjlUYUx6YlZlWmFRU0lhZEdLS3RjQzV4bXhZcHJScHg3cUhlLWx0dlNYT0VHME5FZUtQVUFyMUVvcEVFSnJiVHRveUhCNTBwV3ctNjgxcTBFV3NMaw?oc=5",
+          "date": "Fri, 18 Dec 2026 20:02:00 GMT",
           "source_country": "LB",
           "country": "LB",
           "category": "neutral",
@@ -30180,31 +30180,16 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "LB",
-          "llm_subject": "Lebanon remains 'privileged partner' in the new Silk Road, Chinese ambassador re"
+          "llm_subject": "UN Security Council adopts resolution to proceed with withdrawal of Lebanon obse"
         }
       ]
     },
     "MA": {
       "name": "Morocco",
-      "index": 2.08,
-      "raw_score": 0.53,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
-        {
-          "title": "Are remittances from Spain to Morocco at risk under the new EU banking regulation? - Atalayar",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSXp3RzJLVFg0WDZrMzlkZWxidFVXOVp6WFhXUV9wZ3k1eGJTcEdZNmdKQU9FOUhyTTR6MkUzMFIxVmV0TzJsRS0zU05iUllmamc5MTFvVURla003WE5Wd1BOc2dEYi10MHBmR2p1dHM2Ynk3cnhfbVdCUHUyZnVvbEM2cWRsN1h5M0tlWkozQ0lNcFdUTDZySjNuOXBaTzBSem5IeWpldk5Da0lWaFlleFZhZTVkNDdxWVpxeExJQmpqdlJFaWFZcnliZWF4amxRYlM2LWhuNXFmNWRVblVraTZJQ1h3UkhxMEtHcw?oc=5",
-          "date": "Fri, 18 Dec 2026 10:37:33 GMT",
-          "source_country": "MA",
-          "country": "MA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MA",
-          "llm_subject": "Are remittances from Spain to Morocco at risk under the new EU banking regulatio"
-        },
         {
           "title": "Morocco Taps Arab Monetary Fund For $563M To Finance Balance Of Payments - Forbes Middle East",
           "translated_title": null,
@@ -30219,51 +30204,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
           "llm_subject": "Morocco Taps Arab Monetary Fund For $563M To Finance Balance Of Payments - Forbe"
-        },
-        {
-          "title": "Morocco, Arab Monetary Fund Sign $567 Million Loan to Back Economic Reforms - Morocco World News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTTROaDZ5dUIwQWxXc3B6SEN1ZU1iWG5tSmMyVXoyNnZlbWh2TVVoSHA5WjJmUWEyQWZzbWlxWVdGUXQyc2xmTzdRREVQbHRVTXZjeGtwRzhSYmx1dEh1ZVRPbUFRRW5RVGR0S0c5OWFXdUtRWE1CeDYtR1Nmb1lHVmhwNkRkZUlQb2NmbHhlRXEzWnVFYWFBRThOaFpKcVNfUkJ6ME1idXhPSlBXWHF2LXg1V0tabWdwWWQ4SWZNbw?oc=5",
-          "date": "Fri, 18 Dec 2026 15:10:59 GMT",
-          "source_country": "MA",
-          "country": "MA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MA",
-          "llm_subject": "Morocco, Arab Monetary Fund Sign $567 Million Loan to Back Economic Reforms - Mo"
-        },
-        {
-          "title": "El Azami: EU trade dispute could catalyse new 'Made in Morocco' industrial policy - Middle East Online",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOVFaUGJtZnVwWXNJWnNERFlDaVc0VG5tSTZIYldpZHlFQ2o5XzdvNUJ6ekxrV3MxVUhFUkY0OXlBYTVPQlRDUmJzb0FsQU11bmQ4N3o5MDhmUk0zUF95QVpMbkc3UVJhZlZDalVEaWlBb01udHVXQTYxZmhYZFpEQUJSNTBOMm9lbWlFai1GaXc3OHdZbzdSMWJVQmVMaVo4TjFBOE90d1V2RG9TdlE?oc=5",
-          "date": "Thu, 17 Dec 2026 14:27:37 GMT",
-          "source_country": "MA",
-          "country": "MA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MA",
-          "llm_subject": "El Azami: EU trade dispute could catalyse new 'Made in Morocco' industrial polic"
-        },
-        {
-          "title": "Morocco secures 567 million dollars from AMF for economic reforms - Yabiladi.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS20wMnNEdHJIZzVPTEY5S1A1bjd2eTJXWFJaMUZDWkJFeXlETGxReWo4ZllqODU1UUlWYV9HOVZDOEJnV09ZWFdQY2tEelhjMF9XMUFyWFFNTkprUEUtdFpEVWpvbnlXcFRyZ3FENF9lOFlndHVkeExEMnRxajJlbW4yTDBzRjB6N3VWeWVpaWMwTWc?oc=5",
-          "date": "Fri, 18 Dec 2026 13:14:00 GMT",
-          "source_country": "MA",
-          "country": "MA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MA",
-          "llm_subject": "Morocco secures 567 million dollars from AMF for economic reforms - Yabiladi.com"
         },
         {
           "title": "Meliá Hotels International is investing in Morocco with two new projects in Agadir and Marrakech - Atalayar",
@@ -30281,10 +30221,10 @@ window.WTI_DATA = {
           "llm_subject": "Meliá Hotels International is investing in Morocco with two new projects in Agad"
         },
         {
-          "title": "AI puts Morocco’s job-creation ambitions to the test, threatens to widen the gender gap - Yabiladi.com",
+          "title": "Jordan-Morocco Economic Forum Concludes with Push for Joint Investments, Expanded Trade - وكالة الانباء الاردنية",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObnpzMllCSmNjT2VOSGNZZTM5Z0cxZ3Y0RURDR2dPLXJkTy1YVjRPa2RGRzItZWl4ejY5V0ZBMXAxbjctVzFyQVhaMjJrbmpIUHlQZzhySHFQUzdkQ1NUTkZPRF9EVS1DLVprS1VRUzlCbk9JSWdkdlZWakRIR2hfalF0MmwtemJVdk04YW80RXJXVEQ1WnNzY2sydw?oc=5",
-          "date": "Thu, 17 Dec 2026 17:35:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWG9RSjFNNmw3bmNYNVJYeUQxX1Y1Qkk5MFhsRlB1ZTI3NE9RTkpnZFMzWkRES2Z2eUZsSGpaYjc5OWo0emthZDhETThjaFpQR0RFejRGanBkZGM4bEVuY0Y3eXJIQmFWd29BU0ZubzNtWDhqeF9aOG9BQ1pDQjI0S1BZZ1ptTDFMSEJOby14SFRNUXhpNWJNQ1FpczluZnlqc3dvM1hrVVpraXJLZC13OFpOb2xhdw?oc=5",
+          "date": "Sat, 19 Dec 2026 12:55:24 GMT",
           "source_country": "MA",
           "country": "MA",
           "category": "neutral",
@@ -30293,13 +30233,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
-          "llm_subject": "AI puts Morocco’s job-creation ambitions to the test, threatens to widen the gen"
+          "llm_subject": "Jordan-Morocco Economic Forum Concludes with Push for Joint Investments, Expande"
         },
         {
-          "title": "Morocco secures $567 million Arab Monetary Fund loan to support economic reforms - HESPRESS English - Morocco News",
+          "title": "Morocco secures 567 million dollars from AMF for economic reforms - Yabiladi.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHQ4eU1kWFNNV3FwRzQ4bmJEVnFJVjM4TlEycTFzQVdNQndWcmJSdm5zUG5pWmxoZ0JZNmFTLTNvSEw1aEMxR2Y4cXdmOFVYZDRwSmsyaldMZEFONWlmcGVvLTY1TFBFMTFXM3lZX1B0RXlYMmZXMkw0UDMzMHB3d0FSR3NVX0NrT196d2h2eDhmM0VoeEo3aFR5bTl3YnFuTVBsd3dzZmp3VWtOY3ZncWtYRFZPdw?oc=5",
-          "date": "Fri, 18 Dec 2026 17:04:21 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS20wMnNEdHJIZzVPTEY5S1A1bjd2eTJXWFJaMUZDWkJFeXlETGxReWo4ZllqODU1UUlWYV9HOVZDOEJnV09ZWFdQY2tEelhjMF9XMUFyWFFNTkprUEUtdFpEVWpvbnlXcFRyZ3FENF9lOFlndHVkeExEMnRxajJlbW4yTDBzRjB6N3VWeWVpaWMwTWc?oc=5",
+          "date": "Fri, 18 Dec 2026 13:14:00 GMT",
           "source_country": "MA",
           "country": "MA",
           "category": "neutral",
@@ -30308,13 +30248,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
-          "llm_subject": "Morocco secures $567 million Arab Monetary Fund loan to support economic reforms"
+          "llm_subject": "Morocco secures 567 million dollars from AMF for economic reforms - Yabiladi.com"
         },
         {
-          "title": "African Development Bank financing for Morocco nears €1 billion in 2026 - HESPRESS English - Morocco News",
+          "title": "Morocco, Arab Monetary Fund Sign $567 Million Loan to Back Economic Reforms - Morocco World News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEdJcjBNRU93ZzE3OGJDZmV6NFgzTUNwX1p4eTZyekdSaXhUb3BPZURDMVNSczlhNE0xUlZuUno4M09IaXBPSW44b3dJWnhpTTBJaDNzS21DWmQtU19HZ3NTZlBSQi1tTFVpa1R1SXprWEU3WjVVeEtvSklpQmlkd2dycDZrS1lZSzJscGFiaUNDbnJuYmREamVSNkZkRHhTUFJyeHJxX2FJUTg?oc=5",
-          "date": "Thu, 17 Dec 2026 18:21:51 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTTROaDZ5dUIwQWxXc3B6SEN1ZU1iWG5tSmMyVXoyNnZlbWh2TVVoSHA5WjJmUWEyQWZzbWlxWVdGUXQyc2xmTzdRREVQbHRVTXZjeGtwRzhSYmx1dEh1ZVRPbUFRRW5RVGR0S0c5OWFXdUtRWE1CeDYtR1Nmb1lHVmhwNkRkZUlQb2NmbHhlRXEzWnVFYWFBRThOaFpKcVNfUkJ6ME1idXhPSlBXWHF2LXg1V0tabWdwWWQ4SWZNbw?oc=5",
+          "date": "Fri, 18 Dec 2026 15:10:59 GMT",
           "source_country": "MA",
           "country": "MA",
           "category": "neutral",
@@ -30323,7 +30263,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
-          "llm_subject": "African Development Bank financing for Morocco nears €1 billion in 2026 - HESPRE"
+          "llm_subject": "Morocco, Arab Monetary Fund Sign $567 Million Loan to Back Economic Reforms - Mo"
         },
         {
           "title": "Morocco Secures $567 Million Arab Monetary Fund Loan to Support Economic Reforms - Barlaman Today",
@@ -30341,6 +30281,21 @@ window.WTI_DATA = {
           "llm_subject": "Morocco Secures $567 Million Arab Monetary Fund Loan to Support Economic Reforms"
         },
         {
+          "title": "Morocco secures $567 million Arab Monetary Fund loan to support economic reforms - HESPRESS English - Morocco News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHQ4eU1kWFNNV3FwRzQ4bmJEVnFJVjM4TlEycTFzQVdNQndWcmJSdm5zUG5pWmxoZ0JZNmFTLTNvSEw1aEMxR2Y4cXdmOFVYZDRwSmsyaldMZEFONWlmcGVvLTY1TFBFMTFXM3lZX1B0RXlYMmZXMkw0UDMzMHB3d0FSR3NVX0NrT196d2h2eDhmM0VoeEo3aFR5bTl3YnFuTVBsd3dzZmp3VWtOY3ZncWtYRFZPdw?oc=5",
+          "date": "Fri, 18 Dec 2026 17:04:21 GMT",
+          "source_country": "MA",
+          "country": "MA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MA",
+          "llm_subject": "Morocco secures $567 million Arab Monetary Fund loan to support economic reforms"
+        },
+        {
           "title": "Moroccan businessman Ali Ben Lmadani’s ABL Corporation to invest $40 million in Dubai aviation hub - HESPRESS English - Morocco News",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0tVVzNZOEM2bVVNQVBZNWlUejR0OU5obHEtS29ZcTVmZGxIN2tMUjNUNG9oLS1kOU11STRYbU9Kc1pweEVHMjNPVEdRQWoteEdTZ2daSW55V3lmU1VVdVYwOTd2WGxpSFhLZWRrWUdXM0xjU2xWVms0SjBCZVpOWFRpbWRnOVhIeC0tdGhsWkFycS04eGVrWlhIRklDS29MU2xqNlBCOXg0eG8xTDRwSHpaMjU5dzJNRHV2SkFjbEo0R2plVWhuaHMwejI?oc=5",
@@ -30354,6 +30309,51 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
           "llm_subject": "Moroccan businessman Ali Ben Lmadani’s ABL Corporation to invest $40 million in "
+        },
+        {
+          "title": "Morocco’s Human Rights Diplomacy in a Changing World - Atalayar",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmNyUERXTGpWRVl0MGJhU1ctenppaUI3NDdFdlpUTGdJOFNfdUgtWkd3OUxUUzdlQ21VbmVNNm9SM0FPM2RnTHZtRV90WGFRMVVuNHl6UlNadUswbWh6bDZYY2JVRm91cWhIc1FrM082MFo5OEVUY2p3QXZSRzZnMVlKNVViLUhDRHVBWi04N2lxellES0dkMXpSYk5CSU5ZdVlhdDJXeW5ITmtjbWowV2ZZYWQzTlQzRmhyZlBjczFma01lUFE?oc=5",
+          "date": "Sat, 19 Dec 2026 19:18:40 GMT",
+          "source_country": "MA",
+          "country": "MA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MA",
+          "llm_subject": "Morocco’s Human Rights Diplomacy in a Changing World - Atalayar"
+        },
+        {
+          "title": "UN Completes MINURSO Deployment in the Sahara and Maintains Political Mission - Atalayar",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUFkYnJfRVZlVEd1WVdVRTh6bE90bTdUOFgxNWRhNE1qRGwxTXhKMU1oZjdMREZFbVRxSVFaSFIyamhDNnhLUVgyVWhueUxQMXlZWUhaQW5XenF0RjZXcHE1ZmtHaE15d2V4clZqQnozUmtxcDdMSXptTDYwUjFxV0FwTncxVnNPNy1ZOWFHOVJJNjhrUk0zMWhDSExtMEIyT1cza0JtOG9jN1hMSXExVWRHWG8xNWpVRUFYdFlsTXZsWXY3MkQyYXFwd3Q3UHV0VlhZ?oc=5",
+          "date": "Sat, 19 Dec 2026 13:53:43 GMT",
+          "source_country": "MA",
+          "country": "MA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MA",
+          "llm_subject": "UN Completes MINURSO Deployment in the Sahara and Maintains Political Mission - "
+        },
+        {
+          "title": "The Gambia reaffirms its firm support for the Moroccan character of the Sahara and for autonomy - Atalayar",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWlgtQW5wSl8yZWhvVEZ2MW1wVUVObDY1dzRwQnhUUGR6R2ttRUVQWWxjQThCcGVkMDlTYlFNd1AydUdVNmQzZkZ3dWJHN2JmNGlfdVlfZFQwaGZzTGhocXRmUkNjdklPSGJ2YXR6NTh4Vmg5VE1jWTl4Qk1kMDFqdG5QcTlSZTJCWjJuRTctcmNHWVFOVHpTTzRneTN2c2NNRkIzZDFXRGFqd3NOaFAzWlQ5bFo1YWI1RUNULUc2UXF3WDFMd296NXNyWEV1ZlA4VHBCNjdpOVFTYWlaMDVBVEptbXlTcHR6T3pZekk1MA?oc=5",
+          "date": "Fri, 18 Dec 2026 16:57:15 GMT",
+          "source_country": "MA",
+          "country": "MA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MA",
+          "llm_subject": "The Gambia reaffirms its firm support for the Moroccan character of the Sahara a"
         },
         {
           "title": "​Morocco, a strategic pillar of Spanish security in the western Mediterranean - Atalayar",
@@ -30371,25 +30371,10 @@ window.WTI_DATA = {
           "llm_subject": "​Morocco, a strategic pillar of Spanish security in the western Mediterranean - "
         },
         {
-          "title": "Mauritania deletes official report of Polisario meeting amid growing tilt toward Morocco - The North Africa Post",
+          "title": "Spain’s Incoming Government Unlikely to Reverse Support for Morocco’s Sahara Autonomy Plan, Report Says - Barlaman Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdTBLcks3cHFWWTROSEo3b1VhZHRDOTE3dEEwTUtJWjFIM0FFN3lFM29BU2RwVEp0VWt4NlE2NHU3MmJoaDJpOVd0M0ZYa3BpeGVoVU9neGpEOHI4RVJQcXN2WlM4ZERDakVtWGdZWHViZ1FKdWM1NjVnNFV1MWZjU3hSeWdEYmdYM1ZkSnRrYjN3Y1puRXZTUmdJOC1mbk11bXcyLVJXMzhyQmJtTndKX1d4bW5iUjltaV9EZGVTcUxFZ1p3WDd3?oc=5",
-          "date": "Fri, 18 Dec 2026 14:30:20 GMT",
-          "source_country": "MA",
-          "country": "MA",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "MA",
-          "llm_subject": "Mauritania deletes official report of Polisario meeting amid growing tilt toward"
-        },
-        {
-          "title": "Morocco's Phosphate Resource Base Reinforces Its Role in Global Fertiliser Security - kalkine.ca",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHVQUERTR3R5TFNlY09YMm80bzduMVhmM2IzSTJNbGlYcGw0Z21weWwzTlhIX1VwNDhySWlKbF8wbGpCS1BpN1NBenpWRkFkSzdzY1BJNGdXckljQkV1NkkyVUVBYW9pSjF0RzVuWnBybXJ5UWk1Y1Q3UG4wZktKY0ZmSVZxcWZLSWRKb2hhYndvbi1Ub09nWmZRMUtpRHNHTVVVeHR2bnNrQlA2dUhULVZLLUJmenVaRzY4?oc=5",
-          "date": "Thu, 17 Dec 2026 16:15:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSjIyM2dVbld3WWUydXF6UXY1RDdZYWdzXzJRQm9Nc2FZNVo1YjVJY0RrNXQybVhkc01QYU1VZl9qUXo1NTJ1c3h2S2kyZlo3WUFoLTluTjM1WnExeTVyTDFzSEZybVBDUFI5RVRwaVNpUU5zcGQ4d0NJUHhZWUg5SE1Lc1Jpd1Y0TkVjalIyTk5fSDRXaXhqZExWa251a3V4ZG1nZE0yT2NDZVZQSDdZaGU0eEcwQVRGcTFXOWpLcUo4NmgyNXFhWU5wZTZLMEdJcDNIYw?oc=5",
+          "date": "Fri, 18 Dec 2026 04:00:45 GMT",
           "source_country": "MA",
           "country": "MA",
           "category": "neutral",
@@ -30398,13 +30383,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
-          "llm_subject": "Morocco's Phosphate Resource Base Reinforces Its Role in Global Fertiliser Secur"
+          "llm_subject": "Spain’s Incoming Government Unlikely to Reverse Support for Morocco’s Sahara Aut"
         },
         {
-          "title": "The Gambia reaffirms its firm support for the Moroccan character of the Sahara and for autonomy - Atalayar",
+          "title": "The Gambia Republic Reiterates Steadfast Position in Support of Morocco’s Sovereignty over Sahara, Autonomy Initiative - | MapNews",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWlgtQW5wSl8yZWhvVEZ2MW1wVUVObDY1dzRwQnhUUGR6R2ttRUVQWWxjQThCcGVkMDlTYlFNd1AydUdVNmQzZkZ3dWJHN2JmNGlfdVlfZFQwaGZzTGhocXRmUkNjdklPSGJ2YXR6NTh4Vmg5VE1jWTl4Qk1kMDFqdG5QcTlSZTJCWjJuRTctcmNHWVFOVHpTTzRneTN2c2NNRkIzZDFXRGFqd3NOaFAzWlQ5bFo1YWI1RUNULUc2UXF3WDFMd296NXNyWEV1ZlA4VHBCNjdpOVFTYWlaMDVBVEptbXlTcHR6T3pZekk1MA?oc=5",
-          "date": "Fri, 18 Dec 2026 16:57:15 GMT",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXVEVjFhMDVnZkJZUjhQMGZKdndlOWFlREMwMWs2VzQ0cnprVWQzVzBudFlJVWdBRl9fR01EZXVzNWhxTF91UFVaTmFrM1BhbTlwZWtjMzFFMUdHazh1bGp0RGVnQUNCVzNtSFhjREhlQV8wcjdVMHlvdWZlYmZVTGRHRTVZNy1LWjNTWUM0ckxmRnR0SFhCR3g1Vm9kNjhlSHJ2T1pya1lSVGRjbzEyVUdTdXN4NVIzTVI3Z1l6YlA2MWJSbmdtR3Q2MW04cVk?oc=5",
+          "date": "Fri, 18 Dec 2026 15:10:46 GMT",
           "source_country": "MA",
           "country": "MA",
           "category": "neutral",
@@ -30413,7 +30398,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "MA",
-          "llm_subject": "The Gambia reaffirms its firm support for the Moroccan character of the Sahara a"
+          "llm_subject": "The Gambia Republic Reiterates Steadfast Position in Support of Morocco’s Sovere"
+        },
+        {
+          "title": "The Gambia’s President Adama Barrow Sends Message of Friendship, Brotherhood to His Majesty the King - | MapNews",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdklfVE5iWmR6MEIxN1RxREd5VC1aSkc1RW5pcjRmMWNHUzV3TVVzbHZ3VmZoV1lBdmdNdG9PY2lsMDhrN0lDZDZuU2lvSlJ0bkVyNjhIa0dzTnB4cHRVYkM4S3ozOV9yRk9EQWk1TC1pVF9nVE5WVGxWNktucUR5YjUzWHhtRVZpeGM2QUkyaWNsM1ltR0kzWVZRbTI2QzZfS2hoazhfX0Zma29qdEVYRzV3ckVHc2tZc2FOMEtfSFEyaTh3bjJQRmJsbHNfU0k?oc=5",
+          "date": "Fri, 18 Dec 2026 15:10:03 GMT",
+          "source_country": "MA",
+          "country": "MA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "MA",
+          "llm_subject": "The Gambia’s President Adama Barrow Sends Message of Friendship, Brotherhood to "
         }
       ]
     },
@@ -30652,15 +30652,15 @@ window.WTI_DATA = {
     },
     "NG": {
       "name": "Nigeria",
-      "index": 1.95,
-      "raw_score": 0.47,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
         {
-          "title": "Niger orders Mahamid Arabs to leave as thousands cross into Nigeria and Chad - dukagjini.com",
+          "title": "How Nigeria’s presidential election is a referendum on the economy | DW News - Modern Ghana",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlFKajdERHJIdXQwWHFENVUwT01fU2xCWnU4a2VVQjRaTE1GTm02QmNhMVNpV1MxV29Yb2VOWER4M05zQ3lxZ1pVMGZfQ2pqbnV3ajZlZDFjMzl5cGZmUWdUbzlfMkZiYTdVdV9rX29zSzg4ODl1T3dHQ3hlYjBpN1l0dG9VU3MyMlVZWXFfTkJRNUp6R25R?oc=5",
-          "date": "Sat, 19 Dec 2026 13:28:25 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4TDJFTHVtWDdfUlRUREFOWTNmdkhhd1R5RnVCNjRXVlNuRWM1emFWbl9qblJ2Nl9LWGxGR0xCc0poM1VfRDlrLVhkRjhWVDNNN1RUc0ZlYUtIQXZic3fSAVxBVV95cUxQYk81cGlzSFdXSUZfdXJLZU5IOHlXWlBMWmptRkhUZzdJaFlfTGVtUmpuckxIMnJlTTRJcjE2bFMwWE1OX3Y3X1NFRnlrNGxpSUx5YXppWU9pUEhqUA?oc=5",
+          "date": "Sat, 19 Dec 2026 17:00:00 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30669,13 +30669,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "Niger orders Mahamid Arabs to leave as thousands cross into Nigeria and Chad - d"
+          "llm_subject": "How Nigeria’s presidential election is a referendum on the economy | DW News - M"
         },
         {
-          "title": "State Police, Army Expansion To Strengthen Nigeria’s Security – APC - LEADERSHIP Newspapers",
+          "title": "Nigeria’s repeated power grid failures hit businesses and households - Africanews",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnBCR0Mzb3RtRk1jNVM3TGxDM1hrUlVkWVhqU1lTU1pNTHQzUS1neVI4SzRXQ0dJQ3FYUk4ybUJpaW9RdEZHZUFPY3hCS3M5Q25DblV5cHI4TWJ5V3JORExrQV9aYjZpYmZ0cmI0RGJPTUM3YmpCOFlheUFTcm81X1dTaWRoZ3RMdUw2OXhjRQ?oc=5",
-          "date": "Sat, 19 Dec 2026 12:23:25 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNndQclFTTXJ1cW4yZS1tZDBybmY4ZUtsQ05lLTlJa21VOUxoZlpLWXgzbThHeEVtT3EyMXlmVzhzRy1nNG5KNUJ0TExsWmdBRDdMS2dLSGhfS29xNlFkM2lRMkNxWDdXWEtYTm5zUDhiQkRkZ0ZUWGVQUk9Xc0FkbUtNT0huWllBWVg3MWg4M19NdHZxSEdLZFpFRktPRE9TVGRJcWUyLXllUdIBrwFBVV95cUxNM0h1VTZQVlA2Z0pyX3lncTFhT0g4NW9IUS1GTDhLRE9PeHNzOGtiQ2QzYmw2dHh2dHVsblpnYVJia3FZN3RteG1SSzNmWTJCZW9wZXlpMXdiaVJuNVhHSDlDYXB5czJHeXlzaFdUa1l3R0JKX2FIMVAxby1NTWpQVVJiN2JJMnBfc0JNdXRPTFNTZGRtOUhqVVBteURsV2plNlBQZXBpZElPRTBDWllN?oc=5",
+          "date": "Fri, 18 Dec 2026 05:41:27 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30684,13 +30684,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "State Police, Army Expansion To Strengthen Nigeria’s Security – APC - LEADERSHIP"
+          "llm_subject": "Nigeria’s repeated power grid failures hit businesses and households - Africanew"
         },
         {
-          "title": "NPC urges security agencies to rescue missing journalist Udoeyo - Peoples Gazette Nigeria",
+          "title": "NCCIDE: Nigeria deepens digital connectivity to accelerate inclusive economic development - ConsumerConnect",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY2JYaGlVLS1FeVk1bXgyY0w4MmhWZEl6UjhMR3FlRU5vM2RvNEtZczI1MGdCaWZlMy16ZGZKdDdqZXNiRnVfdmk4cHhhSnUyZ2laM053cTV4cHBjLTZTeS0yazl1THR0b2QtR1JaX1pCeU5uSVpOSjFDSTlGZzNUUnFOcFNwTnRFVXJsRUpla08?oc=5",
-          "date": "Sat, 19 Dec 2026 06:10:40 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SS3BmNEIxUGpsd3dYcm9iWDVUNjdjTWtOUVRvdmlMTFNnUHd2SkRWMXliX1k1a0t5MW5obUhWU1NCQk1MWFhUSzd3am1IZw?oc=5",
+          "date": "Sat, 19 Dec 2026 13:12:38 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30699,13 +30699,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "NPC urges security agencies to rescue missing journalist Udoeyo - Peoples Gazett"
+          "llm_subject": "NCCIDE: Nigeria deepens digital connectivity to accelerate inclusive economic de"
         },
         {
-          "title": "CAC, NSCDC records raise questions over Sunday Igboho’s Iru-Ekun security outfit - The ICIR",
+          "title": "Beyond oil and gas: Can renewable energy rescue Nigeria’s economy? - The Nation Newspaper",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX01Lb1RVeFZwY0FRa2VkOFpPX0dmZEJGeFZQTnAzVE55QkVvSXBrc0NuRElwQVNNeGVCV1dUUVY0UElaT29WNHpmUFd5NW5hYmhXUEpvaFNvYjlaWHozbHRlYmNwb2JFN1pNa2N5cjJwZGVXZElqX2FOWHVtOENremoxbEliVTJZS2VLbF8tQ0NiRUR3M2hpd3pXam5pQWpCQ1NGUjcyODdNSDA?oc=5",
-          "date": "Sat, 19 Dec 2026 09:35:40 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUFYVENDamFiNUxmMnlQUWNwVUFrdlJ2MU1CbVU2RDlxYlRMYnRwZDU3alpiRkZjT1ExQlVVZVFTZWFuWm1CWWttRXZvNW12bW1PNFVZYnpodThuU0Y2OU9KQWpHcTNBbDJxWDBmckM1bGFFdUd1YWViRG5feGlTeHFrSEJ5ZEVpRFozb2NLbjFzMUZfSUswMlJn0gGfAUFVX3lxTE40ZzVhLWh6aHk0akFZdWJuZ2lqdEFYM1A2dl83UnVNRUJENFRfcXYxR3VNU0M0SXpOUlUzSkpTSTJFYkgzZHh3d3hZQkhpY3l5cDgyTC1FaDFTRmgwZm1XTGhBTFZpQ3JXX2k4eDhJTkhXdDZwa0tQM3oxMUphVzFJVmZLRUVSbUtUQ2lweENoQTVuclJHYVVVa0pZWE03NA?oc=5",
+          "date": "Sat, 19 Dec 2026 00:49:35 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30714,13 +30714,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "CAC, NSCDC records raise questions over Sunday Igboho’s Iru-Ekun security outfit"
+          "llm_subject": "Beyond oil and gas: Can renewable energy rescue Nigeria’s economy? - The Nation "
         },
         {
-          "title": "Political Violence Fuels Election Security Concerns Ahead of Nigeria Polls - Mena FN",
+          "title": "LMI coordinator proposes more tax reforms to raise Nigeria’s revenue - Premium Times Nigeria",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUoxRWFWQ2p6V01OQTMtWkp2bmU4NkYyckFXcHA1dzdmclZqWDZOVDhCa1VvUEZjNmxwcHB2MkZTWnRjQ2JDbzl1dUZPZmVrNElLRFhrS0k3ZGNXTlZmdUlEOXV6RzBzVDBmNGV4RWRyVVpKQlotc2UwTnpmMUdaX2FFamJXWHRaUTN6YTN0WC1kMVZnSDM2RDdfaWkxWnB6NHpWYTZHOA?oc=5",
-          "date": "Sat, 19 Dec 2026 07:44:50 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY3VxcGQ0QkJKd3dBN3RmaGdMNkRkMWZGRXBESjkyRHBDQXltOEMxV3ZnNWRFSGZJQWsyWGluaXRxdGJvbE1KMlMwZEZpMzJ3WGsyR1VrcF9HRmJpR2wteVZJTHpaVlh6VjRSTlhmRnZUdEdKd05hSDVGMWdBLVBaQW5WWGZIN0daSjdvWVJLNjBOV3ZnYkpVdjJtY3pka2NGelJsZFFwTkRZUWZkeVZYa3FoeExoYVhzU2hldkh0R1gzRHc?oc=5",
+          "date": "Sat, 19 Dec 2026 17:54:53 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30729,13 +30729,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "Political Violence Fuels Election Security Concerns Ahead of Nigeria Polls - Men"
+          "llm_subject": "LMI coordinator proposes more tax reforms to raise Nigeria’s revenue - Premium T"
         },
         {
-          "title": "China-Nigeria Partnership: A Path to Security and Peace - The Sun Nigeria",
+          "title": "Nigeria Approves 42 Digital Economy Policy Proposals - Voice of Nigeria",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02TDJUVFdReFR4Y1N1TFFlNGkzYTFHcFRCNDlxSjlvd1gxQmFsbjdnbGJOX0IwNGhJTE9zZE5GX2ZGUHc4SWNLczBUcnAycnYwdWQ0UF93MXFLTHF6RjVEeTN3R1NNZVVoendQY0ZSX1pseV9BSHgxUmVtNm5IQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 10:00:58 GMT",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2VGRUUmdiWkVLekpSS3cwWHdhZWxvbUdBUm9zYTVQMzNBaGF0VlFMbUttc2pST2hobVJCNHh2ZVM1azc4dDlhSEJWaGROclFvLUZhY2F3QVk5ZFljbFY3aTM1OVJTbVBCbXkwZV9aZkFVN2ptM2dXZVhYRU0?oc=5",
+          "date": "Sat, 19 Dec 2026 09:43:54 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30744,13 +30744,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "China-Nigeria Partnership: A Path to Security and Peace - The Sun Nigeria"
+          "llm_subject": "Nigeria Approves 42 Digital Economy Policy Proposals - Voice of Nigeria"
         },
         {
-          "title": "Why Nigeria must rethink its approach to the Lake Chad crisis – Dr. Goni - Apex News Exclusive",
+          "title": "Sterling Bank drives bankable energy solutions to power Nigeria’s economy - Vanguard News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc0w5RFpBZFVzdHlueE9Wb1NPcXpkRG5vZ0I0V0hweHo2dFRPYVc1WGRKdV9uOGdtZFVzMzdsNWRibkZhTlBkWE9wNGNIblNpVW12NjJZVU9OUnVaeDI5RXFfZzJjY1BqWDNzQ3dUUFdQMHNmdndORnFVUFlScWVWTzZHbXZodl9PbjZHWDV4enN4dktpZ0FfN1NHOFZteGVNd0NMNXRqeUJScW5h?oc=5",
-          "date": "Sat, 19 Dec 2026 06:00:07 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZV90eS1Td3MyOFFMZVZ3M0luZGUxdVZzMkJqc2hSU2wtUWNoZVdDcllRb1hWbkV5cTFlS0hEVnNsdkVDcWNMU3M4bzJpNFVpbWlPQ0ZNLTd6VUNEbTRVT3lKMWUwdlNoTXhaeDNEV19uTEh1cHpfdW1WalpuM2xyLTN0ZGdLQTNNMHNxVGIzVi1UN0M3WkJtMzNVdzdYMFhUUlRGbGljZG1rbVRXZ0HSAbMBQVVfeXFMUFpSS2xQeTd0UTNPS2tYTWozZFhpdGxDUV9ieFBYOF9pU2tzVGZnZ3RHZ3NJNWZzMGo3SXdRbl9iSHBuZVNia1dIMDgtYUNWcHhGVVEyTktJQXYxeTRhaS14MnpvSS1hejlHVGJqTFduS092aGdVV2pwUWhVUVM0TFUyWkhfSnp3dmZ2UkROOEktQTZ1YTQyUzNidEh1LWtlOUlleFZNWUJrOWhsUU5scFlNQlE?oc=5",
+          "date": "Fri, 18 Dec 2026 06:16:40 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30759,13 +30759,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "Why Nigeria must rethink its approach to the Lake Chad crisis – Dr. Goni - Apex "
+          "llm_subject": "Sterling Bank drives bankable energy solutions to power Nigeria’s economy - Vang"
         },
         {
-          "title": "Niger Delta safe; 70% of Nigeria’s security challenges addressed  —  Ribadu - Vanguard News",
+          "title": "Abdulaziz Aliyu Ari: Harnessing technology and innovation to drive Nigeria’s sustainable economic growth - The Guardian Nigeria News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVmhSc3FPQnFBbUhhQUhMcnVWeDFwR290YWhFallBc2t3UWFCajhTOHN0NXFjd203dm1CSXZiZXU1bUwyVTNUU0NPOHAyenBYRVRtcFpHMi12WDlhcXpnZFZKZGJmZGN6d1ZGWjRnbU1uZzRiN3dwWGo0YVJhVFZ6OWd6bVFmMzA5T1g3N3dUdTZFRzlCSkEyandqVHV6bThiUG9WN2tIVDHSAa4BQVVfeXFMTk01U3RuY0Y4LUgtNy16UkdOcHoyRWdaZUN6Tm9SQk15REVGVjJ1XzB0QzJGN19Ld0o0R0ZaODNYUHlmdW9qZmtCTWFqakRnT2hCbmpPMzg0NmFnNzJsVkd0b0U4S3dJMnNQWEl4TjNYWno1UERQMmpJZ2k1STEwaXRXRWtST3J2NENoRzgyOUdpMk5CQzc3elgzdFBRNDhNUVc2YU5lQ0U5T1pjRE1B?oc=5",
-          "date": "Thu, 17 Dec 2026 15:26:56 GMT",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzN1SmVhcUJ5NGczVVF1QTNERWdTeHhiaTc4ZTZMR0lQMFRJa2Znc0FaUjlBMDhSY25DUFlGT2dlY0JGODN3NVRrbGVnd0I0OXhUNUVnLVNjd0VYNUJrZ0E2YnRVVDhZb21xQ2g2Z1VyT3ZvYXcxak1tb2pLeWRiT1ZqeW03R3djNC1qVUxveWFRaWhQNFk5a1VpZWRjckRvNGFNbmNvQnNqUWZ5VUx6c1ExMFRma2hnR01sVjJtRU00M25qQjdFNjhscXA?oc=5",
+          "date": "Sat, 19 Dec 2026 06:33:46 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30774,13 +30774,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "Niger Delta safe; 70% of Nigeria’s security challenges addressed  —  Ribadu - Va"
+          "llm_subject": "Abdulaziz Aliyu Ari: Harnessing technology and innovation to drive Nigeria’s sus"
         },
         {
-          "title": "ECOWAS, AU Strengthen Partnership to Tackle Sahel Security Challenges - Voice of Nigeria",
+          "title": "From petrol to stocks: How Dangote Refinery made Nigerians millionaires in 2026 - Legit.ng",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlduVi1yVHdFZkZJcHRwSjY1OS1mOUJTZjJ6ZEhPdkV5UnhkLVpjUFB2eWI5QWthNXVGNm1GX3k3SV9KSWxLOEJEX051QVdZSHlQRHcwV2wyVXdMNmdvbm41Q1FlQzBNcWFybEl6S3RkcklVOHRvdnRDN1ZoMDFtQUNwMkNrbVdEYTMtTTJpSzBCQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 10:39:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV09aX3l6bjM4ZzNqLW9BR2dGR2hUYlhVbDFmWnowMGVpcXloRkd0b0tKbzJobmp0REpUUkdodi1vMTltTDlMVEt5bWF2WDZ5X0RBZUVGWFFibU1fc29BT3V4eENmbktTaklueEpDLU1TaWV5NnpwNE1GanFQS3pOMFJzRXRoNXVzc29BS3htd0xheVloT2NxS3kyN0dJd1BnTmRFTkxQdkUzeEJSV3MwMWNuYmpTZDJTeFZ0UDQ0MUZnUEFnMjhGNGw5UVZyVktRMEYxaDNsVUFjai1K?oc=5",
+          "date": "Fri, 18 Dec 2026 09:53:22 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30789,13 +30789,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "ECOWAS, AU Strengthen Partnership to Tackle Sahel Security Challenges - Voice of"
+          "llm_subject": "From petrol to stocks: How Dangote Refinery made Nigerians millionaires in 2026 "
         },
         {
-          "title": "IG promises Nigerians to tackle security threats, ensure peaceful polls - Peoples Gazette Nigeria",
+          "title": "Sanwo-Olu Defends Tinubu’s US Visit, Urges Opposition To Put Nigeria First - Arise News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkQ3WjlEU2VyazJiYmlPQWFDTUx3cFc4QlZFZVpLVmlLZjd2ZkZtOUZMNGkxd1BrR2NGcjd3NFlYWi1LT1hnNkluS0pjVDVBQld4SjJHcDVSR1Ytc25jUnAwWUE0bDVIM09YOGt3azJIUG1OdVBtbEdwQzZvNENNemUtUzRLN2FUMEQ4WVRhS1RwVjZNVGJ0Ny1R?oc=5",
-          "date": "Fri, 18 Dec 2026 21:33:18 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNF9wZjFUdkt6bk5TVk9veWxvR2tyTWdXXzJVTHlnVGNiS1dvakFyQWNrY3VVUTNFT2RRTmlnZVM3TTFYdmxLNzRxd2J6WGM0aTMtU2ZTRUZkOExTNDhTbU1WeFRUT2ZjMzVxcWdLRTVUcDRGVEpiRTA3WHZlRXJDSnRXMW1KRExkZzcyaE5HbXJKaF9RRDlGMEZB?oc=5",
+          "date": "Fri, 18 Dec 2026 08:54:07 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30804,28 +30804,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "IG promises Nigerians to tackle security threats, ensure peaceful polls - People"
+          "llm_subject": "Sanwo-Olu Defends Tinubu’s US Visit, Urges Opposition To Put Nigeria First - Ari"
         },
         {
-          "title": "Osun Attacks: Eyewitness Identifies Fulani Ethnic Militias in Road Assaults - Truth Nigeria",
+          "title": "Beyond The Miami G20 Summit: Advancing Nigeria’s Economic And Global Relevance - Voice of Nigeria",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXVOdGFmSlRuenFjcG4tX2ZVYlFJbXBSVXpFNHExMVJUWmpIbjlvUzhMYkQxWnZiQWU5MXo1WV9aRFh5V2J4azU5ZUpnYzE0a0Q4aUZVSGFaRHowYjlaWUVDeXZ1SXRHT3RNSTNyTHlKSXJ0T25JcEdHd3RwcU9mT3NiaUhXd0lpM1FmY3AtcDZjVUs4Wl9sNmt2SENWLUlzZS1TcmRaTFdKeHB5?oc=5",
-          "date": "Fri, 18 Dec 2026 17:04:17 GMT",
-          "source_country": "NG",
-          "country": "NG",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "NG",
-          "llm_subject": "Osun Attacks: Eyewitness Identifies Fulani Ethnic Militias in Road Assaults - Tr"
-        },
-        {
-          "title": "ADC: Ribadu’s 70% Security Claim Insults Nigerians Bereaved by Violence, Insurgency - THISDAYLIVE",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXlaZmVGMnQyM08yUWFqcG8wSUlLYk1YWHY0bWxqYUJpb0hkeEZtdXRhN3BQdEhFQlNJUXBtb3Zhb1NrU0k0NWFJeEFGU2NROWR3QXVCREh2aUJtdTJTN2ZVVjhHNHVNWTVpWU1lR2JJZGFPY2pDWGlvYzZWYkpmdWNMMERfckhQdkZadHlvWWlZVVBSZkVvZ1VRSUFfdW9MZm5abThleU5ZYjVib2VZa1gxSk5yandqU0VF?oc=5",
-          "date": "Fri, 18 Dec 2026 03:02:30 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0g1cVI3aWhtTTFlRTNuZ3oxWll5elhhMjRMeUNndDF2YTRmMjFwUUVaelVrWF9xcEVNaDZJR2xWTG1HTjVsMjdnVG1fOGVIVUJLTEtYQ19OejBCa2RUNW05TFM0NHNZSkF6d2tUMkpyY0FoLTFJajlxUGJrTlU3R0h2UUo3QWVaeE1FTTB0bUpub0pmeURvcUtPWTY?oc=5",
+          "date": "Fri, 18 Dec 2026 08:47:30 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30834,13 +30819,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "ADC: Ribadu’s 70% Security Claim Insults Nigerians Bereaved by Violence, Insurge"
+          "llm_subject": "Beyond The Miami G20 Summit: Advancing Nigeria’s Economic And Global Relevance -"
         },
         {
-          "title": "NUSA explores partnerships with Nigerian Navy, Nigeria Police Force on Unmanned Systems, National Security - Vanguard News",
+          "title": "Indian Diaspora: 60,000-strong community deepens Nigeria’s economic, cultural ties – Envoy - Apex News Exclusive",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1Zmc0NRSm5sWFFvei1UQVZ6TGZucEhwQTN4SUtjLUd6MWVmeWVfUG5tYnJyUU45Ry1jZko5cm9fYTBULTNHQW1YZTdQWWE0Q0t1UGxaX2JpeFJLZnAwV0tQVlBsVEJKbGtpZ3pQbUpIZ3JnaWk0NlBiUjJ1V21NZUhHS3QzN0FEU053VHcxZnVlcHNPMFJhNkxNSHR5MXpiZlFjUjg3V2tzRE1FaFBvNDVJTm5MSUpHSFBPbHRsbnBuWVNFN2l3S3ZYazZET3ptYkRZX0E0WWzSAd4BQVVfeXFMT2tBMUtCUDY0X1pIT2Y1b243a0M5TXVjd1ZSMDZSWGVyOFZXdGM5YXdkSmtvWlBpVTMwRF9HekJqZGZnTmkzSzhkZl9vWF9XcmY2dXI4anZ6a0NMdDdvRnJuVDB3clhQdlVLcFV3UkxIQXNtQ0d6cFY4YTRyQUVFTkZzLU5PcHBlZjZCWjBYTkVoYkxrV25DQzJsbDJpQUktbEQ5dmxpSXM0dlZLSkUwN3gxbWNjaGtDSW5iaU5EMTc5UklZUkdzY3E0djU2dDBSNFNDUG5uLXFmeUs5S05n?oc=5",
-          "date": "Sat, 19 Dec 2026 06:09:32 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmNGeU9yMnBNUE9FdE5kOWNMM1FYS0t2cVZLQURUSzRhdVBGOGFCc3lTSWo1LUREUWpGLXFESVh1TDdDNW5FUUlxckIteVlwNGNuWUhGRkc1eV9VU3JXUXNWUEhUcE9sNElDcnlITnpSNVpfRHFBV1pOc0lObEJFQllicWF4aTVYRURsWkx4c0lNMDF1eXR2ZkdXdmpUcGxpNnRtQjFsaXUyM05iaXNEdUdreDhWa2pKb1gybDFNSWw?oc=5",
+          "date": "Fri, 18 Dec 2026 19:33:36 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30849,13 +30834,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "NUSA explores partnerships with Nigerian Navy, Nigeria Police Force on Unmanned "
+          "llm_subject": "Indian Diaspora: 60,000-strong community deepens Nigeria’s economic, cultural ti"
         },
         {
-          "title": "Army chief asks commanders for improved security outcomes in 2027 - Peoples Gazette Nigeria",
+          "title": "THE GUARDIAN’S SPECIAL FOCUS ON TOP 100 CHANGE-MAKERS AND PROACTIVE CEOs OF EXCELLENCE WHO SHAPED NIGERIA’S SUSTAINABLE ECONOMIC GROWTH IN 2026 - The Guardian Nigeria News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjZ1c1JJakJpelZ0ZVp0cmx4aUtudlI0bzlVTFZmQkJybzlXLWlNQmplZUxsbTQ0d0pNZjJhM3U4cDhpQ1FVSURhRl8xLTZyWHVpMndKbXcwV1FoVmFia2g5QnotTXc2VFhObHk5SXdyMTBsZVI3TGt6Mk1uNTVBbXhFcTU3djhzRjd0amp6cTcxZ0U?oc=5",
-          "date": "Fri, 18 Dec 2026 21:19:01 GMT",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJwT2FISlRlajlhUHppd2hFNmE5U2M0RjU2NDFiYnNRVG9TMzJ0RlBHNW5HUENqX2dLTml5Nld1T2hUUGp1R3J5X3lrRXZudHFZWk5idThRdlJEc1Z1SnJ1SU5lcEJzVlNjT2xILVdxeGxLbW00d3RKeHMtMTNEVnE2czJHRkE?oc=5",
+          "date": "Sat, 19 Dec 2026 06:40:55 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30864,13 +30849,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "Army chief asks commanders for improved security outcomes in 2027 - Peoples Gaze"
+          "llm_subject": "THE GUARDIAN’S SPECIAL FOCUS ON TOP 100 CHANGE-MAKERS AND PROACTIVE CEOs OF EXCE"
         },
         {
-          "title": "Nigeria safer now as Tinubu has addressed 70% of security challenge, says Ribadu - The Sun Nigeria",
+          "title": "Nigeria spends more on US cars than South Africa, Japan and some major countries - Legit.ng",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbS1zSzlYMEVORkFaRzFpY3FEaHVvTC0wODFRZzBxTUY1ZEZjWWJfRTI0TTRUQzF0RUh3RFdjZ2VLR3dnMUN5QmhDZjhtbll2YjJFLUF2bkJDSktja3RmRnFLWDQzcmtRSlhFZUxHOWVaN0VYRlR4eFR3TFhWWWJlQTY3bEs5V2xJY2F1dWZyME1ERWNKbDkxamFHQzBkdw?oc=5",
-          "date": "Thu, 17 Dec 2026 15:31:51 GMT",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmtNUWExaURoWGlBaUFoVWg3ZXJEU29uY0VmTnRUY3JKd2xGVWxzUjNHZGFLT0ZhUXhWQjltNTg0bUpJdXNHOWFBMUpzUk9TZUVROFd4ck5WRS1GeWRjN3IxQmVlSVMwbWwxY18wN01wWFo2QVVzanQ4VU9sVmxxUFFEdkdQUTNhRmZWbEJDUW1KMnAxSlZSaGIzS1lzSHE1WnFDbThUWXdzVldHcEJaQ3poSlRESXdIT0c4em4yRTVWcFh5Q2JKVDhjUDJIT2M?oc=5",
+          "date": "Sat, 19 Dec 2026 09:26:23 GMT",
           "source_country": "NG",
           "country": "NG",
           "category": "neutral",
@@ -30879,7 +30864,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "NG",
-          "llm_subject": "Nigeria safer now as Tinubu has addressed 70% of security challenge, says Ribadu"
+          "llm_subject": "Nigeria spends more on US cars than South Africa, Japan and some major countries"
+        },
+        {
+          "title": "Romulus Mining woos US capital, technology for Nigeria’s mineral development - Businessamlive",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2NOWkEwck9BNlRfakhNTGtYb3k1dmNpV2tQdmRBS3FaQ3Z4UnpTZFBYZEgtOXoyZW9xMTFEdEZLWnN6WXUyTGE0X21neUVfSmhYdHpXMHJTb1ZmTmlpekNxYjdSMFRCUzlkZjdHMzZyTS1OYUxaRURBWXBJNkhxckpGcC1oYk5IZGpzYlNCd21yVWs2MWMwTHdUM1A1bVJ5djZLOQ?oc=5",
+          "date": "Fri, 18 Dec 2026 14:50:38 GMT",
+          "source_country": "NG",
+          "country": "NG",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "NG",
+          "llm_subject": "Romulus Mining woos US capital, technology for Nigeria’s mineral development - B"
         }
       ]
     },
@@ -31103,30 +31103,15 @@ window.WTI_DATA = {
     },
     "RU": {
       "name": "Russia",
-      "index": 6.21,
-      "raw_score": 3.6,
+      "index": 5.62,
+      "raw_score": 3.0,
       "status": "ELEVATED",
       "events": [
         {
-          "title": "EU targets Russia’s alternative to Starlink, tightens pressure on its crypto and energy sectors, and strengthens protection against Russia’s security threats - EEAS",
+          "title": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep - Kyiv Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1VkeGp2bnQwZ0NES3Y4Uy1xMXdoMzZ6QmpqMERudU1wOEhoZGJZQk9nbDBObHZzTGZiTVRMMG9mVEtsR05nUVY1MG5UNWR0ZXYwYVE2eWNCZEMwLWk2NjBLZjNmdUNaYkdIUmZwS1lEUlJ0Y190Ty1XVUlZTHZ0dGIxazl3VjF6X0VKRUhOWElZaXR5Vk13NENIaWxZc3VBaDV3cjlhcTBvdzJka3UxWDFQX3ZPcmsxVHlXdnRhSENrYzFu?oc=5",
-          "date": "Thu, 17 Dec 2026 18:07:50 GMT",
-          "source_country": "RU",
-          "country": "RU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "RU",
-          "llm_subject": "EU targets Russia’s alternative to Starlink, tightens pressure on its crypto and"
-        },
-        {
-          "title": "How can the United States and Europe manage Russia’s shadow war? - Brookings",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLW1sZnZjOXliS3JOa3gyUGlNM3A0QXYtcDNGcTg5ZjN0NGs0UUVLRlBMTlBxTUx5eFhiTTE0VGVHZGFOQy1fNF9YbU45WU5HSjNLS3RINHFmcUh0aVdJZDF4cE45YVA0bnpuMnRaN003M0JRVEtjXzJzeldTckFTWk01VXZkYU80QUlqZmt1eGstWEVtSENLVTREWDJSWUE?oc=5",
-          "date": "Thu, 17 Dec 2026 18:14:44 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Rm5WYjNGbzA5ZWotOWphaGRlNWhJeEhDd3V6S0VMZWNuZU5ZNkpXV2tEaHM5cXk2SWxnZWh5WFNBQmpqand6aG1xSG9QdlRL?oc=5",
+          "date": "Sat, 19 Dec 2026 08:20:58 GMT",
           "source_country": "RU",
           "country": "RU",
           "category": "military_conflict",
@@ -31135,13 +31120,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
-          "llm_subject": "How can the United States and Europe manage Russia’s shadow war? - Brookings"
+          "llm_subject": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep"
         },
         {
-          "title": "The West must (again) reject Putin’s demands for a new European security order - Atlantic Council",
+          "title": "Congratulations on Security Agency Workers' Day - Президент России",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlhSURGZnFrYUNKNVA4ZUtBcEF2WEYtREczRDRvSFlFa2E4cENGMUhFZjIyTlh6VU5xV3l2SXJ3dW0zWDdEUmh0UXJIUG9WUVRxMGpRd0ZNUVB6QWZFUDlaMHlvZTFoaTE5QVBTT3lnSy0zbEVYVjZVTVdzSTNvX1hudWpKMndUVHlzMlhJUU1hZ3R6aHFXQ2xxUHllRUoyUmJyeHJFZXZ4eEc0a1ZvV1YzMlZmTlV3Zmtv?oc=5",
-          "date": "Thu, 17 Dec 2026 21:16:52 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LUTgwVEZ3eFIteldfOEVXTUpka1hlMkdFMW8wZTBqWUk5eEdScjRkRFBmOU1ocFNGeDF3eXNJRUxwbEk5VXhDV3BZSzNaYmo4a3lDbG5CaTF4dlZo?oc=5",
+          "date": "Sat, 19 Dec 2026 21:04:48 GMT",
           "source_country": "RU",
           "country": "RU",
           "category": "neutral",
@@ -31150,7 +31135,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
-          "llm_subject": "The West must (again) reject Putin’s demands for a new European security order -"
+          "llm_subject": "Congratulations on Security Agency Workers' Day - Президент России"
         },
         {
           "title": "Will Russia attack Europe? Spy agencies on what could happen next - The Guardian",
@@ -31168,10 +31153,10 @@ window.WTI_DATA = {
           "llm_subject": "Will Russia attack Europe? Spy agencies on what could happen next - The Guardian"
         },
         {
-          "title": "Russia's 'Security Initiatives' And The Future Of The War In Ukraine - MEMRI | Middle East Media Research Institute",
+          "title": "State Dept. to VOA: US pushing ahead on European security framework, Russia-Ukraine peace talks after G20 differences on ending war - VOA - Voice of America English News",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1lXTmtBNVdEVW0zejk2VTdFNnBES1Rnc3dremhyczVZRVdBTWdXcUpxQ1hsc1gxa1NzZ1E4UUFCbVd1Q0tFYWh0MDJKQjZwUGhhSVFpT0ZqZGl6emxoejlGMXk5THVldTF1MU4tRlhBdFJZQTdLUm5kNlNUTlZDT3BDLVBsamc5?oc=5",
-          "date": "Fri, 18 Dec 2026 16:28:11 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVdmMV84T2laUk1STk1wZkZEcm1YelYyZ2RDYnBoUlA5R2tMX2ZqaUVNWFZsODdDMUdHeDBtcjVsbzlyWGk3T2lYdW10UTVRSmg0TVNZcjZuNFpoSmlzNmVjaGtNWmhNeTI5VVdxZ3gxQUZVQm9GVUNSS0F3NWZNYUM4bUwyajRzTjdYMU5QT25XOFNvSGMwZDNuWE8weENFS2ZHdVlMVVQ3VkswUzllVjBJM3RfSlExc1Zkd195eWRRS0hoeEFiRXZwc1NtS3JTYzRWbW1UR0Z2Y05sT3VHQk9sajV2bWYzZ2xXRGJEVXpJUDhlV3pEekNRUdIB_gFBVV95cUxQM0RHR3NVS2tKTk9TdVZ4S2dPNEI0dzFVc3I5MzdvSW5HNGV0RE0wVzd5VFpVWk9NTnN5aGpoaWNSdHhHMEY1Y0daUzRkWXQyQ1ZJSldIVFl2ZXZvYUlKcHlWUWhmZ0NRZVZ0UjFlTUc3MlZqUjV4TVNHTW9TUDBybWI1amVubXd3TF82YVA2WHY3aEpCNWJwUVF4T013Zk9saE1YblpRSk9FOVA3NGR4YjlfNjRSYjZPd0haRnhlR2VMcWR2NmZBQ0U1NzRWcVhGUVRMM1lTSkNvYjc4WFAzY3VvTE1fcjdyZkRadjV5dTJ4Y0ZoQ0RrSEM3WDY2UQ?oc=5",
+          "date": "Fri, 18 Dec 2026 13:14:31 GMT",
           "source_country": "RU",
           "country": "RU",
           "category": "military_conflict",
@@ -31180,7 +31165,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
-          "llm_subject": "Russia's 'Security Initiatives' And The Future Of The War In Ukraine - MEMRI | M"
+          "llm_subject": "State Dept. to VOA: US pushing ahead on European security framework, Russia-Ukra"
         },
         {
           "title": "Armenia Seeks Civil Divorce From Russia - Center for European Policy Analysis (CEPA)",
@@ -31198,10 +31183,10 @@ window.WTI_DATA = {
           "llm_subject": "Armenia Seeks Civil Divorce From Russia - Center for European Policy Analysis (C"
         },
         {
-          "title": "State Dept. to VOA: US pushing ahead on European security framework, Russia-Ukraine peace talks after G20 differences on ending war - VOA - Voice of America English News",
+          "title": "Russia's 'Security Initiatives' And The Future Of The War In Ukraine - MEMRI | Middle East Media Research Institute",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVdmMV84T2laUk1STk1wZkZEcm1YelYyZ2RDYnBoUlA5R2tMX2ZqaUVNWFZsODdDMUdHeDBtcjVsbzlyWGk3T2lYdW10UTVRSmg0TVNZcjZuNFpoSmlzNmVjaGtNWmhNeTI5VVdxZ3gxQUZVQm9GVUNSS0F3NWZNYUM4bUwyajRzTjdYMU5QT25XOFNvSGMwZDNuWE8weENFS2ZHdVlMVVQ3VkswUzllVjBJM3RfSlExc1Zkd195eWRRS0hoeEFiRXZwc1NtS3JTYzRWbW1UR0Z2Y05sT3VHQk9sajV2bWYzZ2xXRGJEVXpJUDhlV3pEekNRUdIB_gFBVV95cUxQM0RHR3NVS2tKTk9TdVZ4S2dPNEI0dzFVc3I5MzdvSW5HNGV0RE0wVzd5VFpVWk9NTnN5aGpoaWNSdHhHMEY1Y0daUzRkWXQyQ1ZJSldIVFl2ZXZvYUlKcHlWUWhmZ0NRZVZ0UjFlTUc3MlZqUjV4TVNHTW9TUDBybWI1amVubXd3TF82YVA2WHY3aEpCNWJwUVF4T013Zk9saE1YblpRSk9FOVA3NGR4YjlfNjRSYjZPd0haRnhlR2VMcWR2NmZBQ0U1NzRWcVhGUVRMM1lTSkNvYjc4WFAzY3VvTE1fcjdyZkRadjV5dTJ4Y0ZoQ0RrSEM3WDY2UQ?oc=5",
-          "date": "Fri, 18 Dec 2026 13:14:31 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1lXTmtBNVdEVW0zejk2VTdFNnBES1Rnc3dremhyczVZRVdBTWdXcUpxQ1hsc1gxa1NzZ1E4UUFCbVd1Q0tFYWh0MDJKQjZwUGhhSVFpT0ZqZGl6emxoejlGMXk5THVldTF1MU4tRlhBdFJZQTdLUm5kNlNUTlZDT3BDLVBsamc5?oc=5",
+          "date": "Fri, 18 Dec 2026 16:28:11 GMT",
           "source_country": "RU",
           "country": "RU",
           "category": "military_conflict",
@@ -31210,7 +31195,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
-          "llm_subject": "State Dept. to VOA: US pushing ahead on European security framework, Russia-Ukra"
+          "llm_subject": "Russia's 'Security Initiatives' And The Future Of The War In Ukraine - MEMRI | M"
         },
         {
           "title": "Poland lifts air security alert amid concerns over potential Russian threat to NATO - Anadolu Ajansı",
@@ -31228,21 +31213,6 @@ window.WTI_DATA = {
           "llm_subject": "Poland lifts air security alert amid concerns over potential Russian threat to N"
         },
         {
-          "title": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep - Kyiv Post",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Rm5WYjNGbzA5ZWotOWphaGRlNWhJeEhDd3V6S0VMZWNuZU5ZNkpXV2tEaHM5cXk2SWxnZWh5WFNBQmpqand6aG1xSG9QdlRL?oc=5",
-          "date": "Sat, 19 Dec 2026 08:20:58 GMT",
-          "source_country": "RU",
-          "country": "RU",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "RU",
-          "llm_subject": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep"
-        },
-        {
           "title": "Moscow slams Japan's revised security documents as ideology-driven militarization - chinadailyhk",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PLUFIQmlTbmVsZEVvVWEwaGhLRE53N2dtSjZkWjV2bDlNbEhZRFRXXzJXc3F1bU5pbHFLS1hNRDN5MkRqNHRlUmZiZVZzcGxraWFOTnV3RUg?oc=5",
@@ -31256,36 +31226,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
           "llm_subject": "Moscow slams Japan's revised security documents as ideology-driven militarizatio"
-        },
-        {
-          "title": "In Response to Russian Cyber Attacks, the UK Needs to Revisit its Position on Sovereignty in Cyberspace - EJIL: Talk!",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNFBhcHp4aDZQQ1ZFblNuQkJSZnRpQlFKRWhkVkxCUWdtZTE1UlJPNWdTTDY4RFlwZHdUZXZwOW82SDZRMjBvSHlXX08xN3FnUFpWREFmemJRWUJReUtrbnVGMFBLcWhySDEyVnRfaXhGX2VKc3g0NGhKU0RvdC1FcHpFaVBSaUh3SS1vWHhRbDdOT1UxODNpb0FfRTg5ZWVVaEZyLV9BaHlSUmpSVzVEVERLS1Bmbi1VN0Q5RWVYT2ViN2NjSkt3?oc=5",
-          "date": "Sat, 19 Dec 2026 07:30:23 GMT",
-          "source_country": "RU",
-          "country": "RU",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "RU",
-          "llm_subject": "In Response to Russian Cyber Attacks, the UK Needs to Revisit its Position on So"
-        },
-        {
-          "title": "Russia warns of security measures over 'hostile' European activity near Kaliningrad - TRT World",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2YWNLM0h3Uy1OelVsRHJuLU9McGxuOEI2UFN0ZGJnbXc0aWFOcG1vYkdWWkgxODB6RXV6MkYzVl9CRktjclE2WEtudmtzeTBEVDgzU1N1MEQ?oc=5",
-          "date": "Thu, 17 Dec 2026 14:52:06 GMT",
-          "source_country": "RU",
-          "country": "RU",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "RU",
-          "llm_subject": "Russia warns of security measures over 'hostile' European activity near Kalining"
         },
         {
           "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift - The New York Times",
@@ -31303,10 +31243,25 @@ window.WTI_DATA = {
           "llm_subject": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift - The New Yo"
         },
         {
-          "title": "Russia is targeting defence industry executives. Who will protect them? - Defence24.com",
+          "title": "Romania Blames Russia for Black Sea Shipping Attacks as Pressure Mounts on NATO’s Eastern Flank - EU Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeV84bnFGRHZnU2dBcENmcHg2NUU1NlRhZjJpci1lQVlFRTlJUmV6bHM3N0RrWXZ0MERONHlBQmpmeGhOZlBKYVNjdnVrNkdQV19YeFRwMlJTWm1pT0R3eWR0WW02RXVvZ19UZDZEU2RZTkd0cjRFTnRneWpYY0RnSW8yN3BvLW9GV2h3dHFwMWVIcUtwbXdYMVgyR1pVcTZUYkt1OXgxMU9Cdw?oc=5",
-          "date": "Sat, 19 Dec 2026 05:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Q2FRSXhXU1p3cDMySHRZdUJCWnlBdjVxNDFHbkwwN0lIaEYxMnZ4bktPVVhTdlRqR1JJMUY5a1FmOGszbmVNNkpwMXdNX0xQRWJOekZwUHo0MkNNUWdVZ3FjV2pKZU5MUnVDTkE2aUlZLUM0VGc?oc=5",
+          "date": "Sat, 19 Dec 2026 16:36:01 GMT",
+          "source_country": "RU",
+          "country": "RU",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "RU",
+          "llm_subject": "Romania Blames Russia for Black Sea Shipping Attacks as Pressure Mounts on NATO’"
+        },
+        {
+          "title": "Relations on the brink. Spy agencies split on what could happen next between Europe and Russia, The Guardian reports - The New Voice of Ukraine",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXdkZ3JNc2tORWs2bGUyYWRjTjc4WUJkTVhTbW9MTTlJSWtMVEF0R1dLbUwxQlhFT2FEMXFoaW1qQzlaaXdPdTZVOUp1S09EOG5scnU2V0FEVmlZNmptc1E1aHYyNHl2aWdCOUVLaENvZ3lsTkNNNDRwVFV3UWloNGdxMmUyRzkzWC01Z29QV3d5WnfSAY8BQVVfeXFMUFYxczRWRlc5X0dlXzltT3R4MVhPWlZLcmxTRWNiYjByWnd4UWhvRUluYm5PTUh2OE1PQXpaM3hqNVpRMXdMWGZhcTZwTi1RSjNRNUg1RFFVT1dac01LczU0TDNoSWRVdW5aODBxQUx6bC1NWnd5aWJyVHhzdmRsSWNRbW9LMXd6VTdDY2lPSE0?oc=5",
+          "date": "Sat, 19 Dec 2026 14:26:00 GMT",
           "source_country": "RU",
           "country": "RU",
           "category": "neutral",
@@ -31315,7 +31270,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
-          "llm_subject": "Russia is targeting defence industry executives. Who will protect them? - Defenc"
+          "llm_subject": "Relations on the brink. Spy agencies split on what could happen next between Eur"
         },
         {
           "title": "Russia will discuss security issues only with those who do not grunt into the phone - EADaily",
@@ -31331,6 +31286,51 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "RU",
           "llm_subject": "Russia will discuss security issues only with those who do not grunt into the ph"
+        },
+        {
+          "title": "Russia is targeting defence industry executives. Who will protect them? - Defence24.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeV84bnFGRHZnU2dBcENmcHg2NUU1NlRhZjJpci1lQVlFRTlJUmV6bHM3N0RrWXZ0MERONHlBQmpmeGhOZlBKYVNjdnVrNkdQV19YeFRwMlJTWm1pT0R3eWR0WW02RXVvZ19UZDZEU2RZTkd0cjRFTnRneWpYY0RnSW8yN3BvLW9GV2h3dHFwMWVIcUtwbXdYMVgyR1pVcTZUYkt1OXgxMU9Cdw?oc=5",
+          "date": "Sat, 19 Dec 2026 05:00:00 GMT",
+          "source_country": "RU",
+          "country": "RU",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "RU",
+          "llm_subject": "Russia is targeting defence industry executives. Who will protect them? - Defenc"
+        },
+        {
+          "title": "Cyberattack on Poland's Orlen ‘almost certainly’ Russian retaliation for sanctions - TVP World",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3dCLTlodHBuOUZvSkJHQzJxVGVwUUp1ZElhaWdDTkhCRDVUNVRSN1JEWFozaGtKNFFlbFBUU2tGWExuZ1U3cDQtRmNPdWQwRFN2Mzc0YnYydzI3dm1CNXk3ZDU5XzE3V1pieXdSdV9RSjV5LXJnNWprWFZQZzBQQWtlSFM3Y040SGpvUUp4aGN3MHpyYldKNFdTelhERWly?oc=5",
+          "date": "Fri, 18 Dec 2026 21:21:00 GMT",
+          "source_country": "RU",
+          "country": "RU",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "RU",
+          "llm_subject": "Cyberattack on Poland's Orlen ‘almost certainly’ Russian retaliation for sanctio"
+        },
+        {
+          "title": "Medvedev responded Callas to the accusations against Russia and recalled the crisis in Europe - EADaily",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcm1IbnJrcWpmX2xVc1R2aFM3NElzY21CY1JpcGpzbFgwdnE2NmxwSENmUEZTalJhOHJqOTlFa2lZYXVfS1lvQUp3WFlQSlR5NXBWM0N5X1d3U3NQVzVMdHROYUpmclVpc2FIU1lSNENfakUyaVkxLU5KU0lid3k4b1VibWswcUllZGdEa25aeHdEOWRoc0Jud3Z6N2dEY0o4NGI1ZDBZSzFmZ1o5aGxmbDdjaVpPazBXLWNObkRQaFZOQm5YMmpSRzNzaWbSAdABQVVfeXFMTVgxRlF1VUdiOWliZWtvM3NndVRTckMydFk1cjFPcDlTTkR6bFR2WkRZdU1ZZV9veDZoTVZ4SFlubGhfMWhpZTFZVUZhVVVLa2NfdDZuM1V3QWFqWEtNLUQ5RkwwTnVzdnJHb2JJVXZVTlg2VDUtQWZKMmhfdl9jQ3FNd0N0YzZqUXl0eVlXT2dwemNDYXJLV2Nvd1VxblY4SldrOXlFSGVvUUY2NF9aUC15RzFFTlkwbktHQnNDbHJMcEduU09kVGRkUGJscHA0Vg?oc=5",
+          "date": "Sat, 19 Dec 2026 07:08:00 GMT",
+          "source_country": "RU",
+          "country": "RU",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "RU",
+          "llm_subject": "Medvedev responded Callas to the accusations against Russia and recalled the cri"
         }
       ]
     },
@@ -31885,10 +31885,145 @@ window.WTI_DATA = {
     },
     "VE": {
       "name": "Venezuela",
-      "index": 5.82,
-      "raw_score": 3.2,
-      "status": "ELEVATED",
+      "index": 3.87,
+      "raw_score": 1.6,
+      "status": "STABLE",
       "events": [
+        {
+          "title": "Nicolas Maduro urges U.S. judge to end his criminal case - NPR",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTdRd2JsYTVBcjluOHplN1oyNVVVUmxZakhWQ0dPZVZueUJPV2FFR3JKYXI1RHJEQ3NtNUhENWZlanJ1ZExGbVZDaEd2S1k1U2dpcWxPMTZRMDBjbWF5R3hFRGVJWkEyN2RGQVZld3NzUnhaZ2daYy1DLVBKU096YXEtR1VxUDAzSzdNcWotRDRyQWVqckVrWEZZQVhsNlBrREE?oc=5",
+          "date": "Fri, 18 Dec 2026 09:13:17 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Nicolas Maduro urges U.S. judge to end his criminal case - NPR"
+        },
+        {
+          "title": "Why a Cuba operation may not be as clean as the Venezuela raid - CNN",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5va2VYTE9JUG9ac1VYZF84TjA4ME83b0F1aTZYQVVRU3JOdnZ4ekRTQ0NBb0JxSVdWTWx5R010X1o1a1FOWmExcFF6aTYwWXpVM0hCZUxiSXI1c3pScXducG5wOFM1VV9XenpDMHZhRnFJdjVnR0psek9n?oc=5",
+          "date": "Fri, 18 Dec 2026 23:18:22 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Why a Cuba operation may not be as clean as the Venezuela raid - CNN"
+        },
+        {
+          "title": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry - Bloomberg.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVDlEamtmOTdyYTViajJnWGw0Z183UVpVWWpZQ0NCRmNILUlEUUxGQTgzNU83eFc0QkVzVHlQVGYtOXZYekNOSnZ1WDY4a3hmV0JndHZ2OGZWZlAzbFVuRGhTUTl1cmZfZlBNYVZaYy1TalBpMmNaaE42OTRxX09xTWk1eWxveEhyY1VIN1BRLTVuTURtS2lmT1d2U0xMenBWZXU0d0p5eG4xUnd0Y3c?oc=5",
+          "date": "Fri, 18 Dec 2026 16:43:08 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry - Bloomberg.com"
+        },
+        {
+          "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines - Bloomberg.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc25Vc3NxUU5lZkRKYVRkTzdYaVhrRTdORVFCRWp1VWRLS2RtN21EV01qWF9ad2lwS0hMTDl1QlRnUGlCV093R0ZZOFU2UmJLcEdxbHN6b3RuUzlQTWlHcUNCdnFxQzZJRWluTGQyNHVNeG40b1dqZ3JnUHVUcVFvYWFrZE0ycjdza25XbW5HS2ZYUmlvWTBZd1gyVTVWVWkxVHZwSlJYSzZDSjBBN2R2aDQxdGpMYS1WdjMxWW93?oc=5",
+          "date": "Fri, 18 Dec 2026 18:20:23 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines - Bloom"
+        },
+        {
+          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - The Boston Globe",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZWw3ZEEtMkNsVWd0dlJZdXZnang0U2twcHFsUkNVcy1kLXozYmlLYVlXV0lxQkh4WmZ0WFlkRndRRUkxNU9ucm9pMVNsd2FxSVpJQm5HeUs3YXZWTnU1Z0ZjYlMzWnlkTkpuTXMzcDE3YzU0TlE3cVNWTjZlVlhyMzdQVlJWZno5U0U0NnhkMi04b1l4RnJIVQ?oc=5",
+          "date": "Fri, 18 Dec 2026 23:03:58 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s"
+        },
+        {
+          "title": "Venezuela releases general amnesty list; Dinorah Figuera and associates of Machado among the most prominent beneficiaries - صوت الإمارات",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWkpncHNVdXBrSkotU0JXbUJsMXl5SzdUcnBFNVRWTWFMQTB1VV9ub1hKdzlCQzJyOGdaZXRBZWJ0YlZaU3BVTTRaZVhvZTBxTVdTR29GUkowaVdUYkotN1RRRjE2RFQxX2EwbXpmZnBneXIzQXRZdkRRZ1RNTFo4TERwMERMM2VBdlZUbDJLYjE5NFFkMEhIWDhWSXFWREswNXY5aG91TmtveEkxSExreWNsZnp6YkZjbkplei1OX19qSlQybXhnNXUxRmlLMC1jTWVCOHU2eHBXcHlvQ3RkcDJaMnVoeTVsTFh0bm5jdWhhSGhKbGhWR2tObTRrZjZ3M2pFLXZYdw?oc=5",
+          "date": "Sat, 19 Dec 2026 12:41:26 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Venezuela releases general amnesty list; Dinorah Figuera and associates of Macha"
+        },
+        {
+          "title": "ICC unseals first Venezuela warrants, testing Rodríguez and Washington - Yahoo",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd21tV0NOdnJ3QjZielF2eXhZSGdROThNTUxLTXhXSERXNi02aE9vNEEtRUdmMmlYMHQxaVhaR0drQ0p6eFJnYThDcDdWejZMN05FTUJ3SlVQOEFRWG5XX1NuaHZSdUllRTZfeFRkTmhaVnowZGU5RDU4ZzlyODFhSmx5Q3BKUjloNlFGLWVFd2hMa0NpUkxFZWs0S3U?oc=5",
+          "date": "Thu, 17 Dec 2026 23:36:20 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "ICC unseals first Venezuela warrants, testing Rodríguez and Washington - Yahoo"
+        },
+        {
+          "title": "Edmundo González questions the transparency of the release of prisoners in Venezuela - Demócrata",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVzdpVmJWSm9hVFFRekc5eVctYUY2WGFZeHFZT3R3OG90eUJZT3hBeXFuV3BDckRXcWNlbEg2N2ttak1fMi1fSVdraksxNlVQZkpZbWZEamdnZUZTWDZWTm1JX3FHb0stNzhPX1lWdXN0QVFXVFNMdjlKVWFvT3E3YVFPWUJIX29id2ltMHJjZTZQMEFzTkpiT2ctTWdiUzVWR0JmNTJGc0hYOWhneWZuUXh2VXZURlBxRk9tY2p0ZUg4b3U1RkHSAcsBQVVfeXFMT2tkd0Y3RW9Ycm9TWjJ5VFQzdi1hazNnUXRwUlVLWEtHbkdLUndIYmdfQ01UdVl2WkJ1SUtJZGgxOXlsbnJJbWtiVFFFSmhPaFE2YzhvWTE0bVc0Z21rNnNLQlhFbUpzSXJadTFpdGxnOWlwek1TaUxCaXRGT2F1VkpDZUR4LXd2WERiM010VFhLdFBQMUMxcm5VUDA5bG5KempzMXJTMFZMLUxpV0djRGtvYkFudnF4Ny1hQVlRb0x6V0lrcHRiNmNLbUE?oc=5",
+          "date": "Sat, 19 Dec 2026 18:40:32 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Edmundo González questions the transparency of the release of prisoners in Venez"
+        },
+        {
+          "title": "Guyanese among political prisoners released by Venezuela - Demerara Waves Online News- Guyana",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTNqeFlSVEcyV3JLdzU2SzNpMk9tV2ZWVlNrUU1TR3VVSVRabzgyN1NQMDk2Nm9uZU04blFTakJJTHpNbk51MVY0MW54UlI0UnBhaVJ4SUgzeTJoeVJweGZneGh6bWExR2E5X29US3N2VVk0cnRXR1ZYVUs3a3VZaFRMYm1xcTNuRUMzRkR6UnJ3S01QX1RMSG5n?oc=5",
+          "date": "Thu, 17 Dec 2026 23:29:15 GMT",
+          "source_country": "VE",
+          "country": "VE",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "VE",
+          "llm_subject": "Guyanese among political prisoners released by Venezuela - Demerara Waves Online"
+        },
         {
           "title": "Private Briefing on Venezuela’s Macroeconomic Framework - AS/COA",
           "translated_title": null,
@@ -31935,34 +32070,19 @@ window.WTI_DATA = {
           "llm_subject": "US funds eye Telefónica's Venezuelan unit, reportedly worth up to US$375mn - BNa"
         },
         {
-          "title": "The Labyrinth of the Venezuelan Public Debt - CSIS | Center for Strategic and International Studies",
+          "title": "ICC unseals first Venezuela warrants, testing Rodríguez and Washington - IntelliNews",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91SG1zekpKU1lTbVdkT0x2OG1VYVlNVS12bFhMcmprWGh5WXJGUndxWnNPeWpabHFlbUlYUFk4REZhWjBjR2FucVRvdEdnZGpDMEdSbngxLXN1emNmbHZqYlF4T2RoMTBzanFNa1F6QQ?oc=5",
-          "date": "Thu, 17 Dec 2026 15:14:59 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTk2VnNCaFpZRzN1Nll1NXZ3LUF3ZC1RUEVLQXR5Y0R4Sm1oR3B1SkpQaDNxemNaT1U1ZFRta0JjZlZacTl0TGMybWlmd216NWNmZDdvSEFTdlYxeFJvdUNaaU5fSkZGSEVlRXotLUItMEQ0cjBJejc0NERXaWtHdjBnNU5ZMUdSeWgtaDVPS2lMYkIySnY2MXVtbWg2ZHc?oc=5",
+          "date": "Thu, 17 Dec 2026 23:14:18 GMT",
           "source_country": "VE",
           "country": "VE",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "VE",
-          "llm_subject": "The Labyrinth of the Venezuelan Public Debt - CSIS | Center for Strategic and In"
-        },
-        {
-          "title": "Venezuela demands Bank of England return gold \"to workers\" - IntelliNews",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjVwSm5JVVlfb0I0WC15TURBZXBmNE16ZjdNT2xTZUxOVGxxSXgzNlh1aHBLNEY3WXl1c3luRllvdXUyajNKWXQxYV9VMWp4UlF3ZVI4YUR1ekdXRHNVaVdzMXlHR0tkcE1sblgtWHNuSDU0SFcwWHRmb29SMFpUdjdzdFJmU1N4bTN1UkxR?oc=5",
-          "date": "Fri, 18 Dec 2026 14:56:47 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "Venezuela demands Bank of England return gold \"to workers\" - IntelliNews"
+          "llm_subject": "ICC unseals first Venezuela warrants, testing Rodríguez and Washington - Intelli"
         },
         {
           "title": "Venezuela Energy Awards Open Nominations Ahead of Venezuela Energy Week (VEW) 2027 Gala - Africa.com",
@@ -31980,36 +32100,6 @@ window.WTI_DATA = {
           "llm_subject": "Venezuela Energy Awards Open Nominations Ahead of Venezuela Energy Week (VEW) 20"
         },
         {
-          "title": "ICC unseals first Venezuela warrants, testing Rodríguez and Washington - IntelliNews",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTk2VnNCaFpZRzN1Nll1NXZ3LUF3ZC1RUEVLQXR5Y0R4Sm1oR3B1SkpQaDNxemNaT1U1ZFRta0JjZlZacTl0TGMybWlmd216NWNmZDdvSEFTdlYxeFJvdUNaaU5fSkZGSEVlRXotLUItMEQ0cjBJejc0NERXaWtHdjBnNU5ZMUdSeWgtaDVPS2lMYkIySnY2MXVtbWg2ZHc?oc=5",
-          "date": "Thu, 17 Dec 2026 23:14:18 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "ICC unseals first Venezuela warrants, testing Rodríguez and Washington - Intelli"
-        },
-        {
-          "title": "Venezuela begins preparations for Christmas - TV BRICS",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qM2hMM0xma3dPN1pmYmpFelM4bFV4UDJnN2x3RWdLTVBUZFU1SXlqR0tZd3JjYzAxcWdMRXlaOVJoblhOa0FZTEQ5NVZGbDU1RVpadHBWcVpZSnI1T2tncGJoVEIwLWloYkJSZjdRNFl0LW1Eb3RMYU9CekwzQQ?oc=5",
-          "date": "Thu, 17 Dec 2026 21:00:00 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "Venezuela begins preparations for Christmas - TV BRICS"
-        },
-        {
           "title": "Karpowership to supply 200 MW of floating power to Venezuela - MedyaPress",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTJXb0pOT2xYMldsN2g0TkRCOGdXMmd2c3J1UHlWeEUxdzdUN1M5MS1oYlJLZFdCcU9JNmhXVXJ4S3I1WElZN2RnSjlReFhtZGJ4NGVUTWZvb3B0R2R1NDg5UFhQcWZkY3hUejBkZmVlQ0p5TWdhbldDVG04Qml6b0lqUFEzNHVpTkJndw?oc=5",
@@ -32023,96 +32113,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "VE",
           "llm_subject": "Karpowership to supply 200 MW of floating power to Venezuela - MedyaPress"
-        },
-        {
-          "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials - The New York Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXlZM3FsSThCYW96ekUxUk5TcVVHU003U19VdW5LaFZyOHNhdjhIcTBmeVFtS1M1Z0hvdlN6S2wwYXJPR2YycEVvSDVCa3JwOXdmVFprMm5Cb0diT3JlbUJKZHk4bWktSUhiSDctbFdzLUpFbEhlVU9adDQ3dUVoTUMtWjlLMUd0YXl6Sw?oc=5",
-          "date": "Thu, 17 Dec 2026 17:34:05 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials - The New "
-        },
-        {
-          "title": "ICC seeks arrest of senior Venezuelan officials over alleged crimes against humanity - Reuters",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZTc1SjV1NTVBVFQ4LTh4aU1sY3lOT0dkZHViaWc1eWdJQnJ0ZXBQdDBWaHR6OThTUV9RdWQ2cUNHMmtKdzJnNTF1aG1GYjRHYkpZYWVTMmRxUV9FaEdnVGNZZ0UxUVRYZi1uZlh3czQwRmdMd3VWTGV6elNWNVVvd29CTjhSbnR4Y0dRV1R4R2xqSmhrNDVGNlZOdzJxS09fQ1NESnp3d1l6Ql8xcGdZeS1lZWhBaDNMX0cw?oc=5",
-          "date": "Thu, 17 Dec 2026 14:51:25 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "ICC seeks arrest of senior Venezuelan officials over alleged crimes against huma"
-        },
-        {
-          "title": "Guyana wants Brazil and Venezuela to help tackle armed gangs threatening its gold-mining districts - Latin Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWkhQdnhGbFMyUUtvYmdnSDdyMGtIaDRVQ1RDaVlLNkx0cUhOeGpPSEhNbFlvQmQtcngzcWJLUE1vbTlfT3JCcUFvY2cwZDgyVmJqejM4dFlrSFBTSG9JbmF4T3Zjc0xGRS16MzI3Q0R5a21fY3lSRXQyalNjZGdnT3FtZ1ozUmU0RUtCN2pVWkFPLTZ0?oc=5",
-          "date": "Thu, 17 Dec 2026 16:35:54 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "Guyana wants Brazil and Venezuela to help tackle armed gangs threatening its gol"
-        },
-        {
-          "title": "ICC unseals arrest warrants two Venezuelan security officials - Euronews",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVNnTlFBR1VHbXFQbHFaVkphT1g2Q1R5bk9lbTJUaHc1X0tYVkN1YkU3ZmwxYzMzaEdoRF9oQTdDN185WHRzRTVma0dTSUVUN1Q0MlZFVTVEeDV1ODRkcDFSejJ5dFIwdnNIdy1YV0VDMDhKbjI3Vzc4cTYtWTNMQ2RPX2FJQ1A3eWRjTEhkT2hFY29UVXM5V0l5NGdLY2hBOEJLektKY0pfLTJpODRmd1dZWmZaajBLcDlVVGFMVTZ0Wnc?oc=5",
-          "date": "Thu, 17 Dec 2026 18:46:39 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "ICC unseals arrest warrants two Venezuelan security officials - Euronews"
-        },
-        {
-          "title": "ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe - ABC News - Breaking News, Latest News and Videos",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHc4VG1CVW1ZTnRCdlZOMDJOWF9EWG9USnhYaFdUMEdwR05JaHY1ZThhVmpnUDRrd19TdmdnUDcyVnhFS2pYa2ZXVlNwSDR4NW5TWFZ1bzNJOFIwb2NTU3Q1RE90VkN4RF85ZnZHNTdnUkhyM084TU43V0lWd3VPREF0eVBvTmNPbnBGQ09kX2VMeWFUdEZoRGc1M1hoM1JtM0ppRVlwckJRcy1VUHhqWdIBtgFBVV95cUxQSmdsWFRlY18zLVFGaXpaVlJxclVIU180YU03SnllalVvZXdZZzlMQk5yZ0FxTjl4TjJZLWVuMFhWdFROQTV2ZnRLX2hKbzctWnd1MWM0NExaLW90YXBmbW5wRmMzbjNpcG9DWDY2RUxvQlp5T0plcEVDWFR4YUVZM3VrZ3JGZHUyNU5rdXJ6MDZzNjg1YkdWTFVWRTJMNjdhUDl4SV8yNlRjZnE3M1R4U1p0cGxxUQ?oc=5",
-          "date": "Thu, 17 Dec 2026 14:22:33 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanit"
-        },
-        {
-          "title": "ICC Prosecutor on Arrest Warrants for Two Senior Venezuelan Security Officials - Military.com",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN3dLeDlNSkdBWVJKRFRaYzJIckVpelBWVEhOMVhMVmRkMjBSQjl2U3U0QTlXNDg3Z1BMU0pWTGlUejRvbTFHYlIzdklXU3E2dko1bDYzSDRuSUhVd1NiYmM2eTRSV1ppT2tyS0thbWh1eU5VTGpEZDlTYTFiaDZrZ09LN2V0dFppOG5FZnRjclcza0p5SlJfUDdlWkRZa0JDUWV3OFNSQktnRlFXdUE?oc=5",
-          "date": "Fri, 18 Dec 2026 12:26:06 GMT",
-          "source_country": "VE",
-          "country": "VE",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "VE",
-          "llm_subject": "ICC Prosecutor on Arrest Warrants for Two Senior Venezuelan Security Officials -"
         }
       ]
     },
@@ -32404,25 +32404,10 @@ window.WTI_DATA = {
     },
     "CA": {
       "name": "Canada",
-      "index": 3.67,
-      "raw_score": 1.47,
-      "status": "STABLE",
+      "index": 5.02,
+      "raw_score": 2.47,
+      "status": "ELEVATED",
       "events": [
-        {
-          "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks - CNN",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA?oc=5",
-          "date": "Thu, 17 Dec 2026 22:23:24 GMT",
-          "source_country": "CA",
-          "country": "CA",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CA",
-          "llm_subject": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks - CNN"
-        },
         {
           "title": "'Credibility can be destroyed in minutes': How 2026 reshaped Canada's sense of security - Yahoo News Canada",
           "translated_title": null,
@@ -32439,10 +32424,10 @@ window.WTI_DATA = {
           "llm_subject": "'Credibility can be destroyed in minutes': How 2026 reshaped Canada's sense of s"
         },
         {
-          "title": "'We are leaving Canada' — Windscribe to relocate to protect users' privacy after Bill C-22 becomes law - TechRadar",
+          "title": "Three experts on cybersecurity say the key is to prepare, not panic - National Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOC1qS2tiU2FCelRkdzRfdFhEdzJILURGcUtjaXV3TVdsZUtTejEyc25HaFdXano0Z3N5M2pScW1Nek9JYW15cVFuenIyVVphaHBJbEZqemJ5QTY3dUdmTFRYY2pTYXhSaVVxblI4TDlVdlJISjNOczNRQnV0ZGp0aG5aczVKLWRPMzNPUWtKRmlxcGJtNWkxU2VVMkt0VzNxRFlPNV9iTVdrTlgxMzZBek9oc3c0eDhvRmZoVlpYN3JrRjBpYmFTZ3RSclpaSER4ZXA3M2FsSFhVNmJjVXBKai13?oc=5",
-          "date": "Thu, 17 Dec 2026 14:54:22 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWxuZVdndXhQbzJtYVB4eWcxblhuZlBmeGtJX195UEg0bmMtNWNwN3BZNGFOTnFrWjN1ODVrMnFhUGl6RDg0aFdMMTZINnNsUnY2bkFtZEV6MWpMbC1BQnRONVFqU3p5RTRwejJFVVdTaVVjUjl5QzBYV0NPV2lFTGZBSzQtandpVzFEdVVRSGdPYW40c1BXZWt6MFZaSEQwWkZIZEhGOA?oc=5",
+          "date": "Sat, 19 Dec 2026 14:42:43 GMT",
           "source_country": "CA",
           "country": "CA",
           "category": "neutral",
@@ -32451,13 +32436,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CA",
-          "llm_subject": "'We are leaving Canada' — Windscribe to relocate to protect users' privacy after"
+          "llm_subject": "Three experts on cybersecurity say the key is to prepare, not panic - National P"
         },
         {
-          "title": "Bag tag switching fears spur baggage security changes at Canadian airports - Yahoo News Canada",
+          "title": "VPN Company Windscribe Leaves Canada, and Trolls Canada, Over Surveillance - Gizmodo",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GYXVZOVBaeDAzWFItQ0ZTdjR6QlFHQ2FzYUMza1dPQ3k2MlJ2VmhUci1MdDQzbDRQcFNkRWNVR3NjMWNqcWhJdGhjTlAtY2F0MWNEZkRUbm9zY0F4RUZsdGRUTFhhdkJvNmN5QWFEb1ZteS1jazBTXw?oc=5",
-          "date": "Thu, 17 Dec 2026 18:04:01 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHZ0ZlRSMWRqUEk1VlpQUXp6a3pmOHVaNEd2WnBoM21xZ3pMdmNKR0x5alF4bFBwaUlDVjZQYVdrLTItMkxiUkJWLW01NjhLSXpmVjhWX0xMbnNBNXQ0RUdDdzZsWWhBRzNhU255QmFzMVhSbFgyZjNRendjTjZlZmF6TnR3RW5GaXdkZjh5aUtfaFlLWmpMTUtJYVJ4YmJuUTkxMWd3?oc=5",
+          "date": "Sat, 19 Dec 2026 15:00:28 GMT",
           "source_country": "CA",
           "country": "CA",
           "category": "neutral",
@@ -32466,7 +32451,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CA",
-          "llm_subject": "Bag tag switching fears spur baggage security changes at Canadian airports - Yah"
+          "llm_subject": "VPN Company Windscribe Leaves Canada, and Trolls Canada, Over Surveillance - Giz"
         },
         {
           "title": "Collective Resilience: EU–Canada Security and Defence Partnership Against Hybrid Threats - Intereconomics | Review of European Economic Policy",
@@ -32514,10 +32499,10 @@ window.WTI_DATA = {
           "llm_subject": "India-Canada Security Reset Renews Focus on Extraditions - IndiaWest"
         },
         {
-          "title": "Competition Scrutiny is Moving Beyond the Grocery Checkout - Food Security and the Law IV - JD Supra",
+          "title": "Canada Flags 3 Cyber Risks: AI, Foreign Tech, China - shattered.io",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejdLQWJaNlphZWhTTVgycC1Oa2dRNGk4Rm92ekJhalI0NVBrMXNjWmU2WENOTkJvN2w4SjVhS0RBRDRSMHFWWXRFSTZ2TFBucno3WG5BRHJlV21CZkFZV0U3cjZTN2NVbWpCU2VVeE5xUTJMMWpYVkt4X0hGNU1EWTZTWDM2X00?oc=5",
-          "date": "Fri, 18 Dec 2026 15:43:01 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXF1Tkx0YU5iV05IQXZrVUNhbnZNTW5JamRjMTRvdnlwRnR6d2F2VjFEbGlOV1lIY0FjeHZSZHVUYVVDYlpGV1RHOGdRa2gzSm5lRjVyVEMxYkM4U1hfSjI4cmd6cnFrV2Nld3ZCSlRmWXdRZWdCbnFnU1FBSkppVW1qZldKbklybEJWMFJOYjFnejVTQnBiNA?oc=5",
+          "date": "Fri, 18 Dec 2026 10:17:54 GMT",
           "source_country": "CA",
           "country": "CA",
           "category": "neutral",
@@ -32526,52 +32511,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CA",
-          "llm_subject": "Competition Scrutiny is Moving Beyond the Grocery Checkout - Food Security and t"
-        },
-        {
-          "title": "Canada’s Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis - Open Canada",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOejJpRF8zcEJCSTdpa3RKNHd2U1hxazF6Y0pXcllkbXNEZHRqMEVUaU9GYjRhbGxOclptdnAxVTRucnN4M3JWLWNyc1drVlcteGphOG9TLThTVG5GdjQwMmFrcmJ6b0YtbnNwbEJxUG1MYlNjQUtPYXdlcFUwNEhsakVzWHZSVHJ6YUdDaGQtcVJSSnRvQWNtOUFBWTV3U1k?oc=5",
-          "date": "Fri, 18 Dec 2026 19:55:11 GMT",
-          "source_country": "CA",
-          "country": "CA",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CA",
-          "llm_subject": "Canada’s Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis - O"
-        },
-        {
-          "title": "Canada issues checklist for residents to prepare for possible ‘digital disruption' - NBC 5 Chicago",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOTdXd0NraE9hM1psaWtDcWgwZ3dNMzlITXU1V1A2UUR0Tk5rblMwNkNSaUJTbDFkMmRhS3VuRDlSUVBpU052S0xxejdtcGdrR3FRWVpCZGdDX1FnWEpZV3ZkNzRqbzN0ZndIdXRIWVM1aGloN1Z3cmdWcmhKODhLWlBjYmtSTWFYZjliVmItellReTJKYXhJck1pMUMtRi1VRURnaFpUdFkteF9tWS1MTThsaDFFQUtQenFabTRocHdac1JrZWfSAc4BQVVfeXFMUGFscTRRa0ZWZnNJTmswTi1mWVI1bzQzWFdTRGRsc0FfczM1UTF6YUdsNmVER2tWU1ZKT1lTRlZGeTVKa1ZTVXVQa2I0SXZGUDlWV0pSaGJtUHJKRjRmaFVFMEtCbER5QVBsOHVpRkxXSUxrNTJMRjRHWDBfaWR3R3NVamR5UFNCZ0VhT0JnR3lJb0kzNnJrOWstcmpEcGQ3TkduMG1BcDlSRlNWRjlmdzFWeTJkMVVxZ2VqWHJUaVk4V05KbGEyNjZRY0FBZnc?oc=5",
-          "date": "Thu, 17 Dec 2026 20:44:24 GMT",
-          "source_country": "CA",
-          "country": "CA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CA",
-          "llm_subject": "Canada issues checklist for residents to prepare for possible ‘digital disruptio"
-        },
-        {
-          "title": "Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security - Prime Minister of Canada",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHFjbDc5NWtqZkVYcHFVNGw2ZjR5aFVuQ2Q4UlB3d0hHeldDdXoyR29BU3VnU0t0MnV1RTFiXzl1QjRCbEF2aEViMUt6SXgzOXppZmNIVlExTXpScWtKZnJMRnN3b2pfN3VxRjVYVlM3cXNqQ2h5eVlqMWhsVks0YW1lMUhHTTZtRWllS1JleE5TdkZBOVJQRVBTTmNyX3ZjR2Q4X3B6SGRxVE92WFV0YVZKODBGZw?oc=5",
-          "date": "Thu, 17 Dec 2026 15:00:00 GMT",
-          "source_country": "CA",
-          "country": "CA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CA",
-          "llm_subject": "Prime Minister Carney launches Economic Partnership Framework with Singapore to "
+          "llm_subject": "Canada Flags 3 Cyber Risks: AI, Foreign Tech, China - shattered.io"
         },
         {
           "title": "Mergers and Acquisitions in Canada’s Defence Sector: Trends and Outlook - Dentons",
@@ -32589,34 +32529,19 @@ window.WTI_DATA = {
           "llm_subject": "Mergers and Acquisitions in Canada’s Defence Sector: Trends and Outlook - Denton"
         },
         {
-          "title": "Canada Flags 3 Cyber Risks: AI, Foreign Tech, China - shattered.io",
+          "title": "Canada’s Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis - Open Canada",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXF1Tkx0YU5iV05IQXZrVUNhbnZNTW5JamRjMTRvdnlwRnR6d2F2VjFEbGlOV1lIY0FjeHZSZHVUYVVDYlpGV1RHOGdRa2gzSm5lRjVyVEMxYkM4U1hfSjI4cmd6cnFrV2Nld3ZCSlRmWXdRZWdCbnFnU1FBSkppVW1qZldKbklybEJWMFJOYjFnejVTQnBiNA?oc=5",
-          "date": "Fri, 18 Dec 2026 10:17:54 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOejJpRF8zcEJCSTdpa3RKNHd2U1hxazF6Y0pXcllkbXNEZHRqMEVUaU9GYjRhbGxOclptdnAxVTRucnN4M3JWLWNyc1drVlcteGphOG9TLThTVG5GdjQwMmFrcmJ6b0YtbnNwbEJxUG1MYlNjQUtPYXdlcFUwNEhsakVzWHZSVHJ6YUdDaGQtcVJSSnRvQWNtOUFBWTV3U1k?oc=5",
+          "date": "Fri, 18 Dec 2026 19:55:11 GMT",
           "source_country": "CA",
           "country": "CA",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CA",
-          "llm_subject": "Canada Flags 3 Cyber Risks: AI, Foreign Tech, China - shattered.io"
-        },
-        {
-          "title": "Manipulated video falsely announces Canadian security measures targeting Indians - Yahoo",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWlrcGc4Njk4aDc5Q1VsalE5RU45RVZ3N2p5WEwxZGtjV1RsQ0lfTGlTOVpmbWw2UTZ5Zm5YQmdEY2VkZzBLb1MzeVY0ZEZ1T1ZKdmU1TE53VDJzYmpldURUNU42MUZrcjRobDRSeGVybWw1Nm15NHphb2hycy01dUlGeWpyajJVRjViVzM5RVhaVk5PSnc?oc=5",
-          "date": "Thu, 17 Dec 2026 20:25:43 GMT",
-          "source_country": "CA",
-          "country": "CA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CA",
-          "llm_subject": "Manipulated video falsely announces Canadian security measures targeting Indians"
+          "llm_subject": "Canada’s Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis - O"
         },
         {
           "title": "Canada Tells Households to Stock Cash Over Russian, Chinese AI-Driven Cyber Threats - The SOFX Report",
@@ -32632,6 +32557,81 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CA",
           "llm_subject": "Canada Tells Households to Stock Cash Over Russian, Chinese AI-Driven Cyber Thre"
+        },
+        {
+          "title": "Canada issues Cyber Attack preparedness Checklist: 12 Steps to stay safe during Digital Disruptions - Cybersecurity Insiders",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHRJcm12NnpHalNsYmVTdXhlS2gxWFNVTHFVc2t1YkQxMXdyTlp4NmgzaTNONlFNTUdyejJlSVJzWDhDRHNhUnNHbVFzOVlJWjB6VEtzQVlxTzkwZU1lTlpsdzVfYWRNNkFyME5hSTFGWmJEQTR0MTJRcnNOeDlBYnNibWdSZFJseUFZVG92bGtDeS1LSXpIQU9mQ1d3bnY2OEM5dnFseE9vQ1Z0aW1xLWpqU0ZKUkxyN2tmZVMzTlVfaks5VkYwWWgzZW00YW9kTC1QSA?oc=5",
+          "date": "Fri, 18 Dec 2026 05:52:33 GMT",
+          "source_country": "CA",
+          "country": "CA",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CA",
+          "llm_subject": "Canada issues Cyber Attack preparedness Checklist: 12 Steps to stay safe during "
+        },
+        {
+          "title": "Proton VPN halts Canadian infrastructure investment and warns of server exit over Bill C-22 - TechRadar",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRG54V3dBU01xSmNsMVdaREV3SWhfYlFvNWJOLXJETWYzMGhXaUw3VnJFaUc5dXZWSWxycWdjcS1vTUtDdG1YUHpZM2xyRy0wREpvdkZjazZsNnpyU0tfRTdOTDl0VjBNLWE2VEhPT0lNVlRoTEtvWWZIRFc5cHRwbHlvOTJGSU80Vk56UG85ZzZXTF9UNDdkZWc0ME1leXpMWXg4OGJ3MTlndDVZWGFJMU51Ung0TFhVY0RnclJia3FRd2dZQ2N0S1AySmRwYzBUNlpwXzRTRHYyQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 14:18:38 GMT",
+          "source_country": "CA",
+          "country": "CA",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CA",
+          "llm_subject": "Proton VPN halts Canadian infrastructure investment and warns of server exit ove"
+        },
+        {
+          "title": "Canada suggests Iran link to Toronto shootings, offers few details - Al Jazeera",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcnhVU1pVblRYMGNPZDgydTJlckhvV1FMVUd5TEtVVi1CNzJaYklkRXRKRjNlNzJTVlcyMHhXc0dqV0dJYm5DX1VweDlnTXRfb1hvX05RSzRUY3EzQjFaaGVjSDhKRmM1bXhTV1I0OVpXUS13OVdvVTlleTc0VHNtRWI4X0R2bjl6S2FrVHBqaHpIeXJNeHJubmlfaGROVDEwUUJFa3R0QlJGU0HSAbABQVVfeXFMTVMtWUNyeVdxQzhqTzFFakN3M3V4VFMxUFo4Q0dUMFJLY1prdnB5R1JzSXd2cGJBWGYxSjVxUmdxQmNIZWl2RU1GNTJqOXliSVB5SkVjeVd0ZHphVm0zQ2xfcHJmb0pBRDhXaC1IQ0JzWVBJVmlTRnJBZW4xaElOSHk3RkJGVWZnZGtjM09aNjBhX1ZnQkVQZnJXT05Ublh3NWFFVmRYQzlKQkVCX2xwT1g?oc=5",
+          "date": "Fri, 18 Dec 2026 01:29:55 GMT",
+          "source_country": "CA",
+          "country": "CA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CA",
+          "llm_subject": "Canada suggests Iran link to Toronto shootings, offers few details - Al Jazeera"
+        },
+        {
+          "title": "AI Cyber Attacks trigger surge in Cyber Insurance Claims across the US and Canada - Cybersecurity Insiders",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSzhPV1p1Y1ZWZ3RhRFNDVU1PbTdOMjFJUFRlQWxvRUI5empqbmE5LWlXYk9ESC1odm50T0VacmpieVFIS3JOcC1MdnFycktDNGg5RFVqakF0VTVFNUVOcUdBT3p0OUpMZFhobXNBbnBFV2IxdVdxcjE3elFfWFY2WEJ1VXM5elpjQjR5S1FrbE0zUEtTWnFacFlhRzRmNTNPS2UzQTV4dnVuVHhRZ1h4bGF5YlU3SjljbU4wUGlB?oc=5",
+          "date": "Fri, 18 Dec 2026 15:22:34 GMT",
+          "source_country": "CA",
+          "country": "CA",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CA",
+          "llm_subject": "AI Cyber Attacks trigger surge in Cyber Insurance Claims across the US and Canad"
+        },
+        {
+          "title": "Canada Spy Chief Omits India From Speech, Says Vigilance Holds - IndiaWest",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0JtZnRRTFUzSTlueVg1eFE1ck1uZUJlMGFEMXp3YWdWUlAwdmo0SUI0TWlQZUNjVDZFX1VxTWQwZW5DZ0wwRDZzQ0hCMlNqTUF2NnNCZjdqX2hFRWRjNk1DZDRUd0o5MndneFFpZUx6OFI5QlVXYXk4clYyNXdVRzJ2bzlxb1J5M0dlYVFjMjJ0SGl0dEtR?oc=5",
+          "date": "Fri, 18 Dec 2026 18:11:34 GMT",
+          "source_country": "CA",
+          "country": "CA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CA",
+          "llm_subject": "Canada Spy Chief Omits India From Speech, Says Vigilance Holds - IndiaWest"
         }
       ]
     },
@@ -32840,10 +32840,55 @@ window.WTI_DATA = {
     },
     "DZ": {
       "name": "Algeria",
-      "index": 2.08,
-      "raw_score": 0.53,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
+        {
+          "title": "Algerian Official Urges African Technology Cooperation - Oz Arab Media",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZEFtZWd1VVltd3VOSk9TZlpvMU1JLVBzSVk2QjYzeDA4LVRsNklrYlZsNjVyc1hhRXM3TVhiSE5BTTRaZ25aaXFQbTkzUEJGNnNxX1VXb21mbGNWaFVZRWgySTZqN19pc1otaW82ZjJaeGFKNzEtX0pkV0RwVXEyNUt3?oc=5",
+          "date": "Sat, 19 Dec 2026 19:27:00 GMT",
+          "source_country": "DZ",
+          "country": "DZ",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DZ",
+          "llm_subject": "Algerian Official Urges African Technology Cooperation - Oz Arab Media"
+        },
+        {
+          "title": "President Tebboune commends Algeria's progress across industrial segments, technological innovation - وكالة الأنباء الجزائرية",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGNiZHktalRJZmczcjdBeVp1LUJfdGkzR3k5ZVJjazVkZXpXaW43R1RTZm9aMExVNDlHaTBkb2EzU2ViT3EyUDJaRjBVa2NET2RMRWlkeVJ1eE5RbG5BVzR6VGt6ZEZMam4xOUE4aUhVYkVscTVDbzJVSDRKc1FPT1UxcEhaXzBVQ0k0WFI5aHA0WUxwbGZSSnlrYjZiLVdzZkZDNm40RVZpWWZJdHRRQXNUd2FxN2IwZm1KNHh1Rk1KUEMyQ21vdVVONXQ0cWRSY0xiU3ExRGRGdnl2NlE?oc=5",
+          "date": "Sat, 19 Dec 2026 19:44:00 GMT",
+          "source_country": "DZ",
+          "country": "DZ",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DZ",
+          "llm_subject": "President Tebboune commends Algeria's progress across industrial segments, techn"
+        },
+        {
+          "title": "African Dialogue on Scientific Research and Innovation: Baddari Highlights the Importance of Building a Strong African Economy Based on Innovation and Creativity - الإذاعة الجزائرية |",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pRFdRcklVMktpN0J4NzEzMlczcTZEUTNqd25nT3JYSFJZQkE4akxhOWkwRk4tSVB3ZVptOTNrSUtaLThZY3JWNGU4YU4wc1RyR2JaR2dB?oc=5",
+          "date": "Sat, 19 Dec 2026 15:52:18 GMT",
+          "source_country": "DZ",
+          "country": "DZ",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DZ",
+          "llm_subject": "African Dialogue on Scientific Research and Innovation: Baddari Highlights the I"
+        },
         {
           "title": "Algeria-Tunisia: Strengthening Customs Coordination in Combating Land Smuggling and Commercial Fraud - الإذاعة الجزائرية |",
           "translated_title": null,
@@ -32875,21 +32920,6 @@ window.WTI_DATA = {
           "llm_subject": "Launch of the Proceedings of the African Dialogue on National Policies for Scien"
         },
         {
-          "title": "2027 to mark genuine economic take-off for Algeria - وكالة الأنباء الجزائرية",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONDduUWxKZm4zcElvQmdRQXpWQmZESEZWN3Z5eVFFSTJsdkxVVTAwSC1FblBJNEl0MEtDRmplUXBFckpzTjd6VF9yTktaSVZsNFBhSkVWbWU2WEZheDNPcWhTOVVBN3JzQ0g4d1cxeWowcTFpdzVhaGJVSEdaM2tsTVM4bEIxMHM2TzBPX21PZTZQb2JQdjJzT0R5V1hNZw?oc=5",
-          "date": "Thu, 17 Dec 2026 16:56:00 GMT",
-          "source_country": "DZ",
-          "country": "DZ",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DZ",
-          "llm_subject": "2027 to mark genuine economic take-off for Algeria - وكالة الأنباء الجزائرية"
-        },
-        {
           "title": "Attaf Holds Talks in Brussels with the European Commissioner for Trade and Economic Security, Interinstitutional Relations and Transparency - الإذاعة الجزائرية |",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0c2ZKWU5UekZLVkEzdlZuY24tTjBtNHRKNm9fSmIyTWFGeGlaeXVZLU5iZDRsRExkaXJoMFdaYmtjT0dTcDFwUEQ2bXgyRGhLeGs0M21n?oc=5",
@@ -32903,36 +32933,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DZ",
           "llm_subject": "Attaf Holds Talks in Brussels with the European Commissioner for Trade and Econo"
-        },
-        {
-          "title": "President of the Republic tours stands at 34th Algerian Production Fair - وكالة الأنباء الجزائرية",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObW8xVFNTLXdXVFRJMzNaN3dJR0V0WDVxdTV6TWN3TEdvUW5fTUdCMkRtS2o4OHhCOVBGZUl6bVAxZjI0NjN0ZGo4T3NJdVhZZE5vRkl3RXRybnhqbGFZZ1pFQlAwQTlObDJ6N0l4NjlLel94SDh2dzFlaFJLNzQtZ1llSUJURExMX1FCRDVGRG5TdmxmbTdfY1VDNk5pNDB2QkNKQjBENlJLV0k5eUNJWFFSc1ZQUjJjV3c?oc=5",
-          "date": "Fri, 18 Dec 2026 17:54:00 GMT",
-          "source_country": "DZ",
-          "country": "DZ",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DZ",
-          "llm_subject": "President of the Republic tours stands at 34th Algerian Production Fair - وكالة "
-        },
-        {
-          "title": "Opening Export Prospects for Algerian Enterprises Toward Africa: Topic of a Forum in Algiers - الإذاعة الجزائرية |",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZmFkUjlDQkJ1LUxjdW5aM21mSl81V0lNd2JVbDZoaTdZeXNKNnFHLThqNHBxdXAxb2VkSXRKUzQ3Ry1tT19hbUZ4OWxQSERINVc4c3JB?oc=5",
-          "date": "Fri, 18 Dec 2026 17:13:44 GMT",
-          "source_country": "DZ",
-          "country": "DZ",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DZ",
-          "llm_subject": "Opening Export Prospects for Algerian Enterprises Toward Africa: Topic of a Foru"
         },
         {
           "title": "President of the Republic Visits Various Pavilions of the 34th edition of the Algerian Production Fair - الإذاعة الجزائرية |",
@@ -32965,10 +32965,10 @@ window.WTI_DATA = {
           "llm_subject": "Africa Needs Stronger Cooperation in Technology, Start-Up Development: Algerian "
         },
         {
-          "title": "President Tebboune highlights Algeria's standing on globale stage - وكالة الأنباء الجزائرية",
+          "title": "President of the Republic tours stands at 34th Algerian Production Fair - وكالة الأنباء الجزائرية",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPenk2RG9nTno4NWw1M1p4dThCdlJCTnc1bjRCUHF5ZGdmd2JoVVhlenFmLTZlYmtrTmw1X3ZpWUN6YnBXWlVkQ0NFenpVa3dJS056LVpldUlpTXIwcl9ZNHhzSlpKelJVSnkxS294Zk9TaU5IU0t4UHRGY3o2VVJZTWZ1TFhmenpXRWpyUU9oaThORnJlSkVTQnhuWW11X0NjRnRnV0RIdktVZkpVZFJlUFR3?oc=5",
-          "date": "Thu, 17 Dec 2026 15:22:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObW8xVFNTLXdXVFRJMzNaN3dJR0V0WDVxdTV6TWN3TEdvUW5fTUdCMkRtS2o4OHhCOVBGZUl6bVAxZjI0NjN0ZGo4T3NJdVhZZE5vRkl3RXRybnhqbGFZZ1pFQlAwQTlObDJ6N0l4NjlLel94SDh2dzFlaFJLNzQtZ1llSUJURExMX1FCRDVGRG5TdmxmbTdfY1VDNk5pNDB2QkNKQjBENlJLV0k5eUNJWFFSc1ZQUjJjV3c?oc=5",
+          "date": "Fri, 18 Dec 2026 17:54:00 GMT",
           "source_country": "DZ",
           "country": "DZ",
           "category": "neutral",
@@ -32977,7 +32977,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DZ",
-          "llm_subject": "President Tebboune highlights Algeria's standing on globale stage - وكالة الأنبا"
+          "llm_subject": "President of the Republic tours stands at 34th Algerian Production Fair - وكالة "
+        },
+        {
+          "title": "Adrar Hosts the Eighth edition of the International Sahara Tourism Festival with Broad International Participation - الإذاعة الجزائرية |",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50WmplSGpHWU1ya1AxQlV5SlBwclE1X2tHUFlHRWdtSlJZWXdfcWRVRDA0ekVOeDZaSzVzWjBtMXJPcDhnSHpoRDlTM0lxNjVwSk5nUnp3?oc=5",
+          "date": "Sat, 19 Dec 2026 16:14:00 GMT",
+          "source_country": "DZ",
+          "country": "DZ",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DZ",
+          "llm_subject": "Adrar Hosts the Eighth edition of the International Sahara Tourism Festival with"
         },
         {
           "title": "Kouidri stresses importance of localizing innovative therapies - وكالة الأنباء الجزائرية",
@@ -32995,36 +33010,6 @@ window.WTI_DATA = {
           "llm_subject": "Kouidri stresses importance of localizing innovative therapies - وكالة الأنباء ا"
         },
         {
-          "title": "President Tebboune affirms youth's role in State renewal, governance modernization (ROUNDUP) - وكالة الأنباء الجزائرية",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUng4UXFaTE9KN3RvR1QxYkVqcmVWOEExbW12clYxNzlkNVJlWXBwbHpUSzZvVzVpLVM3aDRuaThmYWFqX2FFMVBoTDFsZTJOelY0VVJUa0F3Y3h2aGhkRjZVMHpQa3cwZldLWHZYU2JVT0JrMF9SNnR0ME1kRlZFcFdNSEZnM1FnemZwNDdwNk9IRzJrVGlnUkpQSEFoT0pXSnFXcHJVWS04Mi1wV0E0WTltNlV1NHJldEhmZWxELWszT3hXNmo2VnNQSHR0VXBEc3c?oc=5",
-          "date": "Thu, 17 Dec 2026 18:02:00 GMT",
-          "source_country": "DZ",
-          "country": "DZ",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DZ",
-          "llm_subject": "President Tebboune affirms youth's role in State renewal, governance modernizati"
-        },
-        {
-          "title": "President Tebboune Opens Algeria’s 34th Production Fair as Record 803 Companies Showcase National Industry - دزاير تيوب",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUUdqSFlNSndiOVZiZ212R0dQNUhUTW1Ybl9lMjEtdnZ0MFF4ZjVLTjBRT2U5V29kZXpvLXdQMWlmWFFDdjlyT3loai1KRDNpTDVqYTFTNGY4S2I0ajRsRGNPZzgzcWZaRlZDTFI4NU12NVk1dllrNWZnT3BsUC1kUUJGcDFndDVpOXZRdlE3aWV0UU11RThXREJUZ3dEMTlVRDQ3cUpKY1NVbUpFdWJfd0N4WGdXamptMHJZM29sVmVxMTZvYS0wbTJyRlUtRUQ1?oc=5",
-          "date": "Thu, 17 Dec 2026 17:58:25 GMT",
-          "source_country": "DZ",
-          "country": "DZ",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DZ",
-          "llm_subject": "President Tebboune Opens Algeria’s 34th Production Fair as Record 803 Companies "
-        },
-        {
           "title": "Algeria: Securing civic space in the digital age - ARTICLE 19 - Defending freedom of expression and information.",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGx0R0JVcDkzYlJqYVdDdDVUaXJkcUNKWkdTNzVZeVkwSGhjQ3A4cUg4UFRlU0doSlNwUERaY040XzdaYXQyZ0hiVWdqQWFPWm1vOUl4QXV5SEp2X2J3Wkc0NG9MVlE2WVNfUmV5QlBLay1iSEppaUFNNWd6V3pONXFfVnZFb0lWaEpRWg?oc=5",
@@ -33040,6 +33025,36 @@ window.WTI_DATA = {
           "llm_subject": "Algeria: Securing civic space in the digital age - ARTICLE 19 - Defending freedo"
         },
         {
+          "title": "Strategy Put in Place by Algeria and the Materialized Projects Allow for Achieving Water Security for a Period Exceeding 50 Years - الإذاعة الجزائرية |",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aMTJUME94ZXB1OXVPcF9HY2J3dGJGdEhuOWRiNTVuMWRKUnBhNTBGc0VRMU4zb2lBekxabkotYjEtbjBWS05USGNjdmZ0X0tjMzE3M3NB?oc=5",
+          "date": "Sat, 19 Dec 2026 04:45:30 GMT",
+          "source_country": "DZ",
+          "country": "DZ",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DZ",
+          "llm_subject": "Strategy Put in Place by Algeria and the Materialized Projects Allow for Achievi"
+        },
+        {
+          "title": "Migration Crisis: Spanish Authorities Demand the Opening of an Investigation into 38 Individuals Linked to Moroccan Security Services - الإذاعة الجزائرية |",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJbEF1Z2wzV1JOMGZOZzBQRnJ5WVhfOFBIakZqaGNCeDR4R3I2SjVLZDNlQWxiTG9kSENVc18xX1N5WHVDZS1UWmQwT2F0dTlzV3V0Ql9n?oc=5",
+          "date": "Sat, 19 Dec 2026 17:30:44 GMT",
+          "source_country": "DZ",
+          "country": "DZ",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "DZ",
+          "llm_subject": "Migration Crisis: Spanish Authorities Demand the Opening of an Investigation int"
+        },
+        {
           "title": "Merad: Strengthening Road Safety Constitutes a National Priority Linked Primarily to the Protection of Lives and Property - الإذاعة الجزائرية |",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtb1BINlRMUWhXMmVaV3lQOUpXWFBwaF9Lb1dkOEVITVo1UjlfQ2Q0M2VnVXR1YlJwTVEtZHl5UllsQ3F0eEFEX0M0LXRYN2tDVTFfdUFn?oc=5",
@@ -33053,21 +33068,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "DZ",
           "llm_subject": "Merad: Strengthening Road Safety Constitutes a National Priority Linked Primaril"
-        },
-        {
-          "title": "Attaf Holds Talks in Brussels with the European Union High Representative for Foreign Affairs and Security Policy - الإذاعة الجزائرية |",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42T2xBX3lkVFI0T1BrYm5aUkhUZnM3SmZNVEd2eVhacklEbkVhdlJpZWpRMjNxM0dJU2VoeXpWVGZkT2tkX0o5bloxekZIR1FqdnhDSGVR?oc=5",
-          "date": "Fri, 18 Dec 2026 15:17:17 GMT",
-          "source_country": "DZ",
-          "country": "DZ",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "DZ",
-          "llm_subject": "Attaf Holds Talks in Brussels with the European Union High Representative for Fo"
         }
       ]
     },
@@ -33078,10 +33078,10 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "France deploys heavy security ahead of expected protests - RTE.ie",
+          "title": "'A Day Without Us’: Migrant workers assert their role in France's economy - Euronews.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiVlJiZGdQYTFldlgtTmlpaVZ5NkNDVHNBTjduX2E0XzFIVnZtTkRkbEctVFo2Rk0zS1Jsd0M0bmZvaUV0OHJQTC0ybXk1V1YxRE8xZ1FZbng3NHVKdzRnZ2NmOTlNUkNVcDcxdDgzZFBWQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 09:07:19 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUJWUGFsaVdsWlVuNkNzdHFIYWpaMlE2NVZNS3JZQ2I4U2lfOFM5UDlHc3Jfd2dfQ3hOUUpTX2d5Nkh4Mkp6eHdkekpFX2RENFV6NzItOGtoY0ZpNTdDaVQyUWZwdTZpYXJISHRETl9vUG9QNlBQRjlyalJ6MEFHV1hSOXpSYVpzSVpXbTA0ZGVvejhyYUpBT3lTUVFpQjZxWFVpejA2WGs?oc=5",
+          "date": "Sat, 19 Dec 2026 03:57:13 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33090,13 +33090,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France deploys heavy security ahead of expected protests - RTE.ie"
+          "llm_subject": "'A Day Without Us’: Migrant workers assert their role in France's economy - Euro"
         },
         {
-          "title": "France tightens security in crackdown on final pre-Christmas protests - RFI",
+          "title": "Toulouse becomes France's third most populated city – with the challenges that come with it - Le Monde.fr",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0R2LXNySWJkUjdDRmptXy1FWjQ3cFg3RXlIU3hDcWlRRXA2Y2VDaExiYWpOUGlwOVBWZ3ZNWFpxV3E0Z2ZQYzhQRHJnT3hMS2dTd1QyMHNGTzFJd05yTVotTGF4RHNYS2V2VzJDWC1pdlNZYzQ3bE9fVWVvOVF4eGxoTFRLNlVTNzR2b0VITDN5aUgyQ1VTTUttX0Y4ZDNvY3dDdzVlSDByN2s?oc=5",
-          "date": "Sat, 19 Dec 2026 08:25:57 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS3Jtb1VqZ01TRjRVaGZ3aTc5aktTYkdpNFhWcTN1S0xGWDRqODhfQVNHd0tfT2FSSF9hWjE3Z0JlRXZVUWFOUTIyVlRDUVlGcURrTWhvMC1NT1ZDb0ZvbU0ta1FKbEx6azhzSDJPbGFsMkhwRlc3U1p6NDJsd0h0T05WRGlVTkdVeGhZWjBJTVVhUFNMRGZ0dW56QzdZMzE0cHFPQjJZS09hMnY2dS1MYldyNUEzR0RNSVBkWA?oc=5",
+          "date": "Sat, 19 Dec 2026 11:19:00 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33105,13 +33105,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France tightens security in crackdown on final pre-Christmas protests - RFI"
+          "llm_subject": "Toulouse becomes France's third most populated city – with the challenges that c"
         },
         {
-          "title": "France's UNIFIL Draft Goes To Security Council Vote - Kurdistan24",
+          "title": "France passes 2027 budget, but specter of financial crisis remains - POLITICO.eu",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWdQTUt4RDZEWC1jLTUwS0FEUzhFQUFmck5MUjN6RlEtM3BSVUVKN2ZiODhTNk51VHhZM2RITnFDQ2d1eThGUE13RUFIUnUwWG8zVlN6SUtUNHRLQjhYLUJsNTFwRHh4Zm5XY3psVHBjS1lxaHRja0xZLXJONjZRQXY1S28zc0ZLczM5ZUIxSWJ3VUtOZUVnQzBR?oc=5",
-          "date": "Fri, 18 Dec 2026 17:57:32 GMT",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXJZVjQtdVlFUDhQeVdHRG1Rc0lwd1pGZDN3UmVoUEd4U2JwdjEwWUhjcC1vcHhjOHlkU3RTM2VPZ3ZYSjhESGZsTFZOUWxURXExMWhmcllNSFA4U1hnR0pDMHFsMVAwY1NHN3FCLUx1M2RqMllZaVFxd0I0Y05IZ01TTGViRDhFM01kVmU5QllOdjU1Nl9CRG5QcVRfZmM?oc=5",
+          "date": "Fri, 18 Dec 2026 20:29:00 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33120,13 +33120,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France's UNIFIL Draft Goes To Security Council Vote - Kurdistan24"
+          "llm_subject": "France passes 2027 budget, but specter of financial crisis remains - POLITICO.eu"
         },
         {
-          "title": "France Deploys 70,000 Security Personnel Ahead of Fresh Protests During Christmas Shopping Season - The Diplomatic Insight",
+          "title": "Bank of France Slashes Growth Forecast as Uncertainty Weighs - Bloomberg",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1BrVXRVaTFhVjNnOGZuUUJGVDNrSHV5NXNyYXZPaTI3Zi11NVJJY0QwQ1YzUlJxZjRaRmlLZnFkRUxvT2dpNllIcERieXBndlU0Uy1mMTlCVE04MHJkWE0yNjJsUkMtaFpuLTY1RTVyb0lZV0RMWGZTT3lvdS03RWU3b3RyZjZjQ0RDM1VpWHBYaHF1WGpxc1c0THRjQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 08:16:35 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcER1MDFOOXJjVXB1MTdPeDVDZEMtN09MdEVsVjRzY19UVW9YN1FnRDBtQ25PazlPb0h1YzRaRWlhS0lWbkVQQXgtX3ZCYnlJNzBvUEdndWhDSmZ0SWlOTC1MZVYxNEZVaUNvcFlac3JMZHB0X2hpQjdrOHMtWWh5QXZYaHUwOHFWMmtnVFNSQWxUdnJSanR5TWZ0QVVKRWJfbjk3Y21NX2c4dElDcEZVRQ?oc=5",
+          "date": "Fri, 18 Dec 2026 07:00:00 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33135,13 +33135,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France Deploys 70,000 Security Personnel Ahead of Fresh Protests During Christma"
+          "llm_subject": "Bank of France Slashes Growth Forecast as Uncertainty Weighs - Bloomberg"
         },
         {
-          "title": "UPDATE - France deploys 70,000 security personnel ahead of demonstrations - US Muslims",
+          "title": "France Passes Final Budget Under Macron, Retains 5% Deficit Target - Forbes Middle East",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGxlU1RVeEo5X200RzZtLV9tRWRWNHB5ajJPZmpHTUhrS19YYlBsRkNwV1pYbG9nNld3eFRVNmhiWlpDZE1BMWJzRi1qZmc3WWRBVkUyZzhwcUIxR25hTVVLSmVZMHFOVlhqMlRza3dXZ0FGcngwRkg1Sl9qN0JQUWJLNFdlU3FfeG81TTc5UlNpUHhMc2xla1B1ZkpUTWRfMXF3TGtYeTJaRmtI0gG8AUFVX3lxTE5nX1RhUk9rOXlTS1d6TERya1g0NzRiWVpjN0pfWnptLWMxOFJkUWZ1c00yV3RlUmtMWGlJcmZRRldMZUtpZlN3QWoyeXBQMkFWYnBmbU9DbndSclVOSWwxcU5rZThjdGFPS2pNVmJPZ2I1bDc1RmlhbzluVW44czlucEFsQkp4a0p6eWhDYXFlejU5RjE0MERkdzEwSk5MejhsZ0I0MDJPUjVKWHo1N3FaTkM1Z0w1VW5ZOUFu?oc=5",
-          "date": "Fri, 18 Dec 2026 19:13:40 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHZYQWRvUUlPSFdIaVhPa00yYTZ2WjkwMUg0MnBIN1IyWVd1Tzl0dmxVQjlENEtFV2dKcjdLV1cwNDVyMHdMclVCTktDQzQzY3VvRW1qa2p4dVFielduZ3pnWFdGUkN6cW9HZDcwWTFnN3NHYm5KWk5yRnlkcjFHclRTblN0ME11d3FCRGxLaGo4YlRUMkNwelVqS3VnUFFZN2ZvOGdHdi1KbUdrNVI4VFN5aGp2bFhqcVE?oc=5",
+          "date": "Sat, 19 Dec 2026 10:46:43 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33150,13 +33150,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "UPDATE - France deploys 70,000 security personnel ahead of demonstrations - US M"
+          "llm_subject": "France Passes Final Budget Under Macron, Retains 5% Deficit Target - Forbes Midd"
         },
         {
-          "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council - France 24",
+          "title": "'A Day Without Us’: Migrant workers assert their role in France's economy - Yahoo News Canada",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUW5PeEwwN2tKMVg3YlhPMlNQcEM1elV5SU1iR3h5dFpPWkV2aFcwTHM2OXpRc0QxM2xhRTEyLTBtLUx0TlY4QW1XdGxSQklpSlpGUTZDYUpObkMwNTBXZ1o1Ykp1QVZ4TGFBX2xmRlJpLUlmMWY5Y0c5NWpaV1ZHWmYyQjVLcGZ2QTFLWnNEQkJlQWY0TWZZRTN4RFAxcWQ3N3lmaUd4THE5ZVBHVlpHNmFQNHp2QWY0by1iOWNTN3JOM2N2ZjNhSg?oc=5",
-          "date": "Fri, 18 Dec 2026 19:53:35 GMT",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yMTVycG83bTVTVDNkNG9ZenNxTHZVQUNVeHhiSERtSUJRT1FiTmJzZG5PMldvcS1TR1VwNGoyTUdLTTJWLVBJNUxpVDVkYWlEQnBzRVE2X3VzdjAwdlFFS1VQTGM1UURxb1l3TWVvQl91RC05S2NBbHV4NA?oc=5",
+          "date": "Sat, 19 Dec 2026 12:04:24 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33165,13 +33165,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Coun"
+          "llm_subject": "'A Day Without Us’: Migrant workers assert their role in France's economy - Yaho"
         },
         {
-          "title": "France deploys 70,000 security personnel ahead of nationwide protests - Vanguard News",
+          "title": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXoySWhlckRVdGVnUWEzV3RoRTBWTGNadEtWb2psS1RWLWFKa3FCSjY3X2h2MFRKYTk1TTNGeUxZNG5YbXhpMTEwQjU2T1dyY0EwOUVOaG9KdjlzSFF5YUR4Mkg4eEJCM201NF9VLTIwOERicDAtMzI2S2NMWHc1R094cEZmWDFOTF9TR0lYZktOeXBNbmVIVWluZTlmNmIzMkxTWXFfN3nSAa4BQVVfeXFMT053UldNNi05WkZJbXF2d05zOEtQVXd6Q0RKci1kWFFFVjBnQnZaNFduOThzRTdJcFE4XzFWWS1wUldwSEt1LWh1UUtCV0VVVGc0Zy1UQ1laU3RmaHdPaGEySGNMeVYtZHNsdGtDOE5pOEs0NEdSS1kyakc2bmlVRG44UlFzVjdYT2ZqTUVFU3V1Y19pTmtRaGtZMDNiSTd2U0xhVDVXQWJFZUxQTG93?oc=5",
-          "date": "Sat, 19 Dec 2026 11:46:07 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+          "date": "Fri, 18 Dec 2026 21:18:18 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33180,13 +33180,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France deploys 70,000 security personnel ahead of nationwide protests - Vanguard"
+          "llm_subject": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters"
         },
         {
-          "title": "France's Christmas shopping season faces a new security challenge - The News International",
+          "title": "France’s Debt Highest since WWII: Data - Tasnim",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDByYm5SSHRaUW1HWDlOTmFZaTBTYW9IVE5WTDhMa2tKVXlXMUdYdVNDTU1MYTJrWUVtZ2dmTXhEVUFNbXFsX2kteGVZTG05WXQwSU9JT3dWaXVJb3pyVVJfeUJCRW9JWlBWZmpXT2JWTlZ1VmdjN3dfT0ZSME5GbjJqYzNYa1pURVRLZGNFbUhmaGM4NlV3aDRwWDVEVHMxMzQ3TFNR0gGmAUFVX3lxTE8wMHJiblJIdFpRbUdYOU5OYVlpMFNhb0hUTlZMOExra0pVeVcxR1h1U0NNTUxhMmtZRW1nZ2ZNeERVQU1tcWxfaS14ZVlMbTlZdDBJT0lPd1ZpdUlvenJVUl95QkJFb0laUFZmaldPYlZOVnVWZ2M3d19PRlIwTkZuMmpjM1hrWlRFVEtkY0VtSGZoYzg2VXdoNHBYNURUczEzNDdMU1E?oc=5",
-          "date": "Sat, 19 Dec 2026 10:41:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUZXYWVWWHg0N0VJZ1RGRGxhZ1JtdVpCQVF6d0Z1MGV1QWRqTXJFdDRlSWYzWGttQVgzbzFhR25IMXNUTXkxUHEwaUdId29YbUZfelh2QTRVZ1J6eHBGOENYNU8xOHBaRHlsYVl0QjVtNVd0TzlMWk5mb0FjOUdtYThkeHMtbmxYUXBDX3liLVp2RkdQ0gGaAUFVX3lxTFBmZ19IUDdob2hLMjMyYS1QOV9iZ1ZwdEVyYnVEVFVWMHBYemsyaWw3VGdXalY4SzZianRaSS1ReWgyRzhRTlQyWnVpVHg0b0JnQ2NFLTZpSHpFWmUyYS04VGZFd3BFc1Y0bFVtZEN4Z2Z6VEJYbUQ4NkdJNmV5ZlhFaUJzOG9TbTZoSWFvT2lJVHdZV0swSXRoa0E?oc=5",
+          "date": "Sat, 19 Dec 2026 12:49:02 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33195,13 +33195,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France's Christmas shopping season faces a new security challenge - The News Int"
+          "llm_subject": "France’s Debt Highest since WWII: Data - Tasnim"
         },
         {
-          "title": "France to circulate final draft resolution on UNIFIL withdrawal to UN Security Council - The Times of Israel",
+          "title": "France's parliament finally passes 2027 budget without a vote - RFI",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVE5fd1VqS2MxOEpHTXhWRG82aHBLYXVJbzZiTGNWaEhiaHVGZ0NxWGo0ZWJPbVhSaC1ZUmRzQklXbXppdmYyV0pCcXo0N3l2a2FRZEVnYnFGQURFTl8waDRnSndkOUpUVnhHdEpULTd2X0VNTmlPbmlqQjYyQ0JKblJmNnJJZnV2OC1UQ3VfYk5NS0M2UzRodGZ4c25xQl9XaTFXZ0JXMXFqWGNqYXNoTy03Rjg4TWRLLTJBb2FvXzZ6d3hBa3BhbnA3Wlo?oc=5",
-          "date": "Thu, 17 Dec 2026 16:45:48 GMT",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek8tRUxGZXFUYWh1aUNtQ3dqYnBSdFpPZTRZSmp2S19yLU9SakNqQ1EzSzF0SldqVUZVbUQtVl9lTGdrbllMVmxLRmpyakpiTmtnRURpUC1zZ3hFcFcyYWRLb1gzQ25QTk8zRTNSTXBuMjlUZ1RSM2Uzdld2X1FOQU1YMUJUY3VYYUx5aXQzQjBEMDBZTFpQakppSExMbXh2?oc=5",
+          "date": "Sat, 19 Dec 2026 09:51:37 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33210,13 +33210,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France to circulate final draft resolution on UNIFIL withdrawal to UN Security C"
+          "llm_subject": "France's parliament finally passes 2027 budget without a vote - RFI"
         },
         {
-          "title": "France unveils new plan to slow UNIFIL's departure - Israel National News",
+          "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations - Euronews.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SWTd6dEJVTktPajlHcHktU2pKbFE4cHN2b1N2dnVwNDBaZWs4VVdScGZOamhPbG9ZUTNIS1hFTWJCNjd2WEJrOHVJVUxRZkF4alFCbzRVY05Ddw?oc=5",
-          "date": "Fri, 18 Dec 2026 03:09:20 GMT",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhNVUpJN0hZMWV1Xy0xLUxLaXE2Q3lKb1lWaXJHal9ldzdOaXdFSTV5dmNhblBOYlNQd2tMdzY3bU85NC04elN4b2FZaTFKakhTM2J2MkN1YWhVTXlkWnI4ejFVMFdXZFJRRlVUZy1raXkxZTBXdXAzazJINEJEUG94aDg0OFZxdU1hZVJYWkgzdFQ5RVBSMVMtT2JRRlltRTBYZ3dqN0ZEQmpTelA4U04tdFVMQ2F3MnA2d3ZJbEZPVUNI?oc=5",
+          "date": "Sat, 19 Dec 2026 18:35:54 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33225,13 +33225,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France unveils new plan to slow UNIFIL's departure - Israel National News"
+          "llm_subject": "France deploys 70,000 police officers for nationwide protests, amid ban on city "
         },
         {
-          "title": "UN Security Council Allows UNIFIL Duties During 2027 Lebanon Drawdown: how 88 outlets framed it - NewsCord",
+          "title": "French government passes 2027 budget after surviving all no-confidence votes - France 24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTk0SmZzVFdwLVFmN3p4MTlWTHNBWlJZeW9JN1RESWIxLWJTLUhVaDY2RTZmeVFLVFJuajh2Nm5uNEMwYThPdm9KQzVJMDliX2NQOG5COExUWEZkdElJM1NfMUE4cGlfVmVFb0ZuVGdxVFlheFlyN0ZSN2NoLU9DaWhTRXY0UVhkRTJZXzFCLThQUVNwbWVVcm9LaW1Nb0d5azZWbzVUc2N6dUt0RXpTc2xBVENiZmJUSzJrNUJPamFfUS13ZjNv?oc=5",
-          "date": "Fri, 18 Dec 2026 10:19:35 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NhYS1IM1Q3YXAwMlJ3bml5QWc4VlEwYjNqUzFZUGg4aWdmMjVuQ3R4UUozTXRmaThxWGdyOUZ6NllWekdKWG5jQ3lrdHJub0I2dElnSFFHME5qeUk4Mi1lemdVbW81NTg0eHdQbWNpSkFiODNkcXZjS1Awb2g3YTI3Z3lGTnRYSTFSMnF5dk1MZXBmRE4wblhhYUlTQlhSWGRYdnVZTkU0NVFLWXoyQzVHdnJYSURXSlBCYg?oc=5",
+          "date": "Fri, 18 Dec 2026 20:50:07 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33240,13 +33240,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "UN Security Council Allows UNIFIL Duties During 2027 Lebanon Drawdown: how 88 ou"
+          "llm_subject": "French government passes 2027 budget after surviving all no-confidence votes - F"
         },
         {
-          "title": "France seeks to slow Unifil withdrawal and buy time for new south Lebanon security force - The National",
+          "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race? - Al Jazeera",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORmtQYURNbi10SnJxdDA5NWliUEppUllMbzM1Z1RIaGlHeHkyUFZaeUtFYjU5QmpIZ1Mtdk9pQ0d2dS1JSjhZLWNfbU1WZHBOYnItXzdMb1k0NTJ3N2NyWUF5Z2xTWXo5X0FfRmdwSWZnYzBjeTg4eTNOeXFPUUFZUVMzVXFxdVNQbWI0VUliTTlNOVd6NWNMYmpGWldYWVlVaVNzNG5IbFJhRXI0bzVPc3pualdueWR4bUU3aXcyUmZxSWZJRklSMlhDZmkyaUQtY2xjbjl6UEZOMGJy?oc=5",
-          "date": "Fri, 18 Dec 2026 03:45:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmstbkg4NDJTOG1kcGNiUFVhRWVrZ1dva0NuUXgxRlZKNHVtcDZBcE5mVVpRSU84NFNMa09UdGkyQjBHbEVENjBHV2lBWnAtTFhuY2N1Y3QtZnlobXQzSmh4OEJqRm5xdTdjb2h5djZmRjVicFM2S0txaktCWUw1ZVk1d25IOHNHWHZ1bldFcDJEN3MyNUE5MzZDZGFsMEs2VUxnWldxS0dJUTlyX3VaYktBa0Uwd9IBuwFBVV95cUxNR0xvU2o2U0oxQWttTXZrOHcyRjFRd3RGUF9hNWZSalk0RGVzNWhqUzBpbWFNQmdkRlVGWF9vNkxoYlpucmRNTmdRZDBYNkNjZU1nUGVVUWxCYzBZMDNBeWZmTjJPbWw3ZUdicDFrODVEVmlCZjYwR212ZjNlRHBNd2UwZGRaV3lmVHBvSkxGVXhXVC1uTF9QQlhiT0doVEtQOUpaWFIzN2Q3dWxIc3g2cHEzbDFJLWp0ZGxV?oc=5",
+          "date": "Sat, 19 Dec 2026 06:21:05 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33255,13 +33255,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France seeks to slow Unifil withdrawal and buy time for new south Lebanon securi"
+          "llm_subject": "Who is David Lisnard, the Cannes mayor shaking up French presidential race? - Al"
         },
         {
-          "title": "France braces for potential unrest ahead of December 19 protests - Reuters",
+          "title": "Video. Migrant workers assert their role in France's economy - Euronews.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWEYzdHV2SVRCMFhCaXdQcFlkdTFsVFhFdml0NktfRi1TQU0ya3pINzdrOXlMSEFLVFp2OHczZnNKNnVUcm5xZ1V3MjhuYlZDMmM1WFN6c2pGcGdBYzVNdmF4Q1czN0g0b2I4YmY2WWRaZHk1MW1MUXVQSDdqUEgzRjVzcG9sbllObUEtdmk5UmhVZ1F2T2QyMlVrd2sxWUY2NnBZZ2ctcnpHZjAxc3NlaS1Ta1VfLVE?oc=5",
-          "date": "Thu, 17 Dec 2026 17:03:46 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkJMR2FDaDJZaTVfWF9TTU9PM2hJa3psMVpRV2p6Ukd1dHBpeXRnVVpGaXNXcE91em45c3R6Mzc0YTR1U2tudVlKZ1ZqXzZwbmRVbldDUkFNak9pYUlnX29nVm9iWTJFT3FFbFFzU1hlOC1iMm5GdzFNeWNLNm1QRHRSMXVqcVV3SDdpVDQzdjVYa05pUi00V3JrQmsxckJ2VThRUVY1ekVtQlp0NnlrRQ?oc=5",
+          "date": "Sat, 19 Dec 2026 03:57:13 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33270,13 +33270,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France braces for potential unrest ahead of December 19 protests - Reuters"
+          "llm_subject": "Video. Migrant workers assert their role in France's economy - Euronews.com"
         },
         {
-          "title": "UN races to replace Guterres as deadline to appoint new leader looms - France 24",
+          "title": "French economic recovery on hold as central bank downgrades outlook - Yahoo Finance",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzNhWnlpd3RNaHRNeTRsaGNSR2hqWFMydjhtaEgta1RBcno0SlhQOWJ0QzE0YlVTZVdGcDVwZ1AySG5oNXZLMmw5R1ZxWWVoWDdUWlllMmpvQ3l4OV9JeElyMmlVcmRJUWQ5YjF6aUdLZXNpcFRQY01BM0IwRkpuYlE1Y21kLXI3S2FxdTZJc1pGcUpmNkpsRGZNWmxDSWF2NEFQNzVUN19yUnlBdXNicFJzaXM?oc=5",
-          "date": "Fri, 18 Dec 2026 13:31:18 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjdZRmFWMEtWMW16TWxTMnFvZDFibVBHSWoyUkxUcFRmaE4tRHF1clEteU9TWXIzUTdBNGNGQ3FpZ3NUT3FoQzBGaFgzeGM0S08tQTVWVkNDNUhZNHlWUWVTNFRxNUtyd3VOOFl1a2Y5SktxMWkzR21mMnZXQXdJQjc3T3hDSHN2b0xYWEFEamRjQ1Y4Vk9vZ2ZJcU5tSElEMFUxWg?oc=5",
+          "date": "Fri, 18 Dec 2026 07:17:00 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33285,13 +33285,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "UN races to replace Guterres as deadline to appoint new leader looms - France 24"
+          "llm_subject": "French economic recovery on hold as central bank downgrades outlook - Yahoo Fina"
         },
         {
-          "title": "France deploys thousands of police ahead of Christmas protests - Free Malaysia Today",
+          "title": "France’s crisis is an acute threat, but bailouts aren’t the answer - EUobserver",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHRHY2JsX2dZZERoTzZNQTRwWXd3UzZwOFhKZkhVZDhoWk5NZzNLV3AxZF84X3pIZi12N2pWRlJRZXdUcGNiOUk5N3ZzRkZjZjBkdHFPcUJPTWd1U1JoZXhXcjAxcTQxb2RvWGpQMUxadkZnQW1ucnQ1Q3NLQkNzMWI1RGxPLWg4LTZtR0g4TlpoT09VNjlveFdmaGhzaE9JRUtwdkI4bXRzbkJoLVRaVkJrQkdlSVBaaHh3NkQ0TQ?oc=5",
-          "date": "Sat, 19 Dec 2026 12:48:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1ZKWWg1UTJwMFdSX0JRci11eVN2RDJlUV92ZGtZb3Y3X3VtY2Q2VmtDLXZKeWtmUGNMVEVoOXhjVzQxQWRWRkxVb3h5RTJ6amYtOUxLWGdNcl9qcEF4NHIxZDR0dlRBU0FlMHBQNEZ0VTdfR1VZNk9uQ01YWjRVOXYxN2NIeHJlVmp6cXp3Nl81WlBpQlhUVlh3?oc=5",
+          "date": "Fri, 18 Dec 2026 05:00:00 GMT",
           "source_country": "FR",
           "country": "FR",
           "category": "neutral",
@@ -33300,7 +33300,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "FR",
-          "llm_subject": "France deploys thousands of police ahead of Christmas protests - Free Malaysia T"
+          "llm_subject": "France’s crisis is an acute threat, but bailouts aren’t the answer - EUobserver"
         }
       ]
     },
@@ -33509,15 +33509,15 @@ window.WTI_DATA = {
     },
     "IN": {
       "name": "India",
-      "index": 2.08,
-      "raw_score": 0.53,
+      "index": 1.0,
+      "raw_score": 0.0,
       "status": "STABLE",
       "events": [
         {
-          "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
+          "title": "Why Germany's Merz and India's Modi have a Gen Z problem - DW.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-          "date": "Sat, 19 Dec 2026 05:06:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVB1U0c3ckdYUTJQbWVnRmNvRTI2QlktUXhUNlNVU29qOG9FOVozXy13TkZjeVhXODRfRGpVNWtoTXAyX0JOUGV6SFBVcjdLaVpydDZrRnV0OFNaTmFvUHVrX01HcUFQREg1V291YWJtVzNNM0ZnWEJydVI3LVdFemNLRm1McXZxQnNnQ3RFMkVCUmRKbUE?oc=5",
+          "date": "Sat, 19 Dec 2026 10:07:41 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33526,13 +33526,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live "
+          "llm_subject": "Why Germany's Merz and India's Modi have a Gen Z problem - DW.com"
         },
         {
-          "title": "Indian-origin engineer helps build Rattle, Anthropic's new language for AI code - India Today",
+          "title": "How Sonia Gandhi Chose India - Foreign Policy",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeEktVlBlT3Y3N2JUNm9BNzRRcWZhaWpua0huR3h4V0gzWlRWX0dmNFpfaFZwYlMxaEtnV3BiSU1BVlpyaG9tdG5XaHdNMmQ0X0UwaW9SNFRHbVFiLXNWSnRLYnJlc3QyWElZQWt1T2dJbzRPcmNVQm1FTTBpcG5ES3l5TW1YVUhzY3AxX1pRMVlETm93OVlPTG5KWjVralhveWh1WEpuX2pBbzcyTVFKamktY0hVOFB5OFZzRkp6bC1RZzR3RUNTZnZWM3QwMkdfZDhCQjNDVUlIY1BV0gHiAUFVX3lxTE1UeGxlZk5DTERXV0FXU2lBWDZGc2tvU2stNm5Pd2RTWkdFZDR3WWR1VjNjeXpuZENEeU1WNUpIMFEzRVUtN0RYNmRoSlNYYjBwOC1aZElEN09ZMDFsOFlTcTUyX0hSU014bVFGUlN5c3diWFVTMEJZNTJtd0Q3WFZwY05oMWxBYjNodHJBM19LdnZGSjJSdHpxZEc0ZVBfQURlNUREcVFMTVZlZWtTWEwwR19pOWtKSGFBSnZmeVhaeTBmWlp4X25xWFBaQUVubDJaZVRpQlVUX19fblVSWGNndVE?oc=5",
-          "date": "Sat, 19 Dec 2026 08:04:46 GMT",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWUtcEIwd0JVRTB2YjhKeUtlQi1PTzRyWGYzTUhHRHk1SE51Z2h3cDlUTk9nNk5QOTVZcklacU5Ud1hGZDNSRXJzVzRTVnRmNXlJWEZUaTZKdzVlVUo2RnpYUW5pSU5DS08zb0RBaGtTNF93LWExLXNRQ3Z2ZnJOYWJERS1wNDJ5TVVDenB1elduRE40Y1QyZ3U5T2R0Zw?oc=5",
+          "date": "Fri, 18 Dec 2026 19:02:51 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33541,13 +33541,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "Indian-origin engineer helps build Rattle, Anthropic's new language for AI code "
+          "llm_subject": "How Sonia Gandhi Chose India - Foreign Policy"
         },
         {
-          "title": "DW News. . The death toll after Sunday's blast at a coal mine in India's West Bengal has passed 40, with hopes of finding survivors fading. Rescue operations were suspended for several hours on Friday after a ventilation fan broke down, frustrating relatives outside waiting for news of their loved ones.\n#dwnews - Facebook",
+          "title": "Teesta water politics: India, Bangladesh and China’s growing regional stakes - The Climate Watch",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTmgtdWsyY0NzeG53OXM0OVVOUERsTXJDdlo4bE9OeGtfdmNjWHItQzhEeTRwaHVmYUZFSUdyOVRjRzJ2c0MwdUNERzFFY3FwMjlJbUlWUC1XQW40dVl4eDdaQ1A2VHRsajRsYzc3aU1HX2xEYnJwR3RQOHRXdXVoNXJKUzdGaE9aYTl6dnp6MlQ5YjVHTURtaWRYYlN1UWtoUkV2RkNPb3Jsb1ZjVEZYankxSGtVbGhNWnB4NE02ZDNIVzF3QVB4OVRUamZSenhyMW43M0ZRMndKM042OGZiYnJn?oc=5",
-          "date": "Sat, 19 Dec 2026 04:15:03 GMT",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS05xQ2tVLVVxbUs3VFQwY2EwSDBkTXVJZFRxTFVJa1FILS13ZlFDNElzbVNCT21BRDdtdTZ5bXVhNmVSYzlFZnk1TUJFSHZ0Zk1DWTFYc0VNX0JzeWoxb2FSS1M0ME1fa09wemxvbV85Nm5QbWdLUS04eTQ0ZFVyRWRTVFZpUkdqZm5VVXItQmktVlBsVHZHM2lRWElNWko5ZUFOaQ?oc=5",
+          "date": "Sat, 19 Dec 2026 12:06:49 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33556,13 +33556,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "DW News. . The death toll after Sunday's blast at a coal mine in India's West Be"
+          "llm_subject": "Teesta water politics: India, Bangladesh and China’s growing regional stakes - T"
         },
         {
-          "title": "India wins historic World Squash bronze - News Today",
+          "title": "Bouncing Back - Open Magazine",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFg2UE9tUnFuVG5BNUZWTzR4QXo2SXVXcmd1b21sc0NrTzQ1aEVaWkI4TGxFMFh6WTVQWW1EaXp2dHVCeWpRWFloNzZZZVFBQzdKbm1MenhuWG1UYjg2VldCYlpjNU9ONnY4dEYyMVJ4Z1I5LVIzbFpTYThhNlo1ZHFB?oc=5",
-          "date": "Sat, 19 Dec 2026 07:03:55 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWZjdVa3RmYkZhdGNUZnV0eUpWS3VxTjR5X1RGZnA4NGxnbF9STlFaQUQ5Zl9ydjFseW8yOHV3QTd6ZFl4OE1pcDBXRHRGd21HTUZBeS1YTHRkNDVUNzVr?oc=5",
+          "date": "Fri, 18 Dec 2026 12:17:09 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33571,13 +33571,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "India wins historic World Squash bronze - News Today"
+          "llm_subject": "Bouncing Back - Open Magazine"
         },
         {
-          "title": "'India's trade deals with Canada, US and EU grant preferential access to nearly half the world', says Piyu - The Economic Times",
+          "title": "The politics of beef and belief: Lessons from Gorur on food, faith, and coexistence - Deccan Herald",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNTmUxU2RLRDJNQ3g2LWNXRlFzeVhNVlBubVhMQ2VXYW95Mm9LMjlCSENkREtIYkVINEpNdVRJSzQwTDdDVy0xNWV2dlA5V01xelBRLUtlMURtWEpadUw5QmRhYks5QzJwSV9JcEJPT2RVRTdrancyM3EyVml4YzdnOVg3T3pqQnZ3eGh5NHktUVNtRV8xYnVtUDFtN29ZdFItVjczSXMxdTVaSFkzdElKRXE4NVVlVmZ2cjZWYTYybnowakplekZ4bzFtQWRLSXdQN21NLW05dm5EUDZfb3pXelJQZzNIVVZoeU1udk12clR3UmxpWmRzUV9EdnJRNmItSkMzZkwzQlhTckVLN0RBSG1YTjh5VkxWWUlXLUk3TTBSdjU1ZE84SU1TWjh1VzRXS2pZNHVXTDlNcDZfdFI5UG9pNTQ1bm1GU3djQ1hB0gHTAkFVX3lxTFAzRVRxVkd1bWtFYnh3V0ZZX3V0NzBBTDZsdXlXclQ4cHFpQ3VabzJYcDlvRlJzOC1tbm1DanFNUmNJRHVQTHVNRXloMW9vM1JjT19KRUVkYnVvUE9wMDgzUFV3LUFjYmYxQlh4TXJobklGQW5NaEwxcG1LZVhudFVGMnhzZTRPaE1LR1dBOEhCSk1sWGljZi1SVTNpYkRHTElVTHV6STk4U05sOTA4QXJwc2RZdGJkdmhfd243cWtxRFJKM2dmQUdya1dGdURXTDRFeTJSc2FycjFWek54U242a3gzM2VjYW5jb2FRY0VidHdsaVhVVEc5MWl0MTlCd2wwenl4WkU1RlVTeDdMejhuMF9Wb3AtMTlJSnFTNGg0cExLcW1EaHR1cS1RU1hsMEFPNWpBdTJRV1VaTkhOdy12TjZ4TnVKUG9xYlBBWEpZTGxYOA?oc=5",
-          "date": "Sat, 19 Dec 2026 00:30:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTctaUhkYVh2QkJtWEdPOU5Bd2tIS0xZOEktUGlyZWx1bkNDbjE0enZaZXZST0pYWFZ3RGNHYVNTbHBDbjc1VUljSGRXclJqTkJRbk5jZDlzWU5wTGZjWTBuYjlLRVRzdHFfc0V5TG5aRHRyZWRkclduck5HbHJJSTBZYUpiUEdvMVM1TWRfNmM5ZnE5V3dsNWI4NHZqNDZzblFYYTZvclJHNzNUQWppaUNJamZSX3FYQ0d2OVU1OTBRMU0?oc=5",
+          "date": "Sat, 19 Dec 2026 19:38:23 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33586,13 +33586,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "'India's trade deals with Canada, US and EU grant preferential access to nearly "
+          "llm_subject": "The politics of beef and belief: Lessons from Gorur on food, faith, and coexiste"
         },
         {
-          "title": "Air India changes Mumbai international flight check-in deadline to 75 minutes before departure from December 21 - Livemint",
+          "title": "Mohammad Azharuddin shares views on Indian cricket and Telangana politics - India Today - India Today",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORV8xMHVmNGt6anNLeksxMmU5czhCYUQ3cFRtNlFfMjgtVnBOTHAwR0Fhc1ZKdzBsTjdlbngzR05nX2hfekg1RWM2VWo5U3RUMG9fOUcyLXUxZXhQbkpBQUVxd0VIR1BJV0JpRlVVTDVadnQ4ZTFidVhCcUhTOTZPTTN3UEVtbXhuNnNPQzBENjNFTkdCaUF5ZXhKOS1NMmVXUG45NmFQZ205Q3RoWklqQlhsZUozQnY5V0x2UjhWX2tTcEJVdmtmZDdWb2p4U0g5bmhJOWY2YXZuUjJDYWw2c0lETjhKQWZDNTA5V0lGZlFwMFdmQ252cktzQdIBgAJBVV95cUxPOXpMQlk4NmhuWGJPaW9VTVhZaWRLMm5yZ04tdGJiRm9MZWFBLXZ6RXhLQVVkd09NSC11RVdfYzJ2Y3Z6c0VaY1NETDU1VlFnaHFKNFB0aFhZRWFkY096WllPTTR6QmdKUFgwR215UUJKdVEyZTJFTlpnQ25obnZTUjFmaVdqNnJXbHBxeGE5RFEwYkZyR3I3dDFhUzUzbFdyOFE4eHhwZ2trNkl5V2lqYVpGaFd0ZHlRdzFFWW5WNnFxWWtVTWVXSURCRVRiZU95Y0lfU3BObUJ6V1BVcmhpemphQTZCZGV5SDE2T3g3OHkxWFlnRzM1UUVVUGlwNTQy?oc=5",
-          "date": "Sat, 19 Dec 2026 13:08:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2NmMlZZX3BhdlhhOHRsTWllY01RcU1HMUQwRmYtWVpkUTR4bHlLRmJVTk03NXRCNVhyQmc1QmdfdlhleldqRm5ETy10U2JnWlRWNzBKcm1DYUZXTHRhWHJaTmRkVTJtSlpHdGVpb3l4MDZnVjFYX05pTER4VWJzWE8zZ1dIeGdSV0xvSEh2TGNieURwejZGTXVxcmdpN3pnZFhrN3J0ZDRzU1gtQ2wtNGtsaUtaTWdVZ1dZMUU3Z9IBxAFBVV95cUxNX3B6cUtDbGM2T045XzhkLXdNT21EWFZmVmhjcVNjbl8zN282UFBrZXV3c0ZMSUdjLUN2R2JsNzQ1N0dPOWMwS0F2ZHVPTEhCR3ZGY05PcExwZnVsQzR2TnpLMm5UTkt5dXpFaGlZaUFOdEFOWFFVOXhibm0wTjBqR0hsOGpTUzdCS0VFNFdTVFVYZzQyQ0VzSVJRUGh4Tm9KS0RNQ1FJMUp1d1NXNUdheXdUYVZDNVhSeUxqQ19pZ3dNaUdY?oc=5",
+          "date": "Sat, 19 Dec 2026 14:54:16 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33601,13 +33601,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "Air India changes Mumbai international flight check-in deadline to 75 minutes be"
+          "llm_subject": "Mohammad Azharuddin shares views on Indian cricket and Telangana politics - Indi"
         },
         {
-          "title": "Rohit Sharma score today for India vs. Sri Lanka 3rd ODI in Ahmedabad - Sporting News",
+          "title": "Modi’s shoes to Rahul Gandhi’s jacket: When politicians’ attire became a talking point - The Indian Express",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSERrMFF6M1Q2M1A1WkQ5Uk5SWEdJUXJJWi10emNjeDlGVU1WV0VacHJzX0o3RE9ENC1Ca1A0ejZTcUVZXy1ySGs2NW1pc19uUnVBUXQzbjk2VTN4ZzRrTjdCVVhjVTlkSUZLSjgwWGlXdWtaRlZ2dzZlemptN2FDc1ZaMjlyVWVOc2hiQkl4WjVfUkhBZGpqWGU0cEd5TXl5Wl9fUXdSd1dIeUNHQW5TYU5FclktVHFpTzNwYnBpbGRUSnZ2dDBj?oc=5",
-          "date": "Sat, 19 Dec 2026 08:20:01 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmNvM1d5ZTBXc2txNndTNnlKT1FvakM1Zk5zakZsRzVFemhOU0dZSWJyaGlNTlN4QTJKaFdRSGRHWXZrdVZmd1RKUzF6RlRTYVZWUmRCMTRmY1ZDTEgwSzdpRWhJLUV6b3NQUHU2bjBGd3JpdXhRR19qV29vNjdxQnJCQjRaV1Y5eTZGZ0FvMUhXb2pyNXJQZnJDMVlaYmlDVVEtdEJvbjZKUWZTekh0WVUxR0diQ0NoMXA2OUhZTF82eWsxN0wxT25ueEZWbkU1UHRn0gHaAUFVX3lxTFAwczhTZlZneUlFak40ZHc5RVpYS1VpcFQ2OEhnTzI4MzNTVFN2RDZNSnBDUHN4MjZrQ1lsZFVHRWdaMDV6dllQckRoX052ZHNWMzMwOTNIVWFmd2NpcjlxY3RiQmtMem1scGVveWhwZ0VjbE5DWHB0ZjNlMWJuczRUcDJvWmpZM1g4Wmh6dGN1OUgwMWZxRHZ3dE5JamNJY3dXdk0wY3dwaGcxYkpveFl6QkYxU0xxT1NUcnNSR2tqZEJHeEplbERLdUFGNjF3Y3g5NFFFaWhwd3pB?oc=5",
+          "date": "Sat, 19 Dec 2026 13:36:34 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33616,28 +33616,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "Rohit Sharma score today for India vs. Sri Lanka 3rd ODI in Ahmedabad - Sporting"
+          "llm_subject": "Modi’s shoes to Rahul Gandhi’s jacket: When politicians’ attire became a talking"
         },
         {
-          "title": "Indian-origin Google AI safety lead quits, warns industry risks an AI Chernobyl - India Today",
+          "title": "Is Kashmir terror-free? - DW.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcks0Y1JFbjNBMlM1ZlpjSDdGQ1pjb2ZEZWZfRTVDRERGNUpzVzJDOWlWUXktQ1huTlBMWFJaSVZnV2RJckg3OW5xM3dFNVVFY29iZE1rRjBiMUFldGdWdk5IVDhWalNTVEI1N2xpRHVETU15TDRud3ZJcjhrbXRSMkltLVR0aDh3TldPRGp2LTJKUmlFZC0wSmEzdjZ0cVkxVUNzOFFBaUNVbXlQek00Q3VONHdXNXhyT2czQWNnVTZscnZvMnkxb0VQWVNXUDlHNjNRWFFOZVdVUThuRmfSAeMBQVVfeXFMTmhXNGNlcnFWSTdOYXcxdjRnSWhiOV9VZlg3dVhHNm5CZ1VzdVFZSFd5T3R1Q2paZ2VLN1FqSTZsa2c3VGpEYWpUOXMzZTQtdE10VmFNUmR0SXN0VFltYjZuaFJKc3ZCeHdkTk15N09lV1hHRUwwNnZEcmw5dW5vRGdYUm1EVEszSndwdEpEUU9saDVRMUd5RjU0TWQ1WTF4RjFMMi10N3Q3dUw4RXFja19nN0t0cFhrakIzaHFONExFZFVLdWhzTjY4NExMSHVFTEFXYTBXRUxpcXJvWktCVm1NRkU?oc=5",
-          "date": "Sat, 19 Dec 2026 05:35:46 GMT",
-          "source_country": "IN",
-          "country": "IN",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "IN",
-          "llm_subject": "Indian-origin Google AI safety lead quits, warns industry risks an AI Chernobyl "
-        },
-        {
-          "title": "India building alternative trade framework through FTAs, says Sanjeev Sanyal - The Economic Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNYlNlM3VOdHRKTE9QeURfU01DbXVlU0xCRTJ5dHhsV241ZVdjb01mTlljOXdzQlJzWXJmUEZxN0lsdXUya3dBbUFUUEVJR09Za3VLWHlldkZhdU83Um53bktuOWU3RUtzR25vdGcwSHNTcVBMcGlQbU9Zbkk5MW5Mc2lHMFd6bHowbVhmVVJONzd3WmNzUl9Sa05JQ1h6cGxZUTVJSHY0cTlaekZXbVNWdHdUeTlRdU45b25wSGxXSmxsaHJrOFdFZHRfZ0FMZ2F0dkw0em9wVU5HbDhKNVRZVFFKLXVvcUpCTTl2cFB5WWdZSHVuUE82MkVzYkI2eWlRaU9yWFJuS1pYSW9kWGF4QnVyMNIBmAJBVV95cUxPZkp4YVc4alpMbmJoMEpKU0Z0cDgzLTlBeThuR2xlVHRyaHZZdWM2WDZFeS1ZR21iOVZFU2RvWVV3REtGRUlMaHk5Y2lIY3ZtN1F6ZjVCMzY2SlNyOHlqRDRnQ1phQmxBMV9ORGpwV2F0T1VET0ZZSFlXam1haVBJWURoZnVQeG4yRFB3eVY3Qmh2aU5WODBST3BmSDJFb2hxcTNmSkcteGwtdjlFWFdDMmd4RnU2RGFJLWE4RUNIOS05NldqbUdHckVEOHowSEVpZktLejl6ZF9MZExUd0lsYVR4cGIxd3NqYnVIRUlOYlc2MmpTYmxoVFBEYlR4QmtPVG9ZeVlfZ3UxZUtxNHRXSEdESm5jdU9B?oc=5",
-          "date": "Sat, 19 Dec 2026 10:12:10 GMT",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqMHhraW5pTlBQNlREUkJXTlNBVjl1UHlkM01qLUpxZzktcG9rbVFHNlhrejBtUUl4ckpacC04ZVFRMHZRNDNiR0FaYUNtYkxrOHJrN05pQklUVUE0NjBQTjlvV3p3WU5JNE5v?oc=5",
+          "date": "Fri, 18 Dec 2026 01:41:20 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33646,13 +33631,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "India building alternative trade framework through FTAs, says Sanjeev Sanyal - T"
+          "llm_subject": "Is Kashmir terror-free? - DW.com"
         },
         {
-          "title": "India beat Bangladesh in U19 Asia Cup - News Today",
+          "title": "The Day of the Cockroach - Open Magazine",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbjlhQVBrWmJneWh5akJtSHc1WC11MzEyX1Z3X3dvLWI2VW1OUnozVjhZdEhvTEc1RnV1YXBwbFBlZ1RsWGZ0ZUhGa3VaYUowaEhPeUxENktPcHREOERRbjk1NlFPWDVBa0JTTC1Jc0h6bGpESVBGWWVZaG9aYzA?oc=5",
-          "date": "Sat, 19 Dec 2026 07:07:26 GMT",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBucFdqWjdabkxKSkozc2x3RUdtSTg3VXM0clBILVo0MjFKczI5RTNyMTl6TDBkQVBCLUgxdU1GZXU2UWFFaEdjb0QxclAxNUgtTTJ4dnM1cUg3UXdhZERicEt4NVd5Qk9oSmFRMlpFS0g?oc=5",
+          "date": "Sat, 19 Dec 2026 08:55:08 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33661,13 +33646,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "India beat Bangladesh in U19 Asia Cup - News Today"
+          "llm_subject": "The Day of the Cockroach - Open Magazine"
         },
         {
-          "title": "Starbucks faces racism complaint in Ireland after barista writes 'India' on cup - India Today",
+          "title": "BJP chief Nabin calls for identifying leadership among youth, women, stresses need to engage with youngsters - Deccan Herald",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMkhHVVNfSnBaXzZ5OFI0NC1mMHVWbVV5NW9IclUyTXFoWXZ1MUxqTWoxcmJ1X3o2TUNCZ3NRWFI4OE9RZFJTWHJxcDQyUVNvWEdzMGw2VEhLQ3RRcU4tdDFxbG5KUlIzemtsRXVMTkVKNXpfalNQT3k0RGNaRFhfajVwTUh0OTJuVFhjSWpHN2FSeUgxZk93Tm9KM2o3ZzEyZlotRUFzeHRUb004ZFRqTHRtLWsxWVpUcV9mNDlLQko5ajdjYTNsNjdRdXVVY2U3LWdyZzA5em5Id9IB3wFBVV95cUxPWVM0d2kya0xSWEwtSWZ0bzBxQ3VqVmhJbzBNa3dqcnpEWDlVV3h5eHlnSjRPc3lLbmFwd25XTEY4M2VQMktnSTJBRG5USUpkbzNaRE81LWItNEoxdjRGY1VTUkdIQ1BrQjU3Z1NOM0R0R1FodHN5cDZoLWhxZnh1eGdnMllsNWVxbnB0MjFFN2pYV0xMQmIwZEcwZ0ZqOVU3UnBjU2xoYWFfX3V3YVYwT0dYX2Nsc3c0VkFIYVZ3a2JidklPbF9Ncmt5bHo3NFNjZ3lKY3ZvT2pnUkZ2ZkZr?oc=5",
-          "date": "Sat, 19 Dec 2026 04:50:13 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEFEUGhNcENlNVMzTTQ0U296bE1FclVpSjN5OWY5WW9LQzJxRWRZSnVUVGRXdUJ2bG1wSklwblA0cVVtbUlwekcyWE1ERy1UMnVEUG1SZzBaX1Jsb0VnSWpGR3U0Y1hRVksyblpudktrLWNDel9vWXgzT09RWC1mTXlkY2RNaEhRTjVSbk1ZS3RvbkIzVUF2d0dVWmdCSHhsckhKWE12Z0trd0dwNFY5c1QzUTh2cGxlTTl2U0x3ekZjS3A5MkZvWWRMUHhsdmtmZ0QtU3ZLc0Y0ckw1d01tWU5PX0FmQjdGMVJj?oc=5",
+          "date": "Sat, 19 Dec 2026 18:55:35 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33676,13 +33661,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "Starbucks faces racism complaint in Ireland after barista writes 'India' on cup "
+          "llm_subject": "BJP chief Nabin calls for identifying leadership among youth, women, stresses ne"
         },
         {
-          "title": "India has 25 crore school students. Here's what its education system needs - India Today",
+          "title": "Political leaders demand extradition of Hadi’s killers from India - New Age BD",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZUdKNXQxaGZfdDNrZTMydGdqWEQyV1V1anUyalY5dkxDNzZzNGdxQnhHREhkMFE0dVUtaDlEV0p2OExNQXhPQTY5bmNKNTlTYUNoOVJuaXVSRzJmWWowSTFYU0Jld3l1bWh2SmlCaXU4WWFCMVBlVWpZYXNOXzgwTENuWV9yQkxUYVNVT05ZSnlEOXZrMXlrQWNGTFF2SjlaMXNCMTZWaFlwVnNFYUxvRWRfeksxVHgyUXVfbXcyR0lIRUE1U2hkU2RoQllLb3ZWWTlhRDB3cG5sSWd1Q3dQTnY3Z1lZdGk5LXYxR09NS0ZFRnBoNjFOd0pJUi1QenF0aW1QOElwONIBjAJBVV95cUxNYjZ5b1V2TFBpSnB0eHVqQWktRmpiRWkzQUpLR2lzNkFJTEE5VGhlc2ZyQmJFS2NBQ0VEWTdSY2hIaHJEZS1hZWdKMjA3clZKUmhiYXRzQXVjSUNuOTU3TW56Yzd4NVVWZzM0VkJ2TEtrM0l1N2xyTllWeWpybXhmeXpWLTZEU21MRk9jVE92OWR1MFlndXQxNmJ5QlVPSU9lWFo4WnVkOTJINno1cjF2cURodU9rWUxieVpUdkI2aFM5bjd5ang2RF9ESXVxY1ZWYU5zYjhpRi16T0s0aDE2ZW1COE11V25jNWtad3NWbHFRUE1BS0pDU2JhbjFCVXlLZUVaYklwT19JX3F2?oc=5",
-          "date": "Sat, 19 Dec 2026 12:28:21 GMT",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlIyWU1YQnF1R2JzVWt2VVFLa1lqLWZ0eTQ3WkdWaVMxdDFWVDFGZ2QzekFfdi1mSHpwSTFMS2VpX3ZHeEtRaEs2Y0FfQ3pTOVVvaVExdE9UOUJpYVBhYnRReEFXWEhlNGI2dU5DbWp4LWlHZ3p0bXNSVjBYZm5XWXEwbnk2emtLME5XeU5vMnNsdnZxcUlrcmJfdmhkaEpWUzZGQ3BOYWt2bVMydmg4?oc=5",
+          "date": "Fri, 18 Dec 2026 15:35:00 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33691,13 +33676,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "India has 25 crore school students. Here's what its education system needs - Ind"
+          "llm_subject": "Political leaders demand extradition of Hadi’s killers from India - New Age BD"
         },
         {
-          "title": "Court orders FIR against Sonia Gandhi over voter list 'entry' before citizenship - India Today",
+          "title": "Public welfare at centre of AAP’s politics: Cheema - The Tribune",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzAxVEhpUVBJcEJRMGdZSGJfdm5VS21HaEEzWkt6Y0wtUFh1bmtNWEdTZDNGWXNyVlh3NExud1hBTVhkOUpDdmlBT2c2aThzLVdnNUpleGNIZTVzMWxXbUZCQnVMNXVjSU04TWMxTnhOejN2RHNXWHFPV0J3NEdyLUJ0Q0VXR2E3VzVodXlGNVVaXzdnY3JJa3lMb2QxTWx4MU9OaUVhd1RGSnpCcEtCVjgydldyME1IcnR1cHFJaWVzdFBDdEVtYjZfa0VlY1hhMFA5eXVHWXZ6S0ZjMU9rQ3hHQmhTYzB3azlpb1lubUlMTXI5YkxBOFExYnlWUdIBgwJBVV95cUxOeVJvVHloa2hFeFRoTnYzS0ZWamd2MW5TNjM2eVI1RHVwLWg4ZnJZVkN6R2ptaDcteWw3THZJWUZmSnJYZXZnNTItWVFDbi04TXMxNjU0d0RhWExteWNGSVB6ajVzc29MdEFvWWdGZ3MtRWVkSG4waWlfa3ZCSENBWldnNGZtUTk5N3ctMHh6aURCUWg5Rm5kcTVrWkFQQmE3YWpXcGY3OEdoT1JQUWxRZ0NfcnRVM3NjUURYZVg0ZTUzVkZyYS00YUR6VU9oZGN4M29mZXNnYUJOdGh0ODRBZVdSOHZ3ZXFYWTBEUFNaYnRTYk1rWFZjdFlLQ0JQRU1pLV9R?oc=5",
-          "date": "Sat, 19 Dec 2026 11:34:40 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUQ4WW5GWHNvanRkY0tzM3dyZ3BuTUdHSGxWMnFSSjhreFRfZjVWQ1F4U1Vfc252c2xvbFg4MllTNF9kTTJTMERucUQzSzJqaW5Ld1FMMUowUkNibkpRNVVIZTNCVDNHRDcwLUpZSnJ6a0xZUk1HMVdjNnZFRURrTTZ3N0s2UVhEYThtWDFqYW1SbzA3T0F3MU130gGeAUFVX3lxTE1QbDd6T210RF9WeVk4OEpZWVQ3d0lfa3BQV3pmY2NtMWFqTWdoV2ZkcUJuazFrWkdoU0NoSng4a1Izd1JkQ1FEQlhmUWJZZ0R5RDFwSXdWb19xNWlVREFMamtrUHpWZTRmTzFVOEhfS2g2bDNNUXlFSVRPTzdwUEZtY0M4R1lsY1p1QTJmM21hSTFSUGJnX2NIbkdhbkFB?oc=5",
+          "date": "Sat, 19 Dec 2026 20:24:10 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33706,13 +33691,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "Court orders FIR against Sonia Gandhi over voter list 'entry' before citizenship"
+          "llm_subject": "Public welfare at centre of AAP’s politics: Cheema - The Tribune"
         },
         {
-          "title": "What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case - The Indian Express",
+          "title": "Vajpayee started politics of governance, PM Modi made BJP a party of governance: Nitin Nabin | India News - Hindustan Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjdPMWRxOHJYR2xWMlozS2ZzbGNYQkw4WE0tU0VRV05JSm9HckY4RXdXeUpnVE9sRzBfdnlWUURocXVzQWFFSHZua3JjRE0yal9HdE9lMnB3VXRDdWc4bzZvUV81VERmekpFYXQ2aXhwS0lqckZoWXFaMUFkcllvb0lOaTc5T05BLUt2Y3M2WG12c3p1aWJpNFhhdG9tRC1JU2ZQYVlmdGFtM1FFLVBidEgtXzZoR3NwU0wydVpzZ01OTVNEMUU3T0RhQUFyeWFEZVVUNdIB2wFBVV95cUxOY0xJLTZFc3ZDVFZad2o4U1FMc1d2NmpaNzU2NFlWcEVWLVBZdTRISzNSYVVlRGp3dVg4bXhPUklrWVRyaXREbEN1Y3F1eTZQdnFJTUxORVRHUFVGQ2dfM0R1U29OOWh1TEU4VW5NOVhiRnNuV2RDOUZHank5UkZVWDQzV1RqZHhjZGl3R3JaSGRzYlJURHJ4RE1DLUhRNi00U2o0U3VXZTJGdXN5a0NYbUl0ZEFmQWhRbkZBZHdieVJaRkFJdlNZNy1NWHc5c1BMa2RTb2lwZS1pcU0?oc=5",
-          "date": "Sat, 19 Dec 2026 11:47:47 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ3FKNGNfdTI3MXlfc09rTnZOUXZ4RGxlOG1jdWdGMm5hNlhJdF8zcW9wMWV2Q2gycXJfNWt3aUo0Z0l2dWJpbWY5YlJ6MFV6X3ZCV2l2TEIzSERGVjIxNjBDUXBjYWJtTmIwS3Zkek8tQjNPOGZJMkZnTzhNelpOSVlxUUJDWXFvS2pING1yYm44RzdiV2Vfd2xzdEtDdDRBWmFEdU80TW02RmVmZWZHd1NxT3NVYXhMMkk1bzY1XzRJam9pcDRhZmhWNkRNMXQ0Y3J3ampNTWcxbFc5MlZWUk1XVXpiTVk10gHuAUFVX3lxTFBtTzIyVHZGUGVOaTVHR1pNRGdWU2RDcDVGeVVkSG5nOVdrUHZ5bGFnano4VFZwcXRid2lPX3NNSFp0VFRkb1ZPeVJ5YTl2QVBEam9Dd3hCRHBXMVFYQTlqMzRpdnJXeGowWHdFd2VIVnJfRk5lcWEwS3pmTWk3VGtGNGZEbVZGTzgycjR4UGdPODB5X1NyZzhNZjJIUW1HSjF3YXBHdkZBeW51WU4yX0FzbjJQUGFiVU9MOXFobWNlQktCNkFmQTVCeUxlcUpQanB2b25VMnh3eWMzZ0RXR01IMkFLOGM1Z0ZOU0ZwZmc?oc=5",
+          "date": "Sat, 19 Dec 2026 16:48:33 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33721,13 +33706,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rol"
+          "llm_subject": "Vajpayee started politics of governance, PM Modi made BJP a party of governance:"
         },
         {
-          "title": "Indian teacher in Japan loses half an hour's pay for being late. But there's a catch - India Today",
+          "title": "India reset shows challenges in Carney’s ‘values-based realism’ - Canadian Affairs",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmtobGVqVW9DYTA3RXU1ajZuc1c4WDV1a3FucWpNTFNqdTdLZ0hkZU1SSnVNYUtMbmFucDcyVV8tSkNqbWpOcDk1bHVFOVhEaVhSQmxoOFlYNnZjeHo1Zjd3cnY5NjAyejhsOEU3LXJONEJMNVFDOVJGV2tXQUYwUHZFTmpNNERTcTZQVmdZRXhHd2pyWl9iaU42U1I0LXF4SV9mNU8zNUZJTDY0ai00U1JSOUZXckpZc3JWYWJOLVZiNnpaSXF3aEFEcWtfYkR4Z0NvQnhkZmhZN0tjVnJN0gHkAUFVX3lxTE1Pd1JnTk1tX05uakZNMEVCSXU2YzRJZGp1Zl9xcmVqaWNpNkFTcW5XRl85bEJfUXpPdHVxekMwNzdhLUV2RG5TSjdHMjY2VzQ2WmVmZXR2Xzh0ZGUwZHcyTFpLejEzbWgwWFlsVFVpdUFJVFZaODdlYzVUWE5qU25PY1VudnZqaU1UcVFvSVVLbGtRYTA0TzVONnFQV0phZ1Z4V2NBV3NMOWg5bjlxYVM5YkplVFhNYjh2Y2tITGlabUxEZm1jQnhIQlBiMGs1U21IcGV2Ml9pVFFhVWdrRnRSRHZrZw?oc=5",
-          "date": "Sat, 19 Dec 2026 10:03:30 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdGZtOG1Nczh0dGJLTkJ4U0s5S05NSWlDaEtQdTBYSDFTdlRfaXVrTnB3VmVFRUN6ZVgzSDFxdUxaZ1YzWmw4Ql9BNVdreGNlSGhDSzMxX0lfNWs3bnZJUlZOX1pCdU5Fc3k5clRMNWozRkdFSGhlZDU4TmNXWng1ZVIyYnBhUjYxX0NGZzlmMWdGclZFZUdUYTBodWQzazVlTEctRjNEY0Y?oc=5",
+          "date": "Fri, 18 Dec 2026 09:00:00 GMT",
           "source_country": "IN",
           "country": "IN",
           "category": "neutral",
@@ -33736,7 +33721,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IN",
-          "llm_subject": "Indian teacher in Japan loses half an hour's pay for being late. But there's a c"
+          "llm_subject": "India reset shows challenges in Carney’s ‘values-based realism’ - Canadian Affai"
+        },
+        {
+          "title": "Indo-US Trade Deal: India’s Economic Diplomacy’s Resilience and Reach in the High Politics of Trade - India Narrative",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWdVVEV2MWJ4dkpmSHFPODk4TUFWTmNNWGlhT3MtWFhkRDBRejllVndTQkhCNWZNc0FpVVBidXZEdVI4QUQ0MnRyZXhodUgweHJIRHdldFNqb1NTbEtoWXF3c05uMVNoajhyWUJQSTM3Vkp3SGJZNnUxY1ZQS2tYTXZ0cGZBbDFOTkk1VWNraE1hYUFEWHRBRjlTc2d6NGtXOUhmTmdnMlhXU1hWU0YzRGZsZl9LMWVXUEVVbEJNMU1hQll4N3I3eUJ0ZnhIOUZUeHc?oc=5",
+          "date": "Fri, 18 Dec 2026 00:30:00 GMT",
+          "source_country": "IN",
+          "country": "IN",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "IN",
+          "llm_subject": "Indo-US Trade Deal: India’s Economic Diplomacy’s Resilience and Reach in the Hig"
         }
       ]
     },
@@ -35487,7 +35487,7 @@ window.WTI_DATA = {
           "title": "China-Japan diplomatic row set to escalate over Tokyo-Taipei trade deal - DW.com",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbXE0VURaWUxlQTFqcXlxckRNbEpkYXZmOE4zRmd0OXE4bXlESkJ1ZWZzQjJTcERMTFZqVXFvRXUxbzhYR1lJOTQ3WmJlamdQMUxKcWs4ZVF0a1hRSlc2MktkOGJLaWVGQVRJelZNODI2N01Bbm9taXRQSVdyUzItOTdWLWdWUnBpYkNfTTVHZ9IBjwFBVV95cUxQMGgtbUs4Nmc4Q1NJWUhRZmJlVmZEUHd0SXpITHVxVE1KSE1iQjJkR0VPampSbDd2UkVaNWZXbUYyTzJyQTR6UUYtUnMzQUxBaEU2S3E2TWtFY2tNbTBvdk1QV3lVeXZEaEcyLVBFN1Q4eFJMYm1lUHFBSWpuZEY4aF96Y2lHblhOSF9tZjlqcw?oc=5",
-          "date": "Fri, 18 Dec 2026 15:17:51 GMT",
+          "date": "Fri, 18 Dec 2026 21:12:56 GMT",
           "source_country": "TW",
           "country": "TW",
           "category": "neutral",
@@ -35497,21 +35497,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TW",
           "llm_subject": "China-Japan diplomatic row set to escalate over Tokyo-Taipei trade deal - DW.com"
-        },
-        {
-          "title": "Taiwan's Economy Is Booming On AI, But 9 In 10 Workers Are Missing Out | The Reason Why - NDTV Profit",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlZd2hXbVJKa1BDa2ZUOVhmdmFKZm00MTFQRmxjbjlJRXc0bEZZSlVYNUpzMDRvQUs4eWhpU21qTmVGMWRWMjd4MVhVbldFaTBBM0w5Y3lJOHlxaGw1X3VhSlNzdG95cDlqQW00RVNfZXU4Q0Y0R05kY0ZUanpHeHFPRDlpbDNYd0ExWmY1eWpNNDV5MFVVMlYycm5laC1yNkhDaHZzU1NtbHBtNXVvQ3NqTkozS2U5REhWbmNsakJhTzVxc3fSAc4BQVVfeXFMTkx1Q200c1lBN2ZpbXJYaUtOWThXSXJ3ZEx0Ujl4T1VMVnBPLXV3aUpnTmZWcWhnd2d4QVBtTEg0UEhQejdjd2o2Sk5wU1RhLS1KUy1WVjd1N1FxV040UjRMb1JOYWlUbWpISkgwemZ2SWFDMWRjdG9qc1Rub0I4OEVLS2tSZ1dyRTJkb1RzeWt4UEdvd2VnS3E0ZVlnUzBQVE5QdVBKbWQ3SXN2LTI2QlpjMkVWTEZIRHNFWlFZLWtWMVlpelptZURmQ2czdWc?oc=5",
-          "date": "Thu, 17 Dec 2026 16:44:05 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "Taiwan's Economy Is Booming On AI, But 9 In 10 Workers Are Missing Out | The Rea"
         },
         {
           "title": "Taiwan, Japan sign economic framework amid Beijing pressure - IntelliNews",
@@ -35529,10 +35514,10 @@ window.WTI_DATA = {
           "llm_subject": "Taiwan, Japan sign economic framework amid Beijing pressure - IntelliNews"
         },
         {
-          "title": "Fed policy and US national security scrutiny of Nvidia ‘could affect Taiwan’s AI sector and financial markets’ - 联合早报",
+          "title": "Taiwan to probe 10 local firms on the new US chip-diversion blacklist - MLQ.ai",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUtQb3RxelQ0Vkl0SXhLTE5UOG1CYkpWS1YxZzNrWDRmcm9zSjJwQW9LZDRvZEZmdC1zdmt2bXhIZVcwRWNfQk1CQnhab3ZsT0MwcXhBNGxKVndUamNRVVVWdGwwaFgwQnp0d0VkTWtJdFpNS3JzaWlTSkdVZXc2SEY4ekF6YkM4MkVpSFJQanRvNHRvWDUwdTJLenMwRWJXTk9kTHlMTGc3VXh5MmN3ZmU4emZDYnlIY1JaMm84Wms2TkFBSmRLWWxxOGIzMUl2amNMcTBn?oc=5",
-          "date": "Thu, 17 Dec 2026 16:00:56 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNUI0OEVMUVRRNjFrZVNIU3Q3WHMxVmp0SjlaNnVuUV9EV2IxX1BsdEQzWXdTSTc2bmJ2UWFwdXRudXVBQnd5MExENjF5dE5YdmFidHhNZWZhUHZuRFh2QzVFT2ZqcUdDejZyVWR5bXdaNEhSS3JjNW9WUm1FSjI1RF9WZlVFbVQ1UjFXNFJXZ3ZxTDIz?oc=5",
+          "date": "Sat, 19 Dec 2026 14:23:46 GMT",
           "source_country": "TW",
           "country": "TW",
           "category": "neutral",
@@ -35541,13 +35526,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TW",
-          "llm_subject": "Fed policy and US national security scrutiny of Nvidia ‘could affect Taiwan’s AI"
+          "llm_subject": "Taiwan to probe 10 local firms on the new US chip-diversion blacklist - MLQ.ai"
         },
         {
-          "title": "Taiwan debates security vigilance after street filming row - South China Morning Post",
+          "title": "After US blacklist, Taiwan wants a look at firms’ export records - Digg",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHNCeDJyNWtBVy1ndkhCSExrbG5YRlJzbldwdHRqZmwwZ0tzTzdxVnM3QldVZDRsMmpCTDRkalpsUEVZVk4yR0tVTG9JT19mSFBjSmRzYjFTdUJOR2FhdWtfRkVUdXJyWnM4RVQzOUlYREt4RzdkbU9BbkRGUWhjX3JLWVNNQS11REY5RWVCVWM2SUJ1M3RXSHV2bWpSMGdOcDd4QW40MmNVME5FRkVPMHRxUE5YamFxVHoyby1LQ3F3UUpidFVnNUh3dG5NaHBY0gHQAUFVX3lxTE9sSzlwRkxhTzJGWllkZmREUndVSm1FU3gtdkJlT1NKN2FlaTVSTGtVSW90OEJTaHZjZzBQR25STmdxVFkyblpsZTFEOWotUGVVZm9PdnZTYWdaRzJ4T3NpVjkxQi1RMUhqOGtLZ0I2SHZQUENackh4SDVfWWZ5a0pTTEZuZlV5SW5ONUdsVzJZVXFjUXBRU3JSQXNMQXVVa2pJYlR3TWdrdU1Bb1RLcWRtX2JVQ1F5Y3N0N2I2YTA2YnY0azJrUWVzMHBuMHVUU1U?oc=5",
-          "date": "Sat, 19 Dec 2026 04:00:11 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Mdzk1cHpOeVo5Tm9fNHlzZjJCT0NocHBGbGo5ZHFBNk5HVTFWazNjYm5SRGptbzFFa29lMVJFU1BEcjlYR3UtUmRNYXpObkNoZmc?oc=5",
+          "date": "Sat, 19 Dec 2026 09:06:03 GMT",
           "source_country": "TW",
           "country": "TW",
           "category": "neutral",
@@ -35556,112 +35541,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TW",
-          "llm_subject": "Taiwan debates security vigilance after street filming row - South China Morning"
-        },
-        {
-          "title": "The PORCUPINE Act: What Does It Mean For Taiwan? - Taiwan Security Monitor",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wWnN0YWNXUjZjV0pQaGl2WlRVUUZvMkk0VXJfZjFkeG9PalAtakkxdDh0YXlsSE51VUlhaHJNLUwwZFJoNGQ0QzhhVFVncHZCNUhhV21tWi1PcG1UTGp6TURTRUttbU4tM2ZsUFBaVjRRWGU3a3VYOV91elh4QQ?oc=5",
-          "date": "Fri, 18 Dec 2026 18:04:32 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "The PORCUPINE Act: What Does It Mean For Taiwan? - Taiwan Security Monitor"
-        },
-        {
-          "title": "Taiwan receives 3 more delayed US fighter jets - ABC News - Breaking News, Latest News and Videos",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlNnSzJXNk1jWTlTczZLMVZFazUybzZtejdOaV9sT0QwYjIzQ1AyS242cmxBb25MV3BCRjlsUDlHa0tfYXBNQURzYU1PeUhxYjd6Z1dacDlkeFdGQzI3SUR0ODJfMmFNLTQ4dW5qcUIwZlNXWUhORDlLUzRyb2RlVktKOGdqVVJzbWx5RURCQmU4ckZ2aGJPd2szTdIBoAFBVV95cUxPb3FLY1ItcWl5QW1WV1ZsamZvRjBlUzZSQWdDUUt1bi1qRjBJcUs1RFI2RFU4TlI4cGVHa29Sd0RETjZ2cFhpT1lZcThzSDdVOWRZMUVmM2s2VnA3MFJZSzFFYk5JcDBWVDdpdFh5aWFLT25yWDY1U0syTmk1MkZaNnhNNUhtakRxX2dnam5sMHVJQVg0ZXo0NWtnSlhmRFFQ?oc=5",
-          "date": "Fri, 18 Dec 2026 10:33:47 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "Taiwan receives 3 more delayed US fighter jets - ABC News - Breaking News, Lates"
-        },
-        {
-          "title": "Three more fighter jets delivered from the US - Taipei Times",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94ZEZqRlpXYWc4SVJBdHVuN3h1VEF5TExaeERXekF5ajNnXy1VcXBiajQ3bkNVU1dDUmhsNzhKOHJTbUwza3lRMTJkaXRES192eTVacWVRY09RU3I1WFh3azY3NklZc1pnbjZkQzRBejNzU0swQ3E4bVFR?oc=5",
-          "date": "Fri, 18 Dec 2026 16:00:00 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "Three more fighter jets delivered from the US - Taipei Times"
-        },
-        {
-          "title": "Taiwan says Macau’s first national security case raises free speech concerns; Macau accuses it of spreading lies - 联合早报",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFdlNVAxNnk2YVJ6bXlITjZjUG9lQTZMQWpNR29zZEdrQWdPLWQzc1RRZ3oxWVRab19jRW9OQm44YTVpRFZSV2ZVb2wwMWlpaUxNYlg1WXlKaDF0bzhxZFVuWEZULUo4YUtybW9vTUhpLW5OTmxfQ0wtZ015Q0xWTUsyd043c29TX2RjSVBwSExGZUVwMFJmUGJiMmFoNEY5NWhNc2I3OUxWZG5zNkpueDhDVXV6V1Rua2p2TU5QT0ljSXN4QnF6a0NzT3o?oc=5",
-          "date": "Sat, 19 Dec 2026 10:30:51 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "Taiwan says Macau’s first national security case raises free speech concerns; Ma"
-        },
-        {
-          "title": "The Case for Closer Europe–Taiwan Cooperation - 想想論壇",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tQzRfWWRLT2M5VDIyTHJXZlZOLUFYb3NoTmhNUE1EekpzX0ZKbVhzN1gybU9HUHk5bDhDaDVkUF9zOHM4V3QzSlVoLXNMVGJHSnVRVThJTkRodF9G?oc=5",
-          "date": "Fri, 18 Dec 2026 00:03:02 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "The Case for Closer Europe–Taiwan Cooperation - 想想論壇"
-        },
-        {
-          "title": "China accused of using local establishments to infiltrate Taiwan’s military bases - ANI News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVjlmTnZxbjhVLXgzaEZtZVNHQXJMR0pSdnV6M3k1YzNDdHhrOUFUMUx0aTZKTU14aHFiY252S3VTejAwNFF2WGFyRFVxWWI0ZWlTcGxZQ19vWkFWVTZGQUZEcDlfcFBuRUpHM2lzSHY0NmtXMjZiNVllbGpNUDhhd2JpSW8ydV9yUHVPa3RCcTR5N0VqYUVPRzRfdjJiYnZreDB3eUtnYlFKcjFhc2dZclM5R0c5OXRHMHI5VWt3UEVZakF1OTltMVNKNDRUVDNOVDdFXw?oc=5",
-          "date": "Fri, 18 Dec 2026 11:53:00 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "China accused of using local establishments to infiltrate Taiwan’s military base"
-        },
-        {
-          "title": "Taiwan Receives Three More US F-16V Fighter Jets; Deliveries Reach Eight of 66 Ordered - Hindusthan Samachar English",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEIxTDhaWEtEZmg1clJ4TzRqU2swdXdLWFpCWEM5THFXYnZaeC1NMVRzdlZaR0UyN3dSUFN3RVpvZHozcUh1OTFqeHltd3Yyc3NfN2liUS0zZDNoMXdZYzZGVk52dXhXcHBQLUY5NWNpX1JxNEdCa1JvTzNsS3E1U3NOVUhIR0pnNDRsRWcyUkQzalE?oc=5",
-          "date": "Sat, 19 Dec 2026 05:44:01 GMT",
-          "source_country": "TW",
-          "country": "TW",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "TW",
-          "llm_subject": "Taiwan Receives Three More US F-16V Fighter Jets; Deliveries Reach Eight of 66 O"
+          "llm_subject": "After US blacklist, Taiwan wants a look at firms’ export records - Digg"
         },
         {
           "title": "State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi - PBS",
@@ -35682,7 +35562,7 @@ window.WTI_DATA = {
           "title": "Trump calls Taiwan-made chips 'made in China' - DW.com",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
-          "date": "Sat, 19 Dec 2026 00:49:44 GMT",
+          "date": "Sat, 19 Dec 2026 00:00:25 GMT",
           "source_country": "TW",
           "country": "TW",
           "category": "neutral",
@@ -35692,6 +35572,126 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "TW",
           "llm_subject": "Trump calls Taiwan-made chips 'made in China' - DW.com"
+        },
+        {
+          "title": "Trump Refers to China as Top Chipmaker in Slight to Taiwan - Bloomberg.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIelppUVBRM3I2VDdNaHBhdU5pSzA5aE5wOVRWUXp1azcwaG1tSExocnFOSEJZRm4ycmd1MDB3TjFZeU1iWUUya2dDSWZxM2YzRVBSOXUxRHpqVWV3dnZTWDhLMHozVXo2V0U3SkxPekRLaXNtbmtlTDdrV3V4dDN3X0E0Z1lHNEdXbk8wN2k1TVV3a1E?oc=5",
+          "date": "Sat, 19 Dec 2026 05:58:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "Trump Refers to China as Top Chipmaker in Slight to Taiwan - Bloomberg.com"
+        },
+        {
+          "title": "Taiwan debates security vigilance after street filming row - South China Morning Post",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHNCeDJyNWtBVy1ndkhCSExrbG5YRlJzbldwdHRqZmwwZ0tzTzdxVnM3QldVZDRsMmpCTDRkalpsUEVZVk4yR0tVTG9JT19mSFBjSmRzYjFTdUJOR2FhdWtfRkVUdXJyWnM4RVQzOUlYREt4RzdkbU9BbkRGUWhjX3JLWVNNQS11REY5RWVCVWM2SUJ1M3RXSHV2bWpSMGdOcDd4QW40MmNVME5FRkVPMHRxUE5YamFxVHoyby1LQ3F3UUpidFVnNUh3dG5NaHBY0gHQAUFVX3lxTE9sSzlwRkxhTzJGWllkZmREUndVSm1FU3gtdkJlT1NKN2FlaTVSTGtVSW90OEJTaHZjZzBQR25STmdxVFkyblpsZTFEOWotUGVVZm9PdnZTYWdaRzJ4T3NpVjkxQi1RMUhqOGtLZ0I2SHZQUENackh4SDVfWWZ5a0pTTEZuZlV5SW5ONUdsVzJZVXFjUXBRU3JSQXNMQXVVa2pJYlR3TWdrdU1Bb1RLcWRtX2JVQ1F5Y3N0N2I2YTA2YnY0azJrUWVzMHBuMHVUU1U?oc=5",
+          "date": "Sat, 19 Dec 2026 04:00:11 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "Taiwan debates security vigilance after street filming row - South China Morning"
+        },
+        {
+          "title": "Taiwan's NT$10,000 cash handout moves closer to reality - Focus Taiwan",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TaFhyanZJWEJzNkFidjg5S3ZkNl85RGF2Z3RRdmxzczR2akY1bXA5dS1sR0NLaEhkSnRjdzl5N2pMM3VCWUFob2JqcDBlZDJuZGJRd1BPYw?oc=5",
+          "date": "Fri, 18 Dec 2026 11:06:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "Taiwan's NT$10,000 cash handout moves closer to reality - Focus Taiwan"
+        },
+        {
+          "title": "'Time running out' as China bends Taiwan Strait status quo: think tank - Nikkei Asia",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQajJIa09ucXJPSDJydmxyakNLUy1DV1did0lhTlpaU211WVZoWVhVRmE1M0ZkTzEzTS1ETEQ1WHk3VUhaRE1YQTA1Uk5jVHZLeXBENkFZZVpPSU43bllEdGxFay1TRF96blJ1bWlsemctXzVEcUdaeWxxUGMzTDZpMzR5Q3ZNMURTY29jLUEtZmNVU0FTVFN3SlZPcjVSc29vb0h2MmNHYW56dFFIYWtvZlluRW1McFRpV2ZlOF9iYjU3eG1YQTFBcUt0d2ZEQzEybTRVMThtVQ?oc=5",
+          "date": "Fri, 18 Dec 2026 04:28:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "'Time running out' as China bends Taiwan Strait status quo: think tank - Nikkei "
+        },
+        {
+          "title": "U.S. says China inaccurately quoted Trump on Taiwan - The Japan Times",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSG9nSzVaUEZwblJ0U3V5a01lUi1DSlM4bHJYX0hLeDJCcW53dFRGTlJQOG05Sk11cGJsZUNULUtZTC1INlR5eGxiWk1KX1RpR3Q3WjhGbjltVHpNTEtrSXFaT0QzUEhmZmRIR05iY3h3cmtkSDlPU21FYVcxV19COUtMdU90alRielN6aGlWU0VSd19pOUI3TA?oc=5",
+          "date": "Fri, 18 Dec 2026 05:43:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "U.S. says China inaccurately quoted Trump on Taiwan - The Japan Times"
+        },
+        {
+          "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVV9pVnlMRzRNVUFPazA0WEhMZ19LNGVFSGw3ZXJWcUkzd29jQXY0WjhCSGlIME9pX1JEN2dPdE01blZVVnFJaFR2YUtXV2tVRXlRM0tsRQ?oc=5",
+          "date": "Sat, 19 Dec 2026 09:11:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Ta"
+        },
+        {
+          "title": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections - Focus Taiwan",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBua1B0RC1kSXF3UlZEQjFMODRMN3VVMFh2Sm91a21oQm1idHg0N01xdUczbHJJdUtwc0dwSGtjejlYOV9CMnRfdmZObVlScUdBU1U2NTZTTQ?oc=5",
+          "date": "Sat, 19 Dec 2026 11:18:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections"
+        },
+        {
+          "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace - Focus Taiwan",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1veXdGc1MtaGtuOHpUdHFsRGF0aGg1LVBNbk1NYi1aRklkWnVPZ0VvaDlhMkF1MG1reUMxNHJyZklkT2ZVVmhYbE9Kc1VVUjJZRG42QU52aw?oc=5",
+          "date": "Sat, 19 Dec 2026 04:35:00 GMT",
+          "source_country": "TW",
+          "country": "TW",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "TW",
+          "llm_subject": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace - Focus Ta"
         }
       ]
     },
@@ -35930,15 +35930,45 @@ window.WTI_DATA = {
     },
     "AU": {
       "name": "Australia",
-      "index": 2.92,
-      "raw_score": 1.0,
-      "status": "STABLE",
+      "index": 5.48,
+      "raw_score": 2.87,
+      "status": "ELEVATED",
       "events": [
         {
-          "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves - WSJ",
+          "title": "Australian retailers Kmart, Aldi disclose cyberattacks - Reuters",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb25OczV1UGlsTU9KLTM3MTFqa0gzQ2UteTA5VzRlM1JtanZmSzhDSUFHQ3FzVnduaktTVExHUE5wck9EVkV1R3lKWVBzbTlvbEhkMGIydFN3ekpyXzZ4SE5GN2R0ODlfeWpLUk1pN0VRVkw2Wk5oMEg0RklZTnVrTVZDazJYUUhjeGp2bW5aQ24yS2pPZXNRM05OU05DRjVScWdmR04yNW8zV0lNVmhRM3hnMVdkTDZ6?oc=5",
-          "date": "Fri, 18 Dec 2026 17:07:57 GMT",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5",
+          "date": "Sat, 19 Dec 2026 10:02:30 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "Australian retailers Kmart, Aldi disclose cyberattacks - Reuters"
+        },
+        {
+          "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf - ABC News & Headlines – Australian Broadcasting Corporation",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhoSjNVem90eUpXWDRVV1A5RmxUV2I2eXplWHpnNEkxbHVNOG1LRUNqTE1zZGhYQTJoVDkwN3pSbkxxZzcydVVRTFJZMmx5MDI3SE9WakVJanVXRmlndUN2Z0plWTFXYUtFcXRRUE5qN18tMEEzMzNZLTJsVVFrNnhmUW9RdzZULTBoa0hBb3JaYlJhb2xHYW41OXc2YkZPMFVMdGo5em1YQQ?oc=5",
+          "date": "Sat, 19 Dec 2026 18:00:00 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "Preparing for emergencies when a cyber attack can clear a supermarket shelf - AB"
+        },
+        {
+          "title": "Golf Australia security incident: Clubs urged to change passwords as handicapping disruption continues - Australian Golf Digest",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnIzeFJDQ25vODdMTXZBT3lYdFkyQU5jYlRrd1FIc00wTDZZY3FFV1Qtd3BlcXZNTWNjS3RPWi00bUpJTE9QVnF0WFFnTERhWkhTRVlSS0t0WERDLXB2RC1NcjNJWERUY0hCLUZuUXFYaE1Tc3pvaV9RcmJxTUE4Y1JqS0F1SzBkN2Y3Qm1FcGxXU0VuLWE4ZFFmS1EzU0xvbTdHVkhQWTZOWDIyTU9BS1dmN3c3dWVUblpxOUlGbnFZQ3dKZURZOGdZX3ZaNnB0UmRqbW9GWF9vUQ?oc=5",
+          "date": "Sat, 19 Dec 2026 02:42:39 GMT",
           "source_country": "AU",
           "country": "AU",
           "category": "neutral",
@@ -35947,130 +35977,10 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AU",
-          "llm_subject": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves - WSJ"
+          "llm_subject": "Golf Australia security incident: Clubs urged to change passwords as handicappin"
         },
         {
-          "title": "Westpac’s Model Points To A Rare Dip In Australia’s Economy - Finimize",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlhJZWlqNWVFSGZzQTRHaTRfdFlXTTJHZ09CeHRuVGRiRTRFVUlNNlh6dlg5VERYQXQ4M2tyRGo3eTBnRmtkNkxtUEFXVGZ6SEtNTVZjNVZkdzllNEsydGFSSXZONDUwVkVScGtWMTRrQmxHU1VFdEtodnAyVFZNNjRiVGZSVEZhRGtfOWtjcw?oc=5",
-          "date": "Fri, 18 Dec 2026 01:52:08 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Westpac’s Model Points To A Rare Dip In Australia’s Economy - Finimize"
-        },
-        {
-          "title": "Westpac tips rare negative GDP, recession concerns rise - Ticker News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzBSMzBoalN1Qk5Odklpb09KZGxWaWpkbXhHWlk1STJ0cmNZUERfSW1oUXpyUHJIODJ2Qjd5MlpvVnhzcXIzaVlPcWNUM25ldmdrRmlCbXNGdzJtU25QRFpCT3d5M1ZrMXFnb3JBUHVSTEtBX3hPdGFodVBaN2M0aVFLMkN1VXhDZER4MGZSdXBSS2cwck5mbA?oc=5",
-          "date": "Fri, 18 Dec 2026 04:49:22 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Westpac tips rare negative GDP, recession concerns rise - Ticker News"
-        },
-        {
-          "title": "Why Is the Shift Towards Part-Time Employment Significant for Australia’s Economy? - Kalkine",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2NZZXBsd0NGWFRYS0hhZFpfaVdmNFg5d0tBX1V5QllvdmhnaFlNYW4tSi1Eb3R6YlJnSFo3OWVOclZqRXJPTVdQckVTNFJpWDZIS2lBZ1FWbVdDU1Zpbmd6dnZseUp5cG5TT1JfZkhEeFV1ajQ2TnIxTk5YN3dTMTFvbk1jbHJSQ0kxWnFZRXU0UFc3dnU3T2NnR3lZdFFzZGxfSzJ5aUl3OXNHcFpYZXdJdWpoQ2d4TEZoSkZDaw?oc=5",
-          "date": "Fri, 18 Dec 2026 11:45:00 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Why Is the Shift Towards Part-Time Employment Significant for Australia’s Econom"
-        },
-        {
-          "title": "Cuban economy buckles as US piles on pressure - News.com.au",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUVraDEtMlRxWFQ5Wm54NktSVl9XUEtselBaRHVNZW92UlM1Tm00N3lTN0h6SEIxaGJkS09wVGsxbkNyV0o0TnNNdUlnX29Vb2NVdTgyY0dVV2RldGhaV3JqU1RSOXZnRDdtMWUxSmh5cThYTm9FUC15cWlCeUpPTVo5Y19MSEpHTllSa0l0a0R5b2pMalBzakE2U1JPNTJROURHZTdiUVpUal9JZmV5akttNEVKZmxkTHdIeTU5NDdSem_SAcgBQVVfeXFMTVVJR1FZSkxiamRyQ2dTVXFQMjd6UXBWMTNCSmxWYkRJbkJkcGtHSkZhNlBmY2puT0tiemkwaHFKNXFFU01fS0JjRVBlNmYyc1Y1UlZLaGZweEVNTG5Gc201NkZ0dkx5eXVSY2JpM3JzeDdXWTVhTnNrT1BIRUVEajItN2c5dm5MOG5WaGNrNVBHcHRjckdhM0I3a2oyYjBpNUxkMmluSUJxQXZ4bWJlV1RzLWNNcGhtRTBDZjVrNTdLSTA5dVZicGg?oc=5",
-          "date": "Sat, 19 Dec 2026 03:28:46 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Cuban economy buckles as US piles on pressure - News.com.au"
-        },
-        {
-          "title": "Goldman Sachs puts chances of a 2027 recession at one in three - AFR",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMW90RkVwWm5EczlGeURXVnZWMnktSWdVRlgtU195WmpSbTIwc2xScERZMDM1Y3BPZVppNWQ0QXlLaEZIaWFlVXVqdjdZYzMweWlKeEFwY0JONXFzU2RMUzk3b3VrbU8wbldsTzFRc1hjdzlIUWFTQ1dLQTl6WGl2REJDdGNmNDZkOEUxTG5vV2syYk9rSHc?oc=5",
-          "date": "Fri, 18 Dec 2026 04:28:00 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Goldman Sachs puts chances of a 2027 recession at one in three - AFR"
-        },
-        {
-          "title": "Australia’s economy losing momentum as Westpac tips negative GDP growth in December quarter - The West Australian",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0lWS0ZFYXV4SXZhSHktRkNxNGhybDZkUHFhNGE5UHRKQ0FDV3J2TDdPdHdRTW81am9MOC1KQlYxTnVwS0FuT3BQTUMwbTdCcnpFSWo1dDNqWW9Idk5GLV9kWVlBNW5IOUJvVWFlWm94OFhwdlQzb3dMMFFLdFN1RlZVelViYnZicVNfSXlKSGkwcjViU29HM0FZV093S3VvenZqZmxNcGEyTDVlRG43dkEycHZ0Sm4yREpqQkpLSXJ6Yzh2WmhsWEtXb0ZvX2xYYlBSa0NzazA?oc=5",
-          "date": "Fri, 18 Dec 2026 03:43:00 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Australia’s economy losing momentum as Westpac tips negative GDP growth in Decem"
-        },
-        {
-          "title": "Believe in it, or not, climate change is killing the economy. Renewables offer a lifeline - Renew Economy",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0hlMDFybTlQSXpVMjhKel9Gc2haVDRvRWNmUXl3TTRvc2xFY01xelAyZXhNcm1obFV0c1VDQlMzbFQ3VGdJR082X3czYmJCMHRCcUVtYXY0ekRCdlFuS2ZSN2tFRHRqVmxRWkttVWpoejQwUVN2YkVNSjFxdDZ1TWw2Nk5GNlpaek94dmtNRXRFLVlOdllBVnhONHVaQXBqLXg4bTR0SnctbmxVMmRzQUxwNGlwUdIBuwFBVV95cUxNei1fUDIxSEJodnNPZi1CZkl2SG9Lc3ZxS1EtZFZoRXRZYkxiVmRyeGxJQmFreFlmXzF4OVlFWEdVMGVLNEhQeHlMcnFNYzhKc1Vwcy1tSjhqOXozMnE3a3Q2eWc0d0haV3RSQzhkdFVpZjhYT3NyVGdTZkt4VEptYlN5ZmlLM2E2X2VrUUFJYlByUGhQSFJMOGxLTTA4MXloM2VadUw2VUQyNm43X2Y5ZTllMzJsWUxlUHFv?oc=5",
-          "date": "Fri, 18 Dec 2026 04:02:20 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Believe in it, or not, climate change is killing the economy. Renewables offer a"
-        },
-        {
-          "title": "Charities scale back programs as cost of living hits the donor dollar - AFR",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcEZreURUY1htUHh0Rmo1Nzh0UlpsNWVvTklEOGwzQnh3eGVNd0dYN002cVM5RHh5V1pCanBhVmhCYmRKd0V3bi03Q094alJGU2VCNnEtV01SQXhJNnVDLWxURmlpSFpicWpfTUdLazBIejZyTWNrVWdldm1mZ2F6VHRVVGJFbURqalJ1cWhqTWNMZ0RlbjNRb0pMUXp6cWM?oc=5",
-          "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-          "source_country": "AU",
-          "country": "AU",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "AU",
-          "llm_subject": "Charities scale back programs as cost of living hits the donor dollar - AFR"
-        },
-        {
-          "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’ - Bloomberg",
+          "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’ - Bloomberg.com",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamI2NkdMaEtRMTlFaUl0bENDZ0pRVkp2OVJiWFdqZ0RPYmc4bVlNX0ZLR3BwVWtTVG5rY25CM0dGRXoyQ1lSaHRhejV3VWl4NFhNTU1HTUMxMzB2clJUcjBDbWktRUZKeTZPTkR0ZWx4dnBvRmR0SkZIcnM3bW15VVF4bTVHZWhUM3VfeTlhUkdySTlobEl2cnN4dDNCdFV1a3dFbWhEcGZ6N3ZLUWc?oc=5",
           "date": "Sat, 19 Dec 2026 05:02:00 GMT",
@@ -36082,7 +35992,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AU",
-          "llm_subject": "Aldi Says Australian Systems Impacted by ‘Security Incident’ - Bloomberg"
+          "llm_subject": "Aldi Says Australian Systems Impacted by ‘Security Incident’ - Bloomberg.com"
         },
         {
           "title": "Aldi confirms a security incident hit its internal and supplier systems in Australia - Startup Fortune",
@@ -36100,10 +36010,10 @@ window.WTI_DATA = {
           "llm_subject": "Aldi confirms a security incident hit its internal and supplier systems in Austr"
         },
         {
-          "title": "Golf Australia security incident: Clubs urged to change passwords as handicapping disruption continues - Australian Golf Digest",
+          "title": "Aldi Reports Security Incident as Australian Retail Cyber Crisis Deepens Before Christmas - International Business Times",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnIzeFJDQ25vODdMTXZBT3lYdFkyQU5jYlRrd1FIc00wTDZZY3FFV1Qtd3BlcXZNTWNjS3RPWi00bUpJTE9QVnF0WFFnTERhWkhTRVlSS0t0WERDLXB2RC1NcjNJWERUY0hCLUZuUXFYaE1Tc3pvaV9RcmJxTUE4Y1JqS0F1SzBkN2Y3Qm1FcGxXU0VuLWE4ZFFmS1EzU0xvbTdHVkhQWTZOWDIyTU9BS1dmN3c3dWVUblpxOUlGbnFZQ3dKZURZOGdZX3ZaNnB0UmRqbW9GWF9vUQ?oc=5",
-          "date": "Sat, 19 Dec 2026 02:42:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTeEw0VUl4dXRkeEtyRkkxY09QT2wtTXJkWV9MSUpoRXdtUHhZY0Ytd3F5R180blVuU1hpMGRxZGo4Y3ZHaHJJalN2bWVMc2pua2R6TC1qb0VnYi1YM21teC1MdUxTMVUtRXZwWg?oc=5",
+          "date": "Sat, 19 Dec 2026 14:15:53 GMT",
           "source_country": "AU",
           "country": "AU",
           "category": "neutral",
@@ -36112,7 +36022,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AU",
-          "llm_subject": "Golf Australia security incident: Clubs urged to change passwords as handicappin"
+          "llm_subject": "Aldi Reports Security Incident as Australian Retail Cyber Crisis Deepens Before "
         },
         {
           "title": "Australia Under Attack And The Nation’s Escalating Cyber Security Crisis - Tech Business News",
@@ -36145,6 +36055,36 @@ window.WTI_DATA = {
           "llm_subject": "European Parliament urges EU, Australia to support Taiwan Strait stability - Tai"
         },
         {
+          "title": "Aldi and Kmart hit as wave of cyber attacks targets major retailers - Yahoo News Australia",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUmY5WWxqb3h6WXdaVUtUT2hsNEdva0c5Zmo2QVZSX0pyMUdvdGV5X3BjV0VWdEF0QVVDUFY1dVN0UXpLdTI2ck9SazZxaEZ6LXFfdXkwNkpMWE4zVlExMVZLTlBjNFpzNGRqSFNIbHdJY04tVlZXQkpUMnE0WFFSc0xOTlRYRWRSc3lQWHFzdU96TGZjY0RhNlkxVnY2UWthS2hiS0xsY3Etd2pHMXlTcGFLQXR3czFTQlBCYmU5b1llLUViNDZkOXk2ZGhwZw?oc=5",
+          "date": "Sat, 19 Dec 2026 22:37:20 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "Aldi and Kmart hit as wave of cyber attacks targets major retailers - Yahoo News"
+        },
+        {
+          "title": "Cybersecurity incidents hit 2 Australian supermarket chains amid wave of attacks - Anadolu Ajansı",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeklJUFoxVDZkVjdpZ29JZThmQ3BRZFVna1VzeXNFZ2tkVDNHU0JHLXRfejJ1S21KbUl0V3h1cUVYX1c0ZnZNejNiWUdNdkpuYnpwZ2NmLVU2UlZYZmNNZHpfTHR0d1dRb3ZkTWVzSVRVSzN6OU1JY2o1U3hva25KdVpBWFdaaFBYaXdUMXpaQW91RnFjR3VwTGYxOUtwa3A4N2lYdF9Ob1RQNDBGQ2FGdmU4cXVlNnF5OXphbmxTcEh0eUZp?oc=5",
+          "date": "Sat, 19 Dec 2026 14:31:46 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "Cybersecurity incidents hit 2 Australian supermarket chains amid wave of attacks"
+        },
+        {
           "title": "Aldi impacted by ‘security incident’ - News24",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdGVqaThvX0psTk9zdjB0ZGJjT1BtUkVOQTJBclUzUkJFUUVMZUswMkxIRENNamFySUJMN0VFYWRwdkdsLUExYVRILXZpV0UwR3dTT3l3UzdqZ1BVZXlBdnN5NTFrTFZra2xlUmpzaVZ3eEhvTWVTS2FVTkI0dnctOVZtVjVVZkxFQ1Q2akkzdWFzQW5nTFFEVUJEYlNNY2drQS1KNDhxb3JhczNybG0zVFBWMnkxSkZkTmVhd0RkaEFES3M2MWFsUjBOM2d1U2VUVndxM2xGRGpub3BrV3ItSDhJbE5zNGQ4bTJKQUNzV19uNEtYZ2FoRnladGpZMnNJRUp2ZXNaUElFWkHSAZACQVVfeXFMTXNRQWhkbDZwRkE2R3JDVlh4MlVXSFI5UEFWVDhVeXpxcnZieDlyU2oweDRONmtRc19ucFhmNEpUVDNaU21WeV9odzhQb19FcFJ1VGFOSTB2eG1FMklPbDlLcERodkx1ckJXTnQ4VnVYNGVka1k4YkJfRk1LM0NRa05mbzZ3VFRLTFl5Q3d6LWR3anhhZ2NHZnBkZHg1Rl9Sc1NRS1p6dU5PbmIzMGk4ZG8xd0FLYUpUWTdIZ0VtUVFkdkVMR0o0dDN6VEVxY25STTc2eURjbTRfaDBjc2ZvUkNuWGRXOURXQk1PeU92cnNhX3ZwRWd3cGJ3RmxEYlIzczkxUVBQUVpjcFNXV09ZR3M?oc=5",
@@ -36158,6 +36098,66 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "AU",
           "llm_subject": "Aldi impacted by ‘security incident’ - News24"
+        },
+        {
+          "title": "How One Obscure Hack Hit Long List of Australian Brands - Bloomberg.com",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRjhldHRnQkFPelRaM3psVzVLcUxfd0EzalVYeEI3NEZyT2c2S2VtQVY4OTI1bWtCWm54QUpIVHgwYnc4Q3dfMXNfRTAyMkJEbEduSXB0bjl3MDA3Qzh2ZEVqQWFUOWVmMklzX3VXZ3ZyYkJfN3VIazVvUnQteXAzUVk4MWNFMXJlUUxtY3RBdHlaRjlIWlpEaHItMVR3MHVZcjdfdG0tRlgtdXJzTjlCRU1uMmg?oc=5",
+          "date": "Fri, 18 Dec 2026 06:02:00 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "How One Obscure Hack Hit Long List of Australian Brands - Bloomberg.com"
+        },
+        {
+          "title": "What the 2026 words of the year reveal about Australia’s national security - The Strategist | ASPI's analysis and commentary site",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT2hsR28wdmtOU0R5N2lINkc1anNSR1EtdFJfekNMLUt1b3QyMEFNX3VBaWhkNmVZb0hRblFzc2VGSGhCcTZvQ1dVZU1FN0NyTzFBdm1ndWg4N3NxR2MxNHNxUkl1d2VRRzdMMTJkVXFNUEZuZndFUEczS1ZKdkhpZUlCTHhfbEVjc3J2dTkxOU9hVzdTRjFEaXNfSGZROFVLQUZRUW1paFIzZHdP?oc=5",
+          "date": "Fri, 18 Dec 2026 00:04:57 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "What the 2026 words of the year reveal about Australia’s national security - The"
+        },
+        {
+          "title": "Australia warns against panic buying after supermarket hack - Canadian Affairs",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcExqMFJaRlBVYnhjekNtaFAtLWFUTjJLX3p4bnY3TG9fZEVmUlVwNzd1cjJMUkRFdDJSN2J5NEN6SGNhTEFSSk5aSzlLMWl3aEZqYzBwaXhEdlo4VzZLUVBPanFhRG10Uk5CczBOdEIxUW14UjRPWjFRaktydXBEY0dxRXZVMGhKakVVSUtWR29nRkY1MzhTdEl2a3p0dlloV3pram9MRQ?oc=5",
+          "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "Australia warns against panic buying after supermarket hack - Canadian Affairs"
+        },
+        {
+          "title": "Turning industry strategy into practical capability - Defence News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRno0eXQ5aDM3bE5aODlaTndyOWkzb2kyako5UTh6eE53aHhMemlXcXkzMXRLejNNeTM0bjJNeG5qb09QWnFqSHE0bzd1UUNlZ3RrUjYtQ0k2VlhTLU5mNU15dENDUV9uMUMtcTZoUDNDT01nT29YbERjQUtwdnRnYnM0d2NrNzBrX0NEVjktUTZvQTUtaG5NWk1vMVVQLW1lNHZzeVQyT1ZvQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 01:37:48 GMT",
+          "source_country": "AU",
+          "country": "AU",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "AU",
+          "llm_subject": "Turning industry strategy into practical capability - Defence News"
         }
       ]
     },
@@ -36356,126 +36356,6 @@ window.WTI_DATA = {
       "status": "STABLE",
       "events": [
         {
-          "title": "DR Congo gets IMF Ebola financing as board releases $755mn - DNE Africa",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KRURYbDhXTEdvdEUyOFBDLWhnNEZsbkUzSjRBbmRxcTd4TlNVLUE0dHJRZjRNVU95dUFKRDFScWVTWWgxYjdtUk9OZFZXVmJXRENmUjhiRFVOM01UMkdDSW5oOXBCUmlBUFpQQTlSbkw?oc=5",
-          "date": "Sat, 19 Dec 2026 11:35:30 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "DR Congo gets IMF Ebola financing as board releases $755mn - DNE Africa"
-        },
-        {
-          "title": "UN Security Council renews DR Congo peacekeeping mission for a year - TRT Afrika",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxOXVfTkktaUxtYzktQkVrTXdHbG5jZjN3TTBSaUJ2dk1vTXRHSWViU0d5c2RfZ3NXQkhNY2JidVpfX0ZVN2c0Y2pqcDB2dWRnVGhQTG5SclFjWkpHaEdIdklkQVY?oc=5",
-          "date": "Sat, 19 Dec 2026 12:01:13 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "UN Security Council renews DR Congo peacekeeping mission for a year - TRT Afrika"
-        },
-        {
-          "title": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the DRC - Africa Center for Strategic Studies",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YkFnV09tTzVlc3BHb3hzU2dsc0xiUHhZNVNjUDlkaEl0ZVRRdjJGLUNpWjVaYmRLZWVuN2lsWmJTVFdCYnpZN1Z5QWx3V1AtVTEzazRGekVkNWFWY212eEFwOGpZalZfV3BQNnFMQVZzRWpxQkE?oc=5",
-          "date": "Fri, 18 Dec 2026 20:20:23 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Pe"
-        },
-        {
-          "title": "UN Security Council renews mandate of peacekeeping mission in DR Congo for another year - Anadolu Ajansı",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlzb2FOOGZ5aldfSTdBSGIyTlhIQzhhRFQ0QVZjWUkyZElWREMzS0lCbjJXa0VkLTh5VTZ6Qkc4UElMOW41NXh5MU8xeGRDbXZKVXlFb1Z0Qi10N09jSExlckVwTGRENjBDcngxU3loVjhsU0o0b2VLcVNjcEh6SW5Mend0Q0xGRjBiNnNDbWg5VkV6U19ONVd3dEpHZnZ1M2ZuMVBDZGRQV2h3U3BXd2xydUFPWTlWUlRrLW0wZGd4VUZmNVE?oc=5",
-          "date": "Fri, 18 Dec 2026 21:08:24 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "UN Security Council renews mandate of peacekeeping mission in DR Congo for anoth"
-        },
-        {
-          "title": "UN Security Council extends peacekeeping mission's mandate in DR Congo - The Eastleigh Voice",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkQ3NnNaSzBMekhxODdCaWZuTnMwM01RMVBzY1d0cDNCUkpwdXVzXzhmODZUTVVfNmVvaHpNdk9NSnFobHJReE1GT1kyU2gzbXJGektlTlJNYVdsVkhJeU5aUEZ5anBFRDgzZ2NsZm9TeTM4ZmNQNlVHLVdoNXlLUXdnZVZqc2l0WFZJYmZZT3l5b29zZHpuZE5pbXlsbVlZajdwSS1pNVp3Nl95WmI2Ym1CRkk4U2FqbmFtRQ?oc=5",
-          "date": "Sat, 19 Dec 2026 05:29:42 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "UN Security Council extends peacekeeping mission's mandate in DR Congo - The Eas"
-        },
-        {
-          "title": "UN Security Council extends DR Congo mission mandate until 2027 — Anadolu - UA.NEWS",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGQ4a3Brall6RnNyWGtvenJJYmIzTjg2V1R5Q0RvNUVJMXllM2lyS3Y1eFNaQzluejFRQmhBeFlQOXJVaG5ESE1zbXVQOWplbHVld3FXa2lCZVRFUVJXSm1oSjFxVFFxTEtKZC1YaDZfMFAyS3d2VndXZnhHRUpWS1RBcEw0RkVvYWozeVJnY2VrWTlUa1pXQ1BmenAtUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 21:21:46 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "UN Security Council extends DR Congo mission mandate until 2027 — Anadolu - UA.N"
-        },
-        {
-          "title": "UN Security Council Unanimously Extends MONUSCO Mandate in DR Congo Until December 2027 - UG Diplomat",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3ZKeFA4ZW1xSEZlWmF0aXhOQ2FIRm5zWXJIN290MDlxXzk1Zi1td2xlNTl6NW1ybVhiUVBQdkJDblhwZV9vVFBYU1pQRUF5VmFhY2pfNzFWYUZzZVRLYk0yOTM4clNfNk5VS2RrVUMzVHFVRkxZVzR4dWRDVW8tak1HNzNCYXRERTlNcE9DSnBYT3AwSEFaa25aRHpXclRtUlkyUGYwR25RdE1XdlRtZA?oc=5",
-          "date": "Sat, 19 Dec 2026 07:20:32 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "UN Security Council Unanimously Extends MONUSCO Mandate in DR Congo Until Decemb"
-        },
-        {
-          "title": "UN extends DR Congo peacekeeping mission for one year - Free Malaysia Today",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ182Z0cyanhBa2ZEUkt2bEEzQ3R1MFR0eDNjd0kwMVp4TDFpYVdtUkptREdpZjRZWVVYbGtIWnVKYU9zQ0lJaGg3NmFnRTY2R2xUbFJaNU5XMUlQVGgzWXpjWHc3cG5TQWk4a2VhXzhYOXJUQTFFOWdOWW51ekM4eFlua3lPek0xUTVhLXlHdG45bWlSR2xHUVIweV9lekJfVUlJdTE1ZTkzSExxb0xSQkdzOA?oc=5",
-          "date": "Sat, 19 Dec 2026 02:04:39 GMT",
-          "source_country": "CD",
-          "country": "CD",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "CD",
-          "llm_subject": "UN extends DR Congo peacekeeping mission for one year - Free Malaysia Today"
-        },
-        {
           "title": "Quick takes: Ebola raging in DR Congo, top CDC leader exits, new FDA tissue-bank guidance, polio in Africa - CIDRAP",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0w2eUVzS0l0OWZQNjg1QV9TQ2VscHNYZlA0SkdQVzJlVi1MN1dfdThtSUxiWXI2S2U0eHhqemRuUHNKa3JoMzhvVnpacXpLWnY4WnBzOUZBMU5ZQmlMN2FoWmdwZC12Q2hqX182MnJQd2dqUHg2MTUzaUo0X1ZvcGFmeHFOMXdXbktMWXMzV1ZQek9iN2E3eExONmowOWZZTzJWQzdfd0lMakZNTHY5Z0FsMWJTbUJhYnVxdUliUQ?oc=5",
@@ -36551,6 +36431,21 @@ window.WTI_DATA = {
           "llm_subject": "DRC Ebola outbreak 'growing exponentially,' UN says - DW.com"
         },
         {
+          "title": "DR Congo gets IMF Ebola financing as board releases $755mn - DNE Africa",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KRURYbDhXTEdvdEUyOFBDLWhnNEZsbkUzSjRBbmRxcTd4TlNVLUE0dHJRZjRNVU95dUFKRDFScWVTWWgxYjdtUk9OZFZXVmJXRENmUjhiRFVOM01UMkdDSW5oOXBCUmlBUFpQQTlSbkw?oc=5",
+          "date": "Sat, 19 Dec 2026 11:35:30 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "DR Congo gets IMF Ebola financing as board releases $755mn - DNE Africa"
+        },
+        {
           "title": "Africa news today: UN votes on DR Congo mission, Ivorian operation - DNE Africa",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80ZWNGc2hfRFVOVlE1akQ5S3ZDTXdhRWhoTkRrQm9pWU9jUU9nU3ZLQXREWEZaa2ZjdUs2V0xTQWo0NDFpaTI1bVRjTHh1RGtFY3ktM1F5UGcyelBqbjJfS0FreVdyb09tcXpBdTVsY1QzOTMteE1TSQ?oc=5",
@@ -36579,6 +36474,111 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "CD",
           "llm_subject": "IMF Approves $755M For DR Congo Amid Ebola Outbreak - Arise News"
+        },
+        {
+          "title": "Lobito Corridor ships first direct copper cargo to the US from Angola - DNE Africa",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nTzZwNEJSWlN2eXFHNjRLazlqQVVYVEpCdmxaS3k1N1hYenlJb1pObEpzSzVYb2lLUGxobTVmNGtsN2ZFekN2Si1WNEJDTlUyd01YMzQ3ZEFfVmNIcG5kUENnMnA4NlljS0p0dV9Wem1DOVMybDlZSw?oc=5",
+          "date": "Sat, 19 Dec 2026 14:01:00 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "Lobito Corridor ships first direct copper cargo to the US from Angola - DNE Afri"
+        },
+        {
+          "title": "WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700 - myRepublica",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWkzTEZvWEF5Sy1leDJxRkNsWVhtdnJPQlVvbXUtZGlrM3pNNTVPclFkRTZpc2tpbllzX3lPdW5YdnVGUWdwWHFJdHZJdm56S2FiMmdQS1Q2VURwWHNmY1FCUFE2ZjlmcFRJXzdnX3dkYkZRVUFkRmNsNVJoUDJ5MktyNnJQR3o2MUNJTW9iY3puMS1vdGVsdFNSNHlHa2J1NGV3SXZlMWFQMzhibXVkZEZibXhGNU1wbUpJUFFGR2NMNEU?oc=5",
+          "date": "Sat, 19 Dec 2026 12:30:00 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700 - myRepu"
+        },
+        {
+          "title": "IMF approves $755 million in funding for DR Congo amid Ebola outbreak - The Citizen",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUUtZRGVmLUVWUzZjMGQxUkxrT1NhRDJ6dnBsVFNJZklVZG80LTBhWlM5VEN6ZUh1akNvWTFRaUFsbThYZzFnS0ZtWU1ueHJpZVdUT1RQT053ZHJ4TFo1dFlFcU1NcG9nVElmY0xtMUlTWVltd0Y0d08ydmwxWEJFYzZDV2NnbjZUY25BRF92amxEMWd2MVBDQkNjQ0hWdVFrSGZjQ2ZqX3ktZXJuZFlJdXVuRFVVcGZPSnJvdlBEUFM1ZkR2ZlE?oc=5",
+          "date": "Sat, 19 Dec 2026 16:19:58 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "IMF approves $755 million in funding for DR Congo amid Ebola outbreak - The Citi"
+        },
+        {
+          "title": "UN extends peacekeeping mission in DR Congo for another year - Pajhwok Afghan News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMWNfNUozVl94ekk3NWUxSW5pSmJoeklsc3MweDlWY2dDNWdlQk9QeGJUdkpwUHFRbW5mNnFJaWIwMDJfNVJqaXptNGFodndRMDU3R2Y1REFxQnFuczQ4cFEzNzd5a3ljSGhvTlV6OVFrX280WFVnTTZEUWdoWFF2aGRFcV9xVDJaS2pEcUhNaUYzVmRLV3l3?oc=5",
+          "date": "Sat, 19 Dec 2026 10:15:00 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "UN extends peacekeeping mission in DR Congo for another year - Pajhwok Afghan Ne"
+        },
+        {
+          "title": "Ebola Kills 6,710 in DR Congo, Fatality Rate at 50.1% | Health News - Yeni Safak English",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGVsQXFkUy1kNWdzd09iVGlSRTlYNU90bmNDc1RYWExZMjVubDJRR0NpaUkydmE5T0N6ME1CcGViODZsYzA0LW9ldldiYVB2dlZkRFZmTHAtaXpUYm1yUGNpVW1vbHVJZnVpVWRaOExfTzREVGVCU2RGdXJKd0hiZGZnRU1lOUdEWmszbTR6N3I?oc=5",
+          "date": "Fri, 18 Dec 2026 06:42:31 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "Ebola Kills 6,710 in DR Congo, Fatality Rate at 50.1% | Health News - Yeni Safak"
+        },
+        {
+          "title": "IMF announces nearly $755m in financing for DR Congo amid Ebola outbreak — Anadolu - UA.NEWS",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObUlDRkQ5UkhDSy1LazlHLU1hWFdJa2o2ZE5TUlhXV2JjbzdudmtOT0VTWVFKcF9TRHY5bFo4eDN3YzB2ZWg4Qzh0VFBRVXp6bW42bS1tdzM0NVZDT2ZxZGs1TU00QUIwWVZJTFcwWGp1MXhxOVRHaXN6ei01YWlFMkEtWWFnc3VfUS0wVHVHX29mbXBiOU1vMHBFVkFnbE1HY2ZFWm5MSGVmNkpnZGptaE93VGZpa3pVQkdpMHJhaw?oc=5",
+          "date": "Sat, 19 Dec 2026 10:56:05 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "IMF announces nearly $755m in financing for DR Congo amid Ebola outbreak — Anado"
+        },
+        {
+          "title": "UN Security Council renews DR Congo peacekeeping mission for a year - TRT Afrika",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxOXVfTkktaUxtYzktQkVrTXdHbG5jZjN3TTBSaUJ2dk1vTXRHSWViU0d5c2RfZ3NXQkhNY2JidVpfX0ZVN2c0Y2pqcDB2dWRnVGhQTG5SclFjWkpHaEdIdklkQVY?oc=5",
+          "date": "Sat, 19 Dec 2026 12:01:13 GMT",
+          "source_country": "CD",
+          "country": "CD",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "CD",
+          "llm_subject": "UN Security Council renews DR Congo peacekeeping mission for a year - TRT Afrika"
         }
       ]
     },
@@ -37381,15 +37381,15 @@ window.WTI_DATA = {
     },
     "IQ": {
       "name": "Iraq",
-      "index": 2.08,
-      "raw_score": 0.53,
+      "index": 3.03,
+      "raw_score": 1.07,
       "status": "STABLE",
       "events": [
         {
-          "title": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
+          "title": "Is Majoritarianism Replacing Iraq’s Consensus-Based Political Order? - Carnegie Endowment for International Peace",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-          "date": "Fri, 18 Dec 2026 20:04:18 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdEh6M1NCbE5OX1VFOVd2N2FyZXhNUEctQzZxVFAxcDM0dktMX1l3bGNZNTI0T1M0R3BmR05NQzFXZk1pVGxTS3RpRW5KWWtFazh3WHlDMVVsU1M4Z1F0ZmJUZHhwVWJqUVNZZ3dqd1lyckJvUldTVUgzb2UzSC12OWIwN3VPVVFlWlZ5dzBpWGR2U29SdGo2cTJGVF9tN0Z5dkl6QjIzQk92Z0VKYlpVcnlLRkNGSlRQUW1NTU5JN1ZlRWs?oc=5",
+          "date": "Fri, 18 Dec 2026 10:51:10 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37398,13 +37398,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters"
+          "llm_subject": "Is Majoritarianism Replacing Iraq’s Consensus-Based Political Order? - Carnegie "
         },
         {
-          "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups - Al Jazeera",
+          "title": "Old story, new characters: The struggle to strengthen Iraq’s central government - European Council on Foreign Relations",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU2tBYmlRdGFqTGM5ajNWXzVXNlNBREFzZ3dxZHN1WUxLUkVzSjdoWHhhOWlob3ZPUi1CTmxaYjJQTEFOakwxd3E3aE8yUFRwcmFrSXZKdmN1aEthenFEZ1VIaWhhR2V5UUtBZVVlSXdzOURFRFBuNGJFV1hDbDNwa2laRm5BMUI0eDdWSURpQ2wyTDliTXdVWlp1dnNyeVdzUWpHMFJtTHpZRS1VeTNVbWpjTDd5R1MxU09HT9IBwgFBVV95cUxNcVVON3p1ZVRvVDE2Vm8wWHVpVFdKWkpKN3FYY2d5cklfdDRuSGFXREpGWUVDd3RFbVVMa0hwenp4TzYxVlpiQzk1ZDZ1cGlRRWpjaDdFcVFkUmFqLTUtUkpQQkl1TGtwbDNHSnZ0aTFpUDNLdEVIdzRpUHBmMWg1OWgxX3dodlA2ZXgxZFZyRC1vZGU4WHhoTTlLaFhjSXhIaHFXcGVDcGtKTUhHT2xTSFIzelUyLWJkU3R0N1AtMm1FQQ?oc=5",
-          "date": "Sat, 19 Dec 2026 11:18:08 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMElJb3Vpdk94eFhEVm9jZHhPdGY0RTdkVU1oU0NoSXdqZXgyTjJtVER3SU9oRThqSDlXaElsWlFhLVYxVjNGenNFRVZkTEVsNExRbllVMGp3bzdtOWluVjdrTFVSMjZtZHMtY2cteTNkel9VcXV5MTZFS2h4ejRxZG9fTTd5bGNCcnVSQTZfbUVSUFpiZllKOFYtanFqcE1hU2xF0gGoAUFVX3lxTE9vblFfYXRUM3JkOU16d0dvc0VkNkN1N1o5VWx0VlpES0tQUGZlaFNPYkxwWGI0Wnh0ckJRR2Z0N0k1R1lOS28yaERtbXJFYTI3UjlpTjFSV1djb2o5RTVwSXN2aHNEOEo1SU1EQ1djbE9KVmEwaTNiaVVuN3RNRmdBVDlWYXZvN0ZGTEM2NlJHOGcyUkZrcUtkaDBlRmpSNHpFXy1wRm4tNw?oc=5",
+          "date": "Fri, 18 Dec 2026 15:54:11 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37413,13 +37413,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups - Al Jaze"
+          "llm_subject": "Old story, new characters: The struggle to strengthen Iraq’s central government "
         },
         {
-          "title": "Tom Barrack and Esmail Qaani’s Struggle for Iraq - Middle East Forum",
+          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg.com",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWpBQkE4OEZnWk9kWUtON1VuTmVub2lUeTVZOUNxdUJfSktMaHdldGNKZXZ6dkRld0hJRTNwOTU2WjQxQnZDaUhBc200LWlheHZCOXlQMy1mUmpfR0RqRFdjbjRYWUtBWVdOZnhqZ3A2RmRtM0I3dTRVUTFqQzdiMXozN0twc1lpN2tLTA?oc=5",
-          "date": "Sat, 19 Dec 2026 12:33:49 GMT",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
+          "date": "Sat, 19 Dec 2026 14:56:56 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37428,13 +37428,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Tom Barrack and Esmail Qaani’s Struggle for Iraq - Middle East Forum"
+          "llm_subject": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg.com"
         },
         {
-          "title": "Iraqi security forces deploy at militia bastion ahead of deadline for fighters to disarm - The Mighty 790 KFGO",
+          "title": "How Does Al-Zaidi Unite Rival Political Forces Behind His Government? - ASHARQ AL-AWSAT English",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ205RjhHNVdJTTdhMHg4OGs3b1E5OUg4TjVnelhiT1RndzhDMEV0eW80QVJJSkR0MXB5YUJwNGpZOHJXS1A0Rk1SSGxTNTFTNC1XUk9zQ251QWwzb0Fud3BoUGs1a3JFa0E2VzBsWWZ2bThEOHBrc2hhZkhpWHFrU0l5OTBWQkoxa05yZTQ4MnJCWVBnb1QzVzhCTzRHQUdzRkpISlVoYTJIdkdlNllxSmduczRSZmtr?oc=5",
-          "date": "Fri, 18 Dec 2026 13:09:18 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzVqM3piLU1iVTdtcF9fSjRDY3RSQVdGak0zank5bFNjVVdOVTlPai03eVVvZzZFOGp4aU5IR2FrUUZ2Unp6aElmc05COUhkeGtydTExdmdUYndQQ19JREVnYWtPUFY5U1ZZVEpHdjFCT2ZfZTJIeDcxNm5jYXdHbnFtemt1VVcwamFabjgtZGlWclVfeERMbHBGaEJHNjVJMm15YWJnQ2wwZy1qS1h0bGNB?oc=5",
+          "date": "Sat, 19 Dec 2026 15:17:42 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37443,7 +37443,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraqi security forces deploy at militia bastion ahead of deadline for fighters t"
+          "llm_subject": "How Does Al-Zaidi Unite Rival Political Forces Behind His Government? - ASHARQ A"
         },
         {
           "title": "Jus Post Bellum: Lessons from the 2003 Invasion of Iraq and de-Ba’athification - Small Wars Journal",
@@ -37461,10 +37461,10 @@ window.WTI_DATA = {
           "llm_subject": "Jus Post Bellum: Lessons from the 2003 Invasion of Iraq and de-Ba’athification -"
         },
         {
-          "title": "Iraqi security forces deploy at Jurf al-Sakhr ahead of deadline - The New Arab",
+          "title": "Eco Iraq Says Iraq Government Failed to Manage 2026 Economic Crises - Kurdistan24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGQtVTdoS1JULUJkQUFQc2paWXdtOGpaMHRTLVVkdlVxVng2RlpPMTFlVERaeGV2SUNuWjJ3OVhWR2JvRGNtRTV5Q2R3bjdxWDFzUklHek9tMUlNby1sa29TV0NLTC00cXFKNUhPenVxTDd1Z0JNeU1YLXk5UEZoYm9iRXdReTVCS1NoYTFHY9IBlAFBVV95cUxPWFo3TTRKdllSUGd6R2hqY3B2aEVGUWxiUnVTd2VCWEUzUHRSTW9Xc1NDVzNHZUhYTVVjNWVLc3IwR3ZCU09LeHViMEhDTy1vYmVwVkUwcl93T0RlYXc2M1hHbjFUem9hYTZfT3NRU1oybVZmYnpzeVBSc0ExeC1zWWdpcjhnaHdET1NJYTdfSmFOektN?oc=5",
-          "date": "Fri, 18 Dec 2026 11:15:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcU9wamJiYUpid1REelk5MnNyRV9hZkE0RXFqMTJxRlNWbkswTjQ1aDlQQ0hrN05GM0RHcC1fbFZSZHl3dWtzR0VnaGJuWXh3clRVUlJrWlNvVzhOY2FrWHFYa25tU255aTQzTDJ1VHFlLTk3MVZLUENIbmV2SUFqNnRiMnZxSVNBNWIyb3BrQ21LbnRYdE1RX1BmQ25QVkJfTXRwMFFCblhxWXY4WDVVSQ?oc=5",
+          "date": "Sat, 19 Dec 2026 11:39:17 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37473,13 +37473,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraqi security forces deploy at Jurf al-Sakhr ahead of deadline - The New Arab"
+          "llm_subject": "Eco Iraq Says Iraq Government Failed to Manage 2026 Economic Crises - Kurdistan2"
         },
         {
-          "title": "Iraq advances on Kataib Hezbollah stronghold after Zaidi disarmament order - The Jerusalem Post",
+          "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US - Yahoo",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zLUw0X0ZUYkRwSDBIOHRFeWQ1VlAzU0Q4VXlGd1d6aFo0cFpJVF94U1VLWDZJc0p3d1J4cWFwb0MxRzcwMjU1aDV1ZGQydU5RWXFBS2JZYkxUQ2hk?oc=5",
-          "date": "Fri, 18 Dec 2026 11:39:22 GMT",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQejNES2sxbVdzNmNmZ05RQUoxLTA2NWhEbmphOE04R2xwVklNUDVfWDJDdzd3ZE5xNTl1VTY0bXk2VEpUdTV2d0djbFF1TEVLcUU3eFFmRFdWbUgxbGc2ZzJRNjkyQktvRUtsNThzS3BZcm5hNWdJY2JsTlR3bkNDZHIwa0NUNjNyNTJydldDUzBDUUVkeWJB?oc=5",
+          "date": "Sat, 19 Dec 2026 12:35:33 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37488,13 +37488,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraq advances on Kataib Hezbollah stronghold after Zaidi disarmament order - The"
+          "llm_subject": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US - Yah"
         },
         {
-          "title": "Iraqi security forces deploy at militia bastion ahead of deadline for fighters to disarm - Al Arabiya English",
+          "title": "US Reaffirms Support for Resolving Baghdad-Erbil Disputes Through Dialogue - Kurdistan24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXA5d0RYajlxSDM0WHJNbDVIRXRab2JTSG5HM2RTYnREOE9TSks2X2xFVUw3UDJVR2pwY1F2M0l3SlYwTVVjdGRwWmlpY21DMlRyV3NRenE4cmQySkl3ZFNaRWM2ajBwc3lYNDBYUzZHYUZIOVFOUERiSlVrRlkxMmNpVTFYaVd5WExpWXZaZ19WZGRUTWtJbGtsV0JiNDROV0hJQ0tUWFNkOXBrVlZDNlA0cnFydDVQb1hvYjQwLWV3dzVDcTNwYWZfQ2V6ZFlqX1BybUNlYlU1WUpIYVdr?oc=5",
-          "date": "Fri, 18 Dec 2026 11:16:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yS3VRWFlwVTZVSGNPM0JXellGOGdzWUFTYmtVUVlaTk9GWFF6VlpoQ2Q2RkVUZC1sNDhrRTI2bW02T1J2aFUwNFU3MmRmR2xPY25xOUV3?oc=5",
+          "date": "Sat, 19 Dec 2026 16:18:39 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37503,28 +37503,28 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraqi security forces deploy at militia bastion ahead of deadline for fighters t"
+          "llm_subject": "US Reaffirms Support for Resolving Baghdad-Erbil Disputes Through Dialogue - Kur"
         },
         {
-          "title": "Iraqi militia leader vows to defend Tehran amid Baghdad’s push to disarm factions - Iran International",
+          "title": "US Report Puts Iran War Damage to Diplomatic Sites in Iraq at $157 Million - The Defense Post",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RVkt6OTBoY1pFcWNaMlpsdm5BdUZyM3Q1akhtSFBLUkF2QkdseTAzazdSYUNoTENUeDZHTWh1U3BOTTRCbTRCSGRDeGVHSm8wZWc?oc=5",
-          "date": "Fri, 18 Dec 2026 23:43:29 GMT",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVXVUUFJONWIyaTlvOG9jU2VNS3lYWTdMN2ZMX3NFNlBQVkwyMFBtWFYwdWxuOXFTYmRmNVVFdmFMbWhsdlNnejRRLWFJSmxzZ1pKeGQxRFNJOWtXZ1lteEhOSG9xTTZtXzh6S2FRQmVVajBwdUE?oc=5",
+          "date": "Fri, 18 Dec 2026 11:05:48 GMT",
           "source_country": "IQ",
           "country": "IQ",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraqi militia leader vows to defend Tehran amid Baghdad’s push to disarm faction"
+          "llm_subject": "US Report Puts Iran War Damage to Diplomatic Sites in Iraq at $157 Million - The"
         },
         {
-          "title": "Iraq’s Kataib Hezbollah: From Founding to Fighting ISIS and Withdrawing from Jurf Al-Sakhr - اسلام تايمز",
+          "title": "Iraqi PM Visits Jurf al-Sakhar After Militia Pullout - Kurdistan24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHM3aFprbUU2TTZOOW9mNkc0dTZwY0JFUnlSdnZwWXFHWnQyRHNsa0hsbE54QXdzbWtQUUt0X1NEV01NQWVsTHVFNUgwVjRBbkxyS3BKaV9FVU1na1Z6TmhEQ2t5THY1WDg4LTk5Y1VkWkZtZkRoNjVETndGSkVVc3h3dHNZTTJWcE5OVnVhNUI5UzdqSmFnNDFsTlVJcE8yLVhCT0I1WWFYSGtQVG1hekFscUQ5dXhjTU03LUsxM0llWjF4TXNNdkotOGFxQjVR?oc=5",
-          "date": "Sat, 19 Dec 2026 07:48:54 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RMFZ0cmNISmFXVllpdlNLLVlMXy1IQWpPc25OYU5BanFITFd2TFJZLVpOaXMzYU8xQXNOWEpmSXRqTTRvc3N1Q1NXUkludlZjSGx3RnJn?oc=5",
+          "date": "Sat, 19 Dec 2026 12:39:54 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37533,13 +37533,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraq’s Kataib Hezbollah: From Founding to Fighting ISIS and Withdrawing from Jur"
+          "llm_subject": "Iraqi PM Visits Jurf al-Sakhar After Militia Pullout - Kurdistan24"
         },
         {
-          "title": "Iraqi premier visits Jurf al-Nasr area as federal police take over security - Anadolu Ajansı",
+          "title": "Exclusive: Iraq Deal Pulls Kataib Hezbollah Out of Jurf al-Sakhar, Sets 2027 Weapons Deadline - الحرة",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnVCZmY4Z3k0Zks4b1ZCRDZpQmlKWkFkY3hZNkJaM2FyRlZDd1R0ejF4NDJjdERpNWJ6dGM5MEE2UWNPRmtIang1ZjhtY29YNF9MYkZnVGV0SXZvX0d5dVgxNXY0SE0xWGdfazluS3p6bWVBZHhPODdyenBqTzBDRjFjMUg2SktQRHdVNVRYNU9TYTY3X3RWQUtDZ09GeDdsaTNIMWMtakFYMHl6ZlNBSHRkRm1qeXc?oc=5",
-          "date": "Fri, 18 Dec 2026 14:43:07 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aN1VhcnhFZ2x0UUFwdTMtQm5yNk9nLTJlVllmdHcyVF9rZmhRSzdiNVJ5SFJ5WUlURVhWeWxReFQwZw?oc=5",
+          "date": "Fri, 18 Dec 2026 00:15:50 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37548,13 +37548,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Iraqi premier visits Jurf al-Nasr area as federal police take over security - An"
+          "llm_subject": "Exclusive: Iraq Deal Pulls Kataib Hezbollah Out of Jurf al-Sakhar, Sets 2027 Wea"
         },
         {
-          "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold - Al Jazeera",
+          "title": "KDP, PUK Agree to Work as One Team in Baghdad - Kurdistan24",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0RRM3pkV0ViLUxFZGZ1Z3ctNUZBdDMxUzhPRkpLcGxhZGItemRpUFBfMG1lRzhJTFNFZEpxcWVadnVUMEVJeURCYTRib3RScG53SFpudmxaQWw0X3dnR1dnMWwycGFRTUp5Z0htbDliX0VoWDNPNGt4TzVPVXdfeXBXMkJHTnhNTUFibFlwUWZfOUYyUVdtaTBvR2JsSHBFRm42a29HSkVQUnlRU0HSAbMBQVVfeXFMUEV3b3RWU1Fvd1hiOFdYXzNPeDYtTFFuN0MzdVVmZmVFenp2R2ZSMVVUbUxXSnk4TmZuWXZwOVZJODloMGIzWFlRSjgwd2M5NWEzWHE5TklXTWdtR1c1RzlnNlNPeGlISktXcmIzMmFybncyU1BlTy1IWTNrazc4S0ZXNlFzX2NfSE5KS2pCRVJxWEk4bzlxWWlEeVhya2d6SlgxWUJHeUdEdEo3ajFqbG5Fa1U?oc=5",
-          "date": "Fri, 18 Dec 2026 15:03:57 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUJ1dWk3R3dkQW9wZjAtQkJDdExWRGh2SlVuR0s4Sk00Z2E4X3JZbEowdGJNTlVvTUxRTHhLNS1BUTN2aUY4a0hwVWpxZ1lBNnVSbjBKLUxaRHFMUV9CNmVFVEpHUXA0aENfTWRJNnJMNEl6bC1SOHdXS2Z5NUxVUjdrVzI1UGxhU1M2amxDWGRxUQ?oc=5",
+          "date": "Sat, 19 Dec 2026 17:33:00 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37563,13 +37563,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold - Al Jaz"
+          "llm_subject": "KDP, PUK Agree to Work as One Team in Baghdad - Kurdistan24"
         },
         {
-          "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera - Al Jazeera",
+          "title": "Iraq deployed troops near the stronghold of pro-Iranian militants after an ultimatum to disarm - Українські Національні Новини (УНН)",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTZhWndtWElnU1hlWVNidEdyZ1A5VnNzdGdhSVg3WENWb1I4VFMybHlfUnlkMDY0MkZsRFJNWWQ0MGIyRHRBNkp5d0ZfR1k1OHVyczlDcllkUmMxTjRnUWFRNFdJeWM3N0NEUXhmODRwSHpoMFM2bmpZQmQ4MTdTbmhVMjVoQVA2czVzYUdSLUNFdVVDejhyRThUWjFJOGJURzBwWEtQYU1GVjFMeEZUdEs1enDSAboBQVVfeXFMTzR5YWpyVUxUQzlubWYwLVppbWtlLUR0Y3lZTkxPZ3JjVVh6XzhySVA5cWJURWpFQjhZaGRncFU0Y2ZKUElPNzRwam00cVcwX0gzRUdjanZaYXJheHNqTk1sdTlzb2tlN2YzZUl4YUI1SloxRWlIOFR6NE1oWjRaZzFITUVIT3VnMkppS3l6Si00YTFyNHRSZ3dyS3otRXY5LXhweDFoS3ZmWVA1UUtyWmNIU1Vsdm10TWtn?oc=5",
-          "date": "Fri, 18 Dec 2026 18:48:07 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGJfQndVcGRrNGYta1RfUl84WHl1S3lVSjUtUUpaVFc5M1JYTmd3THJ6b0phVVd4WVNDRDlBX0JMTGtjSmRySlloVnZoM2ZGSk9Id3hjZ2VBaEdlemM0d1JDWlBkV1FHc3dveTUwemx5QmQzVVNUNTlwVjItRm5oZHZ6UjlKMzVFYmQwNlk1cjJNUW5haWJBVVdMdWFORF9OTzAtdUtXc2FVQ3h0ZTRwc3NNZ1dlVm510gG3AUFVX3lxTE9GMTRhV2xMSTZpM29zcnV0aVAybXA1Z2ZfQTZLZHlGWDRpZFJqTVJ0NGptNGFIZlRTdV84ZXA0NFNVYkVEZkxoTm9sTHZmMWNxTFJ0X3BZNTVOa2w3NGtJTWtlR1pMaExMWEh4dTBhV2lQdEt6NWdockNsQVhqQVgycm9RVFJwWXVxR0c1bFMzQWxZZ3pZOXBMNzRQOHV2S1hIaHBzTkVRNnJEU2NkUkFxNTUtS3c2cw?oc=5",
+          "date": "Fri, 18 Dec 2026 13:21:42 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37578,13 +37578,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera - Al"
+          "llm_subject": "Iraq deployed troops near the stronghold of pro-Iranian militants after an ultim"
         },
         {
-          "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants - Al Jazeera",
+          "title": "Shafaq News..New Generation proposes Baghdad-Erbil deal on oil and salaries - شفق نيوز",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRkZFX1gzT0ZGdmo0bmxMNDh5OTZscDZIdmZIdzZDT2psdkl2UG53LWF0S292aTQxcGYzV2NNb0pMYk1tcDJwa0VIZER0WFRVWHJwSVd6SzdycXR4UEcxWHJ4WGFBUkladTBYQjN6d3ZPN2dWRElmMGFaSmcySHRUb3JfemVHTXJIa29fRVNIdDdkVVZLZEVJTFBDLUtfUTRic1RGZ0RESVd5NUVnSEo3VNIBtgFBVV95cUxORVlqUXNnaGNIc0pmMUdsMk5IcWF1ZWtzRGhEMjE4VnprcVJEUXBPYXZIbzM0ZW00R1A0MTNMVjVSZnhXYWZycWdzXzkyVTAwa3BtR2QwVnhYeEpnd3pCd3JvdkY2aHh2MlNvWGFZblByNlY2OEdHUVV6SktpMzBCOHpPZEdCZjJfYTJyaGVkZ1prbXBsc0MxZHR4X0dDV09fWXpHdzlTSk13dzlLdmJDTjJjX2RUQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 03:58:05 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObzRXUHpzWjJZUkozN1dhVE1ubUw2TW90X3pBYjRDY3l4R1ROSVhuMjBoeTBrU3hsMWw0RmxPaGxWSG5BMVNBMWlUU1lwRjRVUGpFbF91N0JBbVR0cktLTmQ5eDczanVsa1c0eE5YZnFBYXh1cUFILS1tUUJiSmtBLUcwX19NemxoSm5CLU5jVWFnWms?oc=5",
+          "date": "Sat, 19 Dec 2026 14:49:32 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37593,13 +37593,13 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants - Al Ja"
+          "llm_subject": "Shafaq News..New Generation proposes Baghdad-Erbil deal on oil and salaries - شف"
         },
         {
-          "title": "Zaidi visits Jurf al-Sakhar to emphasise state authority over armed factions - The Arab Weekly",
+          "title": "Shafaq News..Jurf Al-Sakhr: Kataib Hezbollah loses its brigades, keeps its claim - شفق نيوز",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmpBcEI4NEFDOEI5V3pGSVdpYkZQbGNsQ29GdXc2WjNjTElQc3F4cDJaMVMzQ1lrcThoRy15NzVXQnBuUWF6V3JER01CNGw0RU01cUxQX2d2QTBIdzBUUVJvbm05cGlWUGJtN0lPUVhqZmJ0cWFqcnowZDVRVVpwQlRpOW9qQ29RcXo5S1dmV3RtZXFabWxxMmZWVk12Nnl1?oc=5",
-          "date": "Fri, 18 Dec 2026 15:19:59 GMT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSE54WXlvTV95b2E4ZXNQREpEWXdFUEZzclRmUFdqUnVSdWdRQzBPNnNMeF9IZFpPYzVEdHpIblR0bjYwU2hWRlFMT0Y5WEZOYUJjSENLbEE2RVh0cjNFd3pPb3lQdjdNREt1Nmw2anhlV1hJWWlKS3VqNGl0U2E1b1AwMnI3LVdMVU1wQzdKNFFsekg4U2gtcEJR?oc=5",
+          "date": "Sat, 19 Dec 2026 12:54:17 GMT",
           "source_country": "IQ",
           "country": "IQ",
           "category": "neutral",
@@ -37608,7 +37608,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "IQ",
-          "llm_subject": "Zaidi visits Jurf al-Sakhar to emphasise state authority over armed factions - T"
+          "llm_subject": "Shafaq News..Jurf Al-Sakhr: Kataib Hezbollah loses its brigades, keeps its claim"
         }
       ]
     },
@@ -38682,7 +38682,7 @@ window.WTI_DATA = {
         {
           "title": "Pakistan Economy - IMF Program; Pakistan Met Most IMF Targets; Tax Relief Only Allowed with Full Offset - Smartkarma",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNajVST1Nfak1rbGk1Q0owWl9uRTFpQlpQQ0k3cFZBeHlGc3g5OHZod1huZmNXQjVubGpSTTVTQlZuSlR2S25ZSWd6Z3lkYm5nOGRxZUhlMThmdkdPSlNjemYxQmlYQUhsOVVqY21iYVJCUWJaNEpValJGWlktZHpJMGpPT1YtblFDdjRCQ3RrNVg1TFBCSHYyTUo4bTUwdkg4bHBOLVNlY0dhNU9uYlVMZk5JSFV0VFNMOFUtNy1yWTU3TFBveXZCNnhQWlhZZmo2M3Q2cFh0b0x5NUt5ZWhvanYxSkc4Y0ZmOEg0RWd2T05GUWdyRTB1TnlR?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdm1sTDhaOFo1RHBxak15UEhnN1cyQS1aaGZodEZiZmNYdWdDLUR4SzBaaEdHbDlVMG9PTWIzUVFhYnNwZWFGX3BVZWU0ZjAyWlNXTThhTkxBSE5jYVlIU2ZjNWZSdGhNSVBhOTdGNUNPNGRqRi1iMS1YbUpJdzRJeW5BRlF3eDBDcW81QTBaMTZYa3NyZzV5eGN0MWNwUDBCQkItdHI0TXBvVm1zcjREUkk4WDc1YnNRck9kLTNkWERXcWdtaVdnSzlLUS02clNS?oc=5",
           "date": "Sat, 19 Dec 2026 11:45:37 GMT",
           "source_country": "PK",
           "country": "PK",
@@ -38725,6 +38725,21 @@ window.WTI_DATA = {
           "llm_subject": "Pakistan’s Strategic Retreat in Balochistan: Economic Blockade, Military Strain "
         },
         {
+          "title": "China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan - The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE9VYklXenI4d3Y1Rms5SUxSd21KVXh5Nk5KZWRPTXdGNFNBWDFZajdCWmxYaDJpY3lxckhEV015MjduelZsZkNmQm5pQmZmRmpJLXpxMUp0SkNuNDZJdnoxUFBQM0p6anZEZnhhMndUOEFTOUdTMUtBWXBaUHlJZWNTYnphZ0ZQU21ERGtPdmk3NjdMS0x4LXNBeEVuYXpTQUE?oc=5",
+          "date": "Fri, 18 Dec 2026 14:34:36 GMT",
+          "source_country": "PK",
+          "country": "PK",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "PK",
+          "llm_subject": "China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan - The Dip"
+        },
+        {
           "title": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade - Business Standard",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaXktYmJVR2gyWjFYaWxBUXZ0a0FhcXlmT29MWmhobDdCaGZDNTFjSm1tTFpoVzBWRmRtOHdpb1g1eHlkalRGQVRCWnRpVUduU3VLNGhRR1Z5cVdvWFh4NnlQbnRBS0ZOcmMzS0pwV194YjhJVl83T05GT0h1Sm9IeGZRWm9DNkRlQkJaVU81eW1Ob1NidW5PbUZOczJhVEFXS3VFN0gwZmhkWS1CSl9vdXZabUY3R25JSmJaa1VkWkc1djU1OEtqNmRieDBseThBXzVFdTgzZ9IB3AFBVV95cUxPVEN0Tjg4MWdNaTRxajY2VDlYclF4LWpaRjYzQi0xeURZcERYVDR1M3VrRDdqZEtaUWhlNUtDQ1Vwdm5xVGtqelpYTEpNUUJHdURlRzA2X3BBSDV0UzEydG5Nemc2RXFWZzVSTGhBMGc5aXpxNUw5YzJ2VHl2anBURWxtTkd1dUZNd1pxT0tZRlQ0OUZRanM5NkRiaXNEVUxXOGUzLU1ieGRrYWpqYWhMNG52QmRMM0MwTVNIRXQ5dlhuZFhTcDFDR081V1JOdTZ3SnotSTlTRW4tRUpH?oc=5",
@@ -38740,19 +38755,19 @@ window.WTI_DATA = {
           "llm_subject": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade - Bu"
         },
         {
-          "title": "SBP launches Economic Data Matrix - Dawn",
+          "title": "IMF warns Pakistan faces downside risks from conflicts in Middle East, lower remittances - Arab News PK",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Qb3NoYldvU215N3dDcjFfMDNmczIzM2tVTWdidllpbVpXSDRfd2IxWnlkblBGWi1VNUZSNTcwWkZ1NUhVVkZfQw?oc=5",
-          "date": "Sat, 19 Dec 2026 01:51:56 GMT",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUdvU3B1UDR0eUFkbEszTmlteEMzaDc5aHBhMVIwcm1RZnF2Q2Z3TVZVWHlKR1F1Q1VsTkdWWGVrcmJKc3ZRcTY2UlNPUUxBV2otamc1T3E4TTJUSXVOR0d4U2JZRmJzWUZYYi1kWF9BcHlhX0VxZUw1ZldIUE9LNUVxbGR1NjRSWlo4NktmdzBnUF96aFY5a19sWkZ2VnpsRW0tQ2EyLXd3NUNnbzM0VlVncEpNVTBkVk9kZ1VNUUhjNmpqVURR?oc=5",
+          "date": "Sat, 19 Dec 2026 17:15:08 GMT",
           "source_country": "PK",
           "country": "PK",
-          "category": "neutral",
-          "weight": 0.0,
+          "category": "military_conflict",
+          "weight": 8.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "PK",
-          "llm_subject": "SBP launches Economic Data Matrix - Dawn"
+          "llm_subject": "IMF warns Pakistan faces downside risks from conflicts in Middle East, lower rem"
         },
         {
           "title": "SBP launches Pakistan Economic Data Matrix - Mettis Global",
@@ -38770,9 +38785,9 @@ window.WTI_DATA = {
           "llm_subject": "SBP launches Pakistan Economic Data Matrix - Mettis Global"
         },
         {
-          "title": "Freelancers earn almost $1bn - Dawn",
+          "title": "SBP launches Economic Data Matrix - Dawn",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PTW53emM0dHdpWVlKOGtqNWFndXFDYzVrbG1rcV9fRm5VSzNwMG1DVEJSUXRiMVdhQlJDRmZGLXhfNW1hTmZBbg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Qb3NoYldvU215N3dDcjFfMDNmczIzM2tVTWdidllpbVpXSDRfd2IxWnlkblBGWi1VNUZSNTcwWkZ1NUhVVkZfQw?oc=5",
           "date": "Sat, 19 Dec 2026 01:51:56 GMT",
           "source_country": "PK",
           "country": "PK",
@@ -38782,37 +38797,22 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "PK",
-          "llm_subject": "Freelancers earn almost $1bn - Dawn"
+          "llm_subject": "SBP launches Economic Data Matrix - Dawn"
         },
         {
-          "title": "IMF warns Pakistan faces downside risks from conflicts in Middle East, lower remittances - Arab News PK",
+          "title": "Pakistan and Azerbaijan explore cooperation opportunities in digital technologies for agriculture - Azərtac",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUdvU3B1UDR0eUFkbEszTmlteEMzaDc5aHBhMVIwcm1RZnF2Q2Z3TVZVWHlKR1F1Q1VsTkdWWGVrcmJKc3ZRcTY2UlNPUUxBV2otamc1T3E4TTJUSXVOR0d4U2JZRmJzWUZYYi1kWF9BcHlhX0VxZUw1ZldIUE9LNUVxbGR1NjRSWlo4NktmdzBnUF96aFY5a19sWkZ2VnpsRW0tQ2EyLXd3NUNnbzM0VlVncEpNVTBkVk9kZ1VNUUhjNmpqVURR?oc=5",
-          "date": "Sat, 19 Dec 2026 05:24:35 GMT",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS1p5LUYyVzI1LWRxYU1mU0cwbGl2VkhOTUpUYzhoV1NWVFJZR01VQ3lETGl4YU5hMGZKMVMtd3NXMjB3LUxWdmxZN0QtUTk0X0FGZ0UzVW9MTlRDTW5waDhyeUJ0UEZKY1VqZ2VqbUNtTUFPYUh5WWxaOWJxSFkxZV9CZER0QnhsSEloaFpkMTA4a1AycWtNbXFfTklKenVZMHI1WlhxbDRJZC1BQXpYQnpPUzJZM0ljTHRZcVF1OFQtOGp2OEVnNzF4eHF1dw?oc=5",
+          "date": "Sat, 19 Dec 2026 18:08:00 GMT",
           "source_country": "PK",
           "country": "PK",
-          "category": "military_conflict",
-          "weight": 8.0,
+          "category": "neutral",
+          "weight": 0.0,
           "confidence": 0.45,
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "PK",
-          "llm_subject": "IMF warns Pakistan faces downside risks from conflicts in Middle East, lower rem"
-        },
-        {
-          "title": "Pakistan fuel subsidy aided 20mn amid US-Iran war - IntelliNews",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTDNrRHZxMl9YS1Y3UDQ4LWVFVnFaWjRBNkF5NHhmeEtGak9ySlVGQUpsYVRSajAyMTBwcXVEMDBoWHI4Y2J1MGdtU1VDS04xRkM5TnlCRnlzSjRTNWtRbGF4WWU0RURUbFY3dloxWGJPUzBZSF90cVlkREZtUFBnZmhZb3U?oc=5",
-          "date": "Fri, 18 Dec 2026 01:17:48 GMT",
-          "source_country": "PK",
-          "country": "PK",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "PK",
-          "llm_subject": "Pakistan fuel subsidy aided 20mn amid US-Iran war - IntelliNews"
+          "llm_subject": "Pakistan and Azerbaijan explore cooperation opportunities in digital technologie"
         },
         {
           "title": "Issue Brief on “Hainan Free Trade Port and Pakistan’s Geo-economic Strategy” - Institute of Strategic Studies Islamabad (ISSI)",
@@ -38830,6 +38830,36 @@ window.WTI_DATA = {
           "llm_subject": "Issue Brief on “Hainan Free Trade Port and Pakistan’s Geo-economic Strategy” - I"
         },
         {
+          "title": "Freelancers earn almost $1bn - Dawn",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PTW53emM0dHdpWVlKOGtqNWFndXFDYzVrbG1rcV9fRm5VSzNwMG1DVEJSUXRiMVdhQlJDRmZGLXhfNW1hTmZBbg?oc=5",
+          "date": "Sat, 19 Dec 2026 01:51:56 GMT",
+          "source_country": "PK",
+          "country": "PK",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "PK",
+          "llm_subject": "Freelancers earn almost $1bn - Dawn"
+        },
+        {
+          "title": "Pakistan fuel subsidy aided 20mn amid US-Iran war - IntelliNews",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTDNrRHZxMl9YS1Y3UDQ4LWVFVnFaWjRBNkF5NHhmeEtGak9ySlVGQUpsYVRSajAyMTBwcXVEMDBoWHI4Y2J1MGdtU1VDS04xRkM5TnlCRnlzSjRTNWtRbGF4WWU0RURUbFY3dloxWGJPUzBZSF90cVlkREZtUFBnZmhZb3U?oc=5",
+          "date": "Fri, 18 Dec 2026 01:17:48 GMT",
+          "source_country": "PK",
+          "country": "PK",
+          "category": "military_conflict",
+          "weight": 8.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "PK",
+          "llm_subject": "Pakistan fuel subsidy aided 20mn amid US-Iran war - IntelliNews"
+        },
+        {
           "title": "Key Pakistan Market Stats and Economic Indicators - Mettis Global",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVA2VjNUQmU4LWI1YWthdUxUNzkxQUQ5cFpQaXl6UjcyZGJvc0ZiVlpjZWtvUy1hRTE0TVFSMGx0YlU1NlJPMWtFSTA3cmxCdmNSRnZuODV1bHFNaGFaUFdCYkZYX2ZVbW5DWE1LR3VabGpvOEdGN0E3ZF9sV1JiTnlNejdGc01S?oc=5",
@@ -38845,51 +38875,6 @@ window.WTI_DATA = {
           "llm_subject": "Key Pakistan Market Stats and Economic Indicators - Mettis Global"
         },
         {
-          "title": "Winning creditors, losing trust - Dawn",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBbHdmdUtYSFNfMnpaNjVCWlMxQl9SRTBuS2d0U0F2QUcyOElWRTgzRDhuaWkxZDBYaWFoZm01WXk2ZS1XeDNHdw?oc=5",
-          "date": "Sat, 19 Dec 2026 01:53:23 GMT",
-          "source_country": "PK",
-          "country": "PK",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "PK",
-          "llm_subject": "Winning creditors, losing trust - Dawn"
-        },
-        {
-          "title": "Balochistan’s buried wealth and Pakistan’s unravelling economic dreams - Views Bangladesh",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlBUemNVdTl3eEFGVFo2M3VwUGdMb3VISkFmWTN3MjFwWXZqTkx4aHNxMExFYzdPSGlvbG41N25RbFMtUVhPS2pTZXBiNXBHWkJnZXRsaG95UUlPaUNJMjJONkRZYkF1VDNjbnpJYmZsUTJzNXlZWkJpOXdnb0hQY0ViR19tWTZ6LTBGWC1NWENfRDVQd0UzWXhSNmRtZw?oc=5",
-          "date": "Thu, 17 Dec 2026 16:43:27 GMT",
-          "source_country": "PK",
-          "country": "PK",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "PK",
-          "llm_subject": "Balochistan’s buried wealth and Pakistan’s unravelling economic dreams - Views B"
-        },
-        {
-          "title": "Pakistan agrees to five new IMF benchmarks - Dawn",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9COWhXUUlHN21rd1lINWhSVFBnLWdVQ29DeFhmQVl3OXNUZ3M1djUwQkx3ZVp2djhYLWtCeFNLNkhkM1VDOVNVYw?oc=5",
-          "date": "Sat, 19 Dec 2026 01:50:39 GMT",
-          "source_country": "PK",
-          "country": "PK",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "PK",
-          "llm_subject": "Pakistan agrees to five new IMF benchmarks - Dawn"
-        },
-        {
           "title": "Pakistan faces economic crisis as current account slips into deficit - ANI News",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeklKWjhmbWdfYUVFOGE2akEyZFlWb2FnLU02WVc1ZzN3YkZQVWtXSXFRa3dLTUo3SUlZaEhlN0xpS3kyTW0wUFl6MkJnb0p1cVcwZnNmR2ZzSERKdlVwYTVUdENyLUFWQWZtTF94QVg0TFpiVWlROEVETloySVR2VjhKZTI5SVZlR0s0VmxRb0RiLUZlVzJPcXNzZk5aUHpXenc0WFlwaUFyVm5sbU5PaEhxUzFtUWFhNHhTM3R4VQ?oc=5",
@@ -38903,30 +38888,30 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "PK",
           "llm_subject": "Pakistan faces economic crisis as current account slips into deficit - ANI News"
+        },
+        {
+          "title": "Azerbaijan and Pakistan sign MoU on agricultural cooperation - Azərtac",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWxRblpMREd2dzR2QWF0Yjl5LWdLV2lUaXUtVDg3cFN6eEVYd3pHaENLdmg3ZUJ5cUwzWkdrSDh0NTllRnhuYmFKNVFVVzlTcmdibDRsN29qT0dtVDlzNWt3MjBHZGdCYWNkZ3lWRVByZW54V0xFeTFtN3F4aEdVTGZRMWVLYnM5eDlsS2JaUTVoMzlGblpHdzI3Sjg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:37:00 GMT",
+          "source_country": "PK",
+          "country": "PK",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "PK",
+          "llm_subject": "Azerbaijan and Pakistan sign MoU on agricultural cooperation - Azərtac"
         }
       ]
     },
     "SA": {
       "name": "Saudi Arabia",
-      "index": 5.82,
-      "raw_score": 3.2,
+      "index": 4.69,
+      "raw_score": 2.2,
       "status": "ELEVATED",
       "events": [
-        {
-          "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
-          "date": "Thu, 17 Dec 2026 14:55:00 GMT",
-          "source_country": "SA",
-          "country": "SA",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SA",
-          "llm_subject": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reu"
-        },
         {
           "title": "Houthi Attacks Raise New Concerns Over Saudi Arabia’s Economy and Investment Climate - Modern Diplomacy",
           "translated_title": null,
@@ -38941,6 +38926,36 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SA",
           "llm_subject": "Houthi Attacks Raise New Concerns Over Saudi Arabia’s Economy and Investment Cli"
+        },
+        {
+          "title": "More than a decade after its military intervention, Saudi Arabia is facing the consequences of its policy in Yemen - Atalayar",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWkVuTzROa2YxLWEyNGdjbTdPVU56S3NVeFljdURqMUJYMWJid1NQSzNrQW9vU0s5VTVmcDV2MWRtMldVNDh6NmlhcWlnRzdxbGItX0UycF8wUEtBbHg5RGRldDJnYUVJN01oaGZQbnZmQl9UMllGMWlzY3NnU1ZuY25JWEJHdlhrRE8zTFJ4WDFJQnAtV3hqSTlpekFPMDVPREI2Y3Rkc0VuRVZfZWhGZGVRbXZabWxEWlJMQ3RrWVBDcGZmZXJKTUtUYjM4cHFpY0VvQUhKbXdQSEZER2VIcFRKanFzbXBXTU5VcHFLME9YbFNPLTNUVkdveC1fdFBaUWhuMA?oc=5",
+          "date": "Sat, 19 Dec 2026 18:43:16 GMT",
+          "source_country": "SA",
+          "country": "SA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SA",
+          "llm_subject": "More than a decade after its military intervention, Saudi Arabia is facing the c"
+        },
+        {
+          "title": "Merak Capital sees private equity as a bridge to Saudi Arabia’s public market - صحيفة مال",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanctLUJPVlRORDZsZk8tcVNBVEdrTWZXSWx2QzdPeEdqNVh4ZXNEczVweXM1aTBlbExndDF1MzRXOEVTWnQ1eFpYZHktSEktY3dpdndEcGFPUnNJMnZ6WEYxTXNFRnpITWlnZDFJMXJjRm0tLTUxdlNDWk0zX3VTZ0x2Q3J3RTEtVXFxOG05dDBXbDA?oc=5",
+          "date": "Sat, 19 Dec 2026 08:01:17 GMT",
+          "source_country": "SA",
+          "country": "SA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SA",
+          "llm_subject": "Merak Capital sees private equity as a bridge to Saudi Arabia’s public market - "
         },
         {
           "title": "Linklaters advises PIF on strategic partnerships with 18 fund managers to facilitate investment in Saudi Arabia’s real estate sector - صحيفة مال",
@@ -38958,21 +38973,6 @@ window.WTI_DATA = {
           "llm_subject": "Linklaters advises PIF on strategic partnerships with 18 fund managers to facili"
         },
         {
-          "title": "Saudi Arabia steps up push to become global hydrogen supplier - Arab News",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGIwbHV4a0tZUlpVZVU1VnBnMGlkVkppSUJGSGtDVEwxaDB2N0t3ZVhNVU4tazJXNE4yMnBuTHVJSzNkaXN3Q2FoRlVGVGJmbzZXQTFMM1dEN2tONjJnbml4SlliMEZfS29TXzFrY1Z0UzdEV0NseTBoWHFTZzZMVzFkYi1lZC0tYzR4R2FsV1VpNUJEcTZnNmM0b0o5eGdyWXpfcUE5bngyVTA?oc=5",
-          "date": "Fri, 18 Dec 2026 15:48:06 GMT",
-          "source_country": "SA",
-          "country": "SA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SA",
-          "llm_subject": "Saudi Arabia steps up push to become global hydrogen supplier - Arab News"
-        },
-        {
           "title": "Houthi escalation targets Saudi economic facilities and expands the scope of the conflict - جريدة القدس",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN05id0ZBemxnVkNQTWl3VVh2YWJjRlA3ZmJocVJPQlB1SkpiMS1fYzJHMlFNZzNocDlheEkyR2ptay0tbENFb0VpTjRNcDJ6TmdhTnNMZzl0MkZleTRHbTlvMUFrSW1HOUpfNGNMUncySUlMY1ItQ21qTWJlQWxvVm1YSmoyRVRiSEJORm5HcUFqQVFFdnV6a2QwZDMyNjZtaUwxb0lRcjJjcEsxSTh2cThHb3NUZw?oc=5",
@@ -38986,6 +38986,21 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SA",
           "llm_subject": "Houthi escalation targets Saudi economic facilities and expands the scope of the"
+        },
+        {
+          "title": "Saudi Arabia steps up push to become global hydrogen supplier - Arab News",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGIwbHV4a0tZUlpVZVU1VnBnMGlkVkppSUJGSGtDVEwxaDB2N0t3ZVhNVU4tazJXNE4yMnBuTHVJSzNkaXN3Q2FoRlVGVGJmbzZXQTFMM1dEN2tONjJnbml4SlliMEZfS29TXzFrY1Z0UzdEV0NseTBoWHFTZzZMVzFkYi1lZC0tYzR4R2FsV1VpNUJEcTZnNmM0b0o5eGdyWXpfcUE5bngyVTA?oc=5",
+          "date": "Fri, 18 Dec 2026 15:48:06 GMT",
+          "source_country": "SA",
+          "country": "SA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SA",
+          "llm_subject": "Saudi Arabia steps up push to become global hydrogen supplier - Arab News"
         },
         {
           "title": "Why Gulf's economic rebound in 2027 will not be plain sailing - The National",
@@ -39003,21 +39018,6 @@ window.WTI_DATA = {
           "llm_subject": "Why Gulf's economic rebound in 2027 will not be plain sailing - The National"
         },
         {
-          "title": "Pakistan, Saudi Arabia discuss streamlining investment procedures, boosting economic ties - Arab News PK",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWFySjhaNjFIeVpEYWVSYS1TNE8wRldCSnVxdzFFZjg4Y282eFY1VzRKZW1uVGQzS1ZuVE9XNjlKTS1HeVZ2R25ERkk0alpkZzQwYVV4WEs5WmJfYUZOYXBrNW56ZVA3akdod2tKUTV6M1dtdm93ZG5JMjdqVXFYUVRfLUVVRnhOZXU1UWJzdHFhYnk0M3p2VzZOQW0zSVlwZjN2YkZJd1Nzelg3Z2drZjFBQnl3M2Zpa0hxWHNMdEZneEtoOG1J?oc=5",
-          "date": "Thu, 17 Dec 2026 16:00:33 GMT",
-          "source_country": "SA",
-          "country": "SA",
-          "category": "neutral",
-          "weight": 0.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SA",
-          "llm_subject": "Pakistan, Saudi Arabia discuss streamlining investment procedures, boosting econ"
-        },
-        {
           "title": "Houthi attacks threaten Saudi Arabia’s investment and economic diversification plans - Pakistan Today",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRGUtQ29SN1d4RUdQQWd0eWkxVkd2X1otX1RENXRDS1ZZcWc4Z215NV9GNGh6dE0zQUlIZlhNWHBybVVYdkZ1YUhsOER3SkMwNzZXc3ZvOTBWd2pLckhSSEVQcFVKT0xBOVJ2QzBtWlhnSkp0ZjI4c1BBTUl5RmJDNlYyXzl2TWFXOUZGLVE3bFlpaHBzSHdnMXotTDd5Sy1mUlJqbmRoWUtKY0RPck1iSEUxU3JfeFpicldidWVWbld5UTVlc0E?oc=5",
@@ -39033,21 +39033,6 @@ window.WTI_DATA = {
           "llm_subject": "Houthi attacks threaten Saudi Arabia’s investment and economic diversification p"
         },
         {
-          "title": "News: Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions\n\nThe ministers warned that disruptions to maritime routes threaten global supply chains and the movement of energy, fertilizer and food, with consequences for vulnerable populations both within the region and beyond.\n\nThey also welcomed the role of the Council of #Arab and #African States bordering the Red Sea and Gulf of Aden, alongside existing maritime security arrangements, including the European Union’s #EUNAVFOR #ASPIDES operation, the Saudi-led Multinational Maritime Defense Coalition and the proposed Multinational Military Mission in the #Strait_of_Hormuz.\n\nClick the link in the comments section - Facebook",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNFY5YTZLY0oyVG14bDNHaU0zSk1XRWZjUlBJbmlEeDlEMkxNZTBtUWZNSWxWS3loa2lwejRlX2JUdkRXRlVsMUVfU0d2MERqZ2V0SlhmNkJBam1zNTVUQ3pFbml3OWZTRm1TamVBbFEwX0F1VVMzVjhLTThWVDlRZ3ZZMkJsZVFzZVZBVmd4aG9vVHc2SjRwdW9pVUt5QzUxS1dCbG9JU0lLOEJEbjIxV0t3SXNVRS14QXo1bHJ5YVFWZEgwOEtPR0RHMGFxQkVUR1dWZ3Azc0VEZGQtV1MwZg?oc=5",
-          "date": "Sat, 19 Dec 2026 10:47:49 GMT",
-          "source_country": "SA",
-          "country": "SA",
-          "category": "military_conflict",
-          "weight": 8.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SA",
-          "llm_subject": "News: Eight countries call for secure navigation through #Bab_al_Mandeb amid #Re"
-        },
-        {
           "title": "Pakistan, Saudi Arabia discuss efforts to resolve regional tensions, enhance security - Arab News PK",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLWJLcXNyTzZ4LVlON3FZdGh5MEVNS1hhYzM1X21mSUQ0eDF5bVh3OHZFU2NjbHBjRFdmR3IwSmdXSkk4SkZzRENHaW81SWdPS3ZkMVNrZHQxTEJUaHVvMlpZQVM3WExnc01BN1hsWmNPQ3FTWTZ2LWFhRzk4MEpXQUM3WmR4ZGNHYzc0ekFsXzZDYVZDQW1lOWhaekxjellGaUgyX3UzWW9Jcm9Semtjd1pSbjVpZDRtQmZUdnI0VVpzZw?oc=5",
@@ -39061,21 +39046,6 @@ window.WTI_DATA = {
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SA",
           "llm_subject": "Pakistan, Saudi Arabia discuss efforts to resolve regional tensions, enhance sec"
-        },
-        {
-          "title": "US Mission Saudi Arabia Issues Security Alert Citing Iranian and Houthi Attack Threats Across Middle East - Avi-Go",
-          "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0cV9xdGo1UF9aalJCcjJKNjl1R3QyZ3pndU9MNHhNNERfX09FWUFZdmpHb1o4OHVhdGxVb0h0WWJ5X3ZMYU50Y2ZoQU1vc0lRRjNLVlluYlhhd1FTaGpFSzRVSVNURVBQdnZqc0NTSjJtbjA?oc=5",
-          "date": "Thu, 17 Dec 2026 14:56:19 GMT",
-          "source_country": "SA",
-          "country": "SA",
-          "category": "terrorism",
-          "weight": 7.0,
-          "confidence": 0.45,
-          "ai_model": "heuristic-v1",
-          "attribution_method": "heuristic-v1",
-          "llm_primary_country": "SA",
-          "llm_subject": "US Mission Saudi Arabia Issues Security Alert Citing Iranian and Houthi Attack T"
         },
         {
           "title": "Eight nations, including Saudi Arabia, discuss shipping security in Berlin - Arab News",
@@ -39108,6 +39078,36 @@ window.WTI_DATA = {
           "llm_subject": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom intercept"
         },
         {
+          "title": "Yemen's Houthis threaten Saudi ports following Ras Isa operation - Latest news from Azerbaijan",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSktaRnhiczNHWWlwSFo4X3dueVhkN3VLR1c5cVJqZDhsQ0RWQVdtTGNsZjFaUFUxZkxoTERXU1VybWNWblI2bVVBRGpJRlBSanl4TGRhUXkxUzBHenpWUFVPTmhHRnIyeUdmVi1KRGZ3SnJfWjQ4V3dXcWZXWmFiVFpBT1hDZDQzY3VUYUdn?oc=5",
+          "date": "Sat, 19 Dec 2026 20:14:39 GMT",
+          "source_country": "SA",
+          "country": "SA",
+          "category": "neutral",
+          "weight": 0.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SA",
+          "llm_subject": "Yemen's Houthis threaten Saudi ports following Ras Isa operation - Latest news f"
+        },
+        {
+          "title": "Arab states, regional bodies condemn Houthi attack on power station in Saudi Arabia - سانا",
+          "translated_title": null,
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRUU1mQmlpcTFSaFhXRUd5ZFZTNUppcC15WDFCUHlVLWJzbjhDYzJXNWRJQ055SkYzaHBQeUNtMnA2SE9tVWlJRFV2Q044dkxY?oc=5",
+          "date": "Sat, 19 Dec 2026 15:45:55 GMT",
+          "source_country": "SA",
+          "country": "SA",
+          "category": "terrorism",
+          "weight": 7.0,
+          "confidence": 0.45,
+          "ai_model": "heuristic-v1",
+          "attribution_method": "heuristic-v1",
+          "llm_primary_country": "SA",
+          "llm_subject": "Arab states, regional bodies condemn Houthi attack on power station in Saudi Ara"
+        },
+        {
           "title": "Saudi Arabia arrests 8,038 residency, labor and border security violators in a week - Saudi Gazette",
           "translated_title": null,
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQVZCSFRVMFJJeUxZNENaZlJUQTdIU25vdk1sdHNyS19BZ052aEF5TXdRVTZBdTdSdERqTFh6b1NzX21OeXh3Mk8za1daY3JPcWJZWTFPcGNYZi1aVnRZRDVITnZjQnNNWjBGV3pDOWJvREs2NlZNanVjbkoxSkFiWk1iblVkVUxkbjMyVWtMUEhxTE1EZnJlaHc2MUlTSFBZX0Vrd3g2MjFpelpqcWRQNHo3c0ttNjFjdm1UMGNJLVYwbzIzS0JOd0RFN19hU2kzWDcw?oc=5",
@@ -39123,10 +39123,10 @@ window.WTI_DATA = {
           "llm_subject": "Saudi Arabia arrests 8,038 residency, labor and border security violators in a w"
         },
         {
-          "title": "Egypt Condemns Attack On Electrical Station in Saudi Arabia’s Jazan - Sada Elbalad English",
+          "title": "Pakistan reiterates support for Saudi Arabia’s sovereignty amid increasing Houthi attacks - Arab News PK",
           "translated_title": null,
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVFwNnR2dUotZ3poMGhiS2hHaVFpS1RMSGh1Q1JhTjRwUW9IUkVmYzc3SzBuV0JDTXpENU9tS01ZZUdNN1RtQXZIQ2pkdExyX2dGTVRMTnlhN3BuT2VyQVppdlBDTFdGVVZXWklQaWJvb2t4OGRDenBqS3lXRHBiTTYwWFQ0LTFwdk00?oc=5",
-          "date": "Sat, 19 Dec 2026 13:47:41 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZURhQ0lIYVJkZktMMmRuZjhDYVBpVG9ENmdRcjJXcHBXZ3R5RnNZNWZONjk5TkNmdWxjQlVOYmpaY0ZzOS1fSy1uMXpLNEtaUVZoaklqSkNnQUFVSVJLZTUzdWNtQnl1SkltRTVWVmUzelBYdFpCRUI2c2VGWF82Y19wUEhIVkJCTkE5MEhIYmphZGpzUG9DOWp6cV81TkhtTHVTME5ueWpPVmFaWTFhdVpnVjFNQ2dGd3ZubEJTRlB1ZDEzV2NPcQ?oc=5",
+          "date": "Sat, 19 Dec 2026 04:41:48 GMT",
           "source_country": "SA",
           "country": "SA",
           "category": "terrorism",
@@ -39135,7 +39135,7 @@ window.WTI_DATA = {
           "ai_model": "heuristic-v1",
           "attribution_method": "heuristic-v1",
           "llm_primary_country": "SA",
-          "llm_subject": "Egypt Condemns Attack On Electrical Station in Saudi Arabia’s Jazan - Sada Elbal"
+          "llm_subject": "Pakistan reiterates support for Saudi Arabia’s sovereignty amid increasing Houth"
         }
       ]
     },
@@ -39983,10 +39983,10 @@ window.WTI_DATA = {
     }
   },
   "early_warning": {
-    "issued_at": "2026-12-19T18:25:46.596642+00:00",
+    "issued_at": "2026-12-19T22:59:39.665661+00:00",
     "horizon": "0-7 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
-    "score": 45.1,
+    "score": 45.5,
     "level": "WATCH",
     "confidence": "MEDIUM",
     "confidence_score": 55.0,
@@ -39994,23 +39994,24 @@ window.WTI_DATA = {
       {
         "id": "narrative_pressure",
         "label": "Narrative precursor pressure",
-        "score": 54.0,
+        "score": 54.3,
         "available": true,
         "events_considered": 2560,
-        "precursor_event_count": 36,
-        "precursor_share": 0.0141,
-        "severe_event_share": 0.0988,
-        "independent_sources": 1058,
+        "precursor_event_count": 39,
+        "precursor_share": 0.0152,
+        "severe_event_share": 0.1016,
+        "independent_sources": 1029,
         "countries_with_precursors": [
+          "AU",
           "BH",
           "BO",
           "BS",
           "CA",
           "CH",
-          "CN",
           "CZ",
           "ES",
           "GR",
+          "IQ",
           "IR",
           "LC",
           "LI",
@@ -40076,8 +40077,8 @@ window.WTI_DATA = {
           {
             "id": "coercive_pressure",
             "label": "Coercive Pressure",
-            "event_count": 3,
-            "independent_sources": 3,
+            "event_count": 4,
+            "independent_sources": 4,
             "cross_source_confirmed": true,
             "evidence": [
               {
@@ -40099,12 +40100,12 @@ window.WTI_DATA = {
                 ]
               },
               {
-                "country": "PK",
-                "title": "Pakistan’s Strategic Retreat in Balochistan: Economic Blockade, Military Strain and the Crisis of State Authority - Countercurrents",
-                "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYlpSZUJOLUh5QVBhSE5sUnoyUy1DZzFaQnRYZ3ZfT0ZrZ2ljNWdQRVFiSHdsemRFRXZuTzRXSVF3U0lpOWdaT2hra3RWNHpnM1FpU3ZRLXRqQUY0cmo5RGlPRlJuWUl5RjdQQjRCNmJORVNvWmxUN2RiaUltZGpNZWlCTFZCb0NNSmhyajN0dDBmeExpc3RtMDhORldGZGdPd2xJNUtrMVNLTGp5dFBfRUVkajRvRURxQWtBTXpvSUE2Tmc4TjV3Mm9MUWE2VUQxcG53bXNBeXg4VWpwRkRUaA?oc=5",
-                "source": "countercurrents",
+                "country": "IQ",
+                "title": "Iraq deployed troops near the stronghold of pro-Iranian militants after an ultimatum to disarm - Українські Національні Новини (УНН)",
+                "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGJfQndVcGRrNGYta1RfUl84WHl1S3lVSjUtUUpaVFc5M1JYTmd3THJ6b0phVVd4WVNDRDlBX0JMTGtjSmRySlloVnZoM2ZGSk9Id3hjZ2VBaEdlemM0d1JDWlBkV1FHc3dveTUwemx5QmQzVVNUNTlwVjItRm5oZHZ6UjlKMzVFYmQwNlk1cjJNUW5haWJBVVdMdWFORF9OTzAtdUtXc2FVQ3h0ZTRwc3NNZ1dlVm510gG3AUFVX3lxTE9GMTRhV2xMSTZpM29zcnV0aVAybXA1Z2ZfQTZLZHlGWDRpZFJqTVJ0NGptNGFIZlRTdV84ZXA0NFNVYkVEZkxoTm9sTHZmMWNxTFJ0X3BZNTVOa2w3NGtJTWtlR1pMaExMWEh4dTBhV2lQdEt6NWdockNsQVhqQVgycm9RVFJwWXVxR0c1bFMzQWxZZ3pZOXBMNzRQOHV2S1hIaHBzTkVRNnJEU2NkUkFxNTUtS3c2cw?oc=5",
+                "source": "українські національні новини (унн)",
                 "terms": [
-                  "blockade"
+                  "ultimatum"
                 ]
               }
             ]
@@ -40112,19 +40113,10 @@ window.WTI_DATA = {
           {
             "id": "systems_disruption",
             "label": "Systems Disruption",
-            "event_count": 31,
-            "independent_sources": 29,
+            "event_count": 33,
+            "independent_sources": 30,
             "cross_source_confirmed": true,
             "evidence": [
-              {
-                "country": "IR",
-                "title": "US National Security and Antisemitism, Issue 3 | Iran’s Cyberattacks, Tehran’s Campaign Against Bahrain, Iran’s Religious Diplomacy in Bosnia and Herzegovina, and the Campaign Against Pax Silica - Hudson Institute",
-                "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcVFVYTBjM3NNdGs4dzJYcDRIUXB4a1U5OGpEZ0p5Vkx2NUJfUm5MaklxMFp5d3hlS0ZOalRUSHZTcHdoN2l5MEl1ZElLS3BMM25UUWdXREFmY182Rzl6Q2RiUVloS0JieG5SQ0ljcC03NTlINU53eVRiTjdTS2N4RE9oenN6YXMxclhQZVZtdjBldnpBam5ITUtsU0RLX2pOTGFjZElLLUhuekFyLU1ocXRZa2h6YlFOWm1XY08yYXo0cTU0bzNITWV3SnVLM2Y5UG9semJUVFhZUkdRWjNxbVJWQVRzbGFjZjJxS3pPOFhMVGRZRjZkQ241cEExVkhLUVE?oc=5",
-                "source": "hudson institute",
-                "terms": [
-                  "cyberattack"
-                ]
-              },
               {
                 "country": "PL",
                 "title": "CORPWATCH: Poland sees no link between Tauron data breach and Orlen cyberattack - IntelliNews",
@@ -40139,6 +40131,15 @@ window.WTI_DATA = {
                 "title": "Cyberattack on Poland's Orlen ‘almost certainly’ Russian retaliation for sanctions - TVP World",
                 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3dCLTlodHBuOUZvSkJHQzJxVGVwUUp1ZElhaWdDTkhCRDVUNVRSN1JEWFozaGtKNFFlbFBUU2tGWExuZ1U3cDQtRmNPdWQwRFN2Mzc0YnYydzI3dm1CNXk3ZDU5XzE3V1pieXdSdV9RSjV5LXJnNWprWFZQZzBQQWtlSFM3Y040SGpvUUp4aGN3MHpyYldKNFdTelhERWly?oc=5",
                 "source": "tvp world",
+                "terms": [
+                  "cyberattack"
+                ]
+              },
+              {
+                "country": "CH",
+                "title": "Switzerland issues red alert as AI-driven cyberattacks on its critical infrastructure multiply - Le Temps",
+                "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN1o5R0tkbnVoU09zckpkTkZNTk56cjQ3YWdVd0owVUZNTkhvVUo5TzlzZzJNMEwwM3RvNk94ZmJ5Mjh5QXliNmI1d3ZYVGloUFNURHg4VWFWaGstSzJpUTdyU2QzR1owZ3JPSFRDMXRNZFhGc0U2bXZkam5hNGpieU5jeTc5eGZRY0pTbHAwQ1ZSSW5IbVJ3ZGpVUjV2d3ZWR3Vwb2pKbkoyVElvTmNDdjBZQzNZTzBfWWg3NFdpQXJlcmZFMlVYeEZHYm9sTGx0aG52VndfVQ?oc=5",
+                "source": "le temps",
                 "terms": [
                   "cyberattack"
                 ]
@@ -40177,31 +40178,31 @@ window.WTI_DATA = {
       {
         "id": "synchronized_acceleration",
         "label": "Synchronized threat acceleration",
-        "score": 30.8,
+        "score": 31.5,
         "available": true,
         "entities_compared": 195,
-        "rising_entities": 13,
-        "rising_share": 0.0667,
-        "mean_positive_change": 1.472,
+        "rising_entities": 14,
+        "rising_share": 0.0718,
+        "mean_positive_change": 1.49,
         "largest_changes": [
           {
-            "entity": "LU",
-            "change": 2.76
+            "entity": "KP",
+            "change": 2.86
           },
           {
-            "entity": "VN",
-            "change": 2.67
+            "entity": "AU",
+            "change": 2.56
           },
           {
-            "entity": "NZ",
-            "change": 2.57
+            "entity": "UA",
+            "change": 2.49
           },
           {
-            "entity": "PH",
+            "entity": "LB",
             "change": 2.03
           },
           {
-            "entity": "SG",
+            "entity": "CO",
             "change": 1.81
           }
         ]
@@ -40212,21 +40213,11 @@ window.WTI_DATA = {
         "id": "narrative_pressure",
         "level": "HEIGHTENED",
         "title": "Narrative precursor pressure",
-        "score": 54.0,
+        "score": 54.3,
         "why": "Threat-language concentration and cross-source confirmation exceed routine conditions."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-21T00:50:01.831951+00:00",
-        "score": 44.7,
-        "level": "WATCH",
-        "components": {
-          "narrative_pressure": 39.9,
-          "cross_market_dislocation": 0.0,
-          "synchronized_acceleration": 52.3
-        }
-      },
       {
         "timestamp": "2026-10-21T07:40:35.203723+00:00",
         "score": 31.3,
@@ -42016,11 +42007,21 @@ window.WTI_DATA = {
           "cross_market_dislocation": 0.0,
           "synchronized_acceleration": 30.8
         }
+      },
+      {
+        "timestamp": "2026-12-19T22:59:39.665661+00:00",
+        "score": 45.5,
+        "level": "WATCH",
+        "components": {
+          "narrative_pressure": 54.3,
+          "cross_market_dislocation": 0.0,
+          "synchronized_acceleration": 31.5
+        }
       }
     ],
     "data_health": {
       "events_considered": 2560,
-      "independent_sources": 1058,
+      "independent_sources": 1029,
       "market_series_available": 0,
       "available_components": 2
     },
@@ -42099,7 +42100,7 @@ window.WTI_DATA = {
   "groups": {
     "oecd": {
       "name": "OECD",
-      "index": 2.18,
+      "index": 2.41,
       "status": "STABLE",
       "member_count": 38,
       "active_members": 38,
@@ -42147,7 +42148,7 @@ window.WTI_DATA = {
     },
     "g7": {
       "name": "G7",
-      "index": 2.18,
+      "index": 2.28,
       "status": "STABLE",
       "member_count": 7,
       "active_members": 7,
@@ -42164,7 +42165,7 @@ window.WTI_DATA = {
     },
     "g20": {
       "name": "G20",
-      "index": 2.41,
+      "index": 2.13,
       "status": "STABLE",
       "member_count": 19,
       "active_members": 19,
@@ -42193,7 +42194,7 @@ window.WTI_DATA = {
     },
     "eu": {
       "name": "European Union",
-      "index": 2.56,
+      "index": 2.53,
       "status": "STABLE",
       "member_count": 27,
       "active_members": 27,
@@ -42230,7 +42231,7 @@ window.WTI_DATA = {
     },
     "usmca": {
       "name": "USMCA",
-      "index": 2.56,
+      "index": 2.67,
       "status": "STABLE",
       "member_count": 3,
       "active_members": 3,
@@ -42243,7 +42244,7 @@ window.WTI_DATA = {
     },
     "nato": {
       "name": "NATO",
-      "index": 2.59,
+      "index": 2.58,
       "status": "STABLE",
       "member_count": 32,
       "active_members": 32,
@@ -42285,7 +42286,7 @@ window.WTI_DATA = {
     },
     "asean": {
       "name": "ASEAN",
-      "index": 1.94,
+      "index": 2.22,
       "status": "STABLE",
       "member_count": 10,
       "active_members": 10,
@@ -42305,7 +42306,7 @@ window.WTI_DATA = {
     },
     "au": {
       "name": "African Union",
-      "index": 2.24,
+      "index": 2.07,
       "status": "STABLE",
       "member_count": 54,
       "active_members": 54,
@@ -42369,7 +42370,7 @@ window.WTI_DATA = {
     },
     "brics": {
       "name": "BRICS",
-      "index": 2.63,
+      "index": 2.27,
       "status": "STABLE",
       "member_count": 11,
       "active_members": 11,
@@ -42390,7 +42391,7 @@ window.WTI_DATA = {
     },
     "gcc": {
       "name": "GCC",
-      "index": 4.75,
+      "index": 4.1,
       "status": "ELEVATED",
       "member_count": 6,
       "active_members": 6,
@@ -42406,8 +42407,8 @@ window.WTI_DATA = {
     },
     "cis": {
       "name": "CIS",
-      "index": 4.34,
-      "status": "ELEVATED",
+      "index": 3.99,
+      "status": "STABLE",
       "member_count": 9,
       "active_members": 9,
       "members": [
@@ -42425,7 +42426,7 @@ window.WTI_DATA = {
     },
     "mercosur": {
       "name": "MERCOSUR",
-      "index": 1.89,
+      "index": 1.73,
       "status": "STABLE",
       "member_count": 4,
       "active_members": 4,
@@ -42439,7 +42440,7 @@ window.WTI_DATA = {
     },
     "sco": {
       "name": "SCO",
-      "index": 2.82,
+      "index": 2.35,
       "status": "STABLE",
       "member_count": 9,
       "active_members": 9,
@@ -42460,19 +42461,19 @@ window.WTI_DATA = {
   "rankings": {
     "highest_threat": [
       "CU",
+      "UA",
       "MC",
       "RO",
-      "RU",
       "ER",
+      "IR",
       "GM",
       "EE",
-      "VE",
-      "SA",
-      "KW"
+      "KW",
+      "LC"
     ],
     "lowest_threat": [
-      "CR",
       "FR",
+      "IN",
       "SM",
       "TW",
       "GA",
@@ -42491,6 +42492,12 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
+      "iso2": "UA",
+      "name": "Ukraine",
+      "index": 6.55,
+      "status": "ELEVATED"
+    },
+    {
       "iso2": "MC",
       "name": "Monaco",
       "index": 6.55,
@@ -42503,15 +42510,15 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
-      "iso2": "RU",
-      "name": "Russia",
-      "index": 6.21,
-      "status": "ELEVATED"
-    },
-    {
       "iso2": "ER",
       "name": "Eritrea",
       "index": 6.11,
+      "status": "ELEVATED"
+    },
+    {
+      "iso2": "IR",
+      "name": "Iran",
+      "index": 6.08,
       "status": "ELEVATED"
     },
     {
@@ -42527,27 +42534,9 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
-      "iso2": "VE",
-      "name": "Venezuela",
-      "index": 5.82,
-      "status": "ELEVATED"
-    },
-    {
-      "iso2": "SA",
-      "name": "Saudi Arabia",
-      "index": 5.82,
-      "status": "ELEVATED"
-    },
-    {
       "iso2": "KW",
       "name": "Kuwait",
       "index": 5.81,
-      "status": "ELEVATED"
-    },
-    {
-      "iso2": "YE",
-      "name": "Yemen",
-      "index": 5.76,
       "status": "ELEVATED"
     },
     {
@@ -42557,14 +42546,20 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
+      "iso2": "YE",
+      "name": "Yemen",
+      "index": 5.69,
+      "status": "ELEVATED"
+    },
+    {
       "iso2": "DJ",
       "name": "Djibouti",
       "index": 5.68,
       "status": "ELEVATED"
     },
     {
-      "iso2": "IR",
-      "name": "Iran",
+      "iso2": "RU",
+      "name": "Russia",
       "index": 5.62,
       "status": "ELEVATED"
     },
@@ -42575,9 +42570,21 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
-      "iso2": "SO",
-      "name": "Somalia",
-      "index": 5.55,
+      "iso2": "AU",
+      "name": "Australia",
+      "index": 5.48,
+      "status": "ELEVATED"
+    },
+    {
+      "iso2": "KP",
+      "name": "North Korea",
+      "index": 5.25,
+      "status": "ELEVATED"
+    },
+    {
+      "iso2": "SD",
+      "name": "Sudan",
+      "index": 5.25,
       "status": "ELEVATED"
     },
     {
@@ -42599,15 +42606,39 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
+      "iso2": "CA",
+      "name": "Canada",
+      "index": 5.02,
+      "status": "ELEVATED"
+    },
+    {
       "iso2": "TN",
       "name": "Tunisia",
       "index": 4.94,
       "status": "ELEVATED"
     },
     {
+      "iso2": "SO",
+      "name": "Somalia",
+      "index": 4.78,
+      "status": "ELEVATED"
+    },
+    {
       "iso2": "BY",
       "name": "Belarus",
       "index": 4.78,
+      "status": "ELEVATED"
+    },
+    {
+      "iso2": "SA",
+      "name": "Saudi Arabia",
+      "index": 4.69,
+      "status": "ELEVATED"
+    },
+    {
+      "iso2": "KR",
+      "name": "South Korea",
+      "index": 4.61,
       "status": "ELEVATED"
     },
     {
@@ -42641,15 +42672,15 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
-      "iso2": "AF",
-      "name": "Afghanistan",
-      "index": 4.34,
-      "status": "ELEVATED"
-    },
-    {
       "iso2": "CV",
       "name": "Cape Verde",
       "index": 4.33,
+      "status": "ELEVATED"
+    },
+    {
+      "iso2": "EG",
+      "name": "Egypt",
+      "index": 4.25,
       "status": "ELEVATED"
     },
     {
@@ -42659,21 +42690,9 @@ window.WTI_DATA = {
       "status": "ELEVATED"
     },
     {
-      "iso2": "SD",
-      "name": "Sudan",
-      "index": 4.16,
-      "status": "ELEVATED"
-    },
-    {
       "iso2": "PK",
       "name": "Pakistan",
       "index": 4.11,
-      "status": "ELEVATED"
-    },
-    {
-      "iso2": "UA",
-      "name": "Ukraine",
-      "index": 4.06,
       "status": "ELEVATED"
     },
     {
@@ -42695,12 +42714,6 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "SY",
-      "name": "Syria",
-      "index": 3.87,
-      "status": "STABLE"
-    },
-    {
       "iso2": "LR",
       "name": "Liberia",
       "index": 3.87,
@@ -42709,6 +42722,12 @@ window.WTI_DATA = {
     {
       "iso2": "FI",
       "name": "Finland",
+      "index": 3.87,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "VE",
+      "name": "Venezuela",
       "index": 3.87,
       "status": "STABLE"
     },
@@ -42733,12 +42752,6 @@ window.WTI_DATA = {
     {
       "iso2": "AE",
       "name": "United Arab Emirates",
-      "index": 3.67,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "CA",
-      "name": "Canada",
       "index": 3.67,
       "status": "STABLE"
     },
@@ -42851,14 +42864,14 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "EG",
-      "name": "Egypt",
+      "iso2": "NP",
+      "name": "Nepal",
       "index": 3.03,
       "status": "STABLE"
     },
     {
-      "iso2": "NP",
-      "name": "Nepal",
+      "iso2": "AF",
+      "name": "Afghanistan",
       "index": 3.03,
       "status": "STABLE"
     },
@@ -42869,26 +42882,8 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "KR",
-      "name": "South Korea",
-      "index": 3.03,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "ET",
-      "name": "Ethiopia",
-      "index": 3.03,
-      "status": "STABLE"
-    },
-    {
       "iso2": "VA",
       "name": "Vatican City",
-      "index": 3.03,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "AR",
-      "name": "Argentina",
       "index": 3.03,
       "status": "STABLE"
     },
@@ -42899,8 +42894,20 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
+      "iso2": "LB",
+      "name": "Lebanon",
+      "index": 3.03,
+      "status": "STABLE"
+    },
+    {
       "iso2": "PH",
       "name": "Philippines",
+      "index": 3.03,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "IQ",
+      "name": "Iraq",
       "index": 3.03,
       "status": "STABLE"
     },
@@ -42929,12 +42936,6 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "AU",
-      "name": "Australia",
-      "index": 2.92,
-      "status": "STABLE"
-    },
-    {
       "iso2": "CZ",
       "name": "Czechia",
       "index": 2.83,
@@ -42943,6 +42944,12 @@ window.WTI_DATA = {
     {
       "iso2": "SG",
       "name": "Singapore",
+      "index": 2.81,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "CO",
+      "name": "Colombia",
       "index": 2.81,
       "status": "STABLE"
     },
@@ -42956,6 +42963,12 @@ window.WTI_DATA = {
       "iso2": "MN",
       "name": "Mongolia",
       "index": 2.76,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "SY",
+      "name": "Syria",
+      "index": 2.75,
       "status": "STABLE"
     },
     {
@@ -42998,18 +43011,6 @@ window.WTI_DATA = {
       "iso2": "SC",
       "name": "Seychelles",
       "index": 2.44,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "KP",
-      "name": "North Korea",
-      "index": 2.39,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "BD",
-      "name": "Bangladesh",
-      "index": 2.33,
       "status": "STABLE"
     },
     {
@@ -43079,8 +43080,20 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
+      "iso2": "IT",
+      "name": "Italy",
+      "index": 2.08,
+      "status": "STABLE"
+    },
+    {
       "iso2": "SS",
       "name": "South Sudan",
+      "index": 2.08,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "ET",
+      "name": "Ethiopia",
       "index": 2.08,
       "status": "STABLE"
     },
@@ -43109,26 +43122,8 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "MA",
-      "name": "Morocco",
-      "index": 2.08,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "DZ",
-      "name": "Algeria",
-      "index": 2.08,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "IN",
-      "name": "India",
-      "index": 2.08,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "IQ",
-      "name": "Iraq",
+      "iso2": "AR",
+      "name": "Argentina",
       "index": 2.08,
       "status": "STABLE"
     },
@@ -43145,26 +43140,8 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "DE",
-      "name": "Germany",
-      "index": 1.95,
-      "status": "STABLE"
-    },
-    {
       "iso2": "MY",
       "name": "Malaysia",
-      "index": 1.95,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "IL",
-      "name": "Israel",
-      "index": 1.95,
-      "status": "STABLE"
-    },
-    {
-      "iso2": "NG",
-      "name": "Nigeria",
       "index": 1.95,
       "status": "STABLE"
     },
@@ -43187,14 +43164,20 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "GB",
-      "name": "United Kingdom",
+      "iso2": "JP",
+      "name": "Japan",
       "index": 1.69,
       "status": "STABLE"
     },
     {
       "iso2": "BR",
       "name": "Brazil",
+      "index": 1.69,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "ID",
+      "name": "Indonesia",
       "index": 1.69,
       "status": "STABLE"
     },
@@ -43271,8 +43254,14 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "JP",
-      "name": "Japan",
+      "iso2": "DE",
+      "name": "Germany",
+      "index": 1.0,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "GB",
+      "name": "United Kingdom",
       "index": 1.0,
       "status": "STABLE"
     },
@@ -43367,12 +43356,6 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "IT",
-      "name": "Italy",
-      "index": 1.0,
-      "status": "STABLE"
-    },
-    {
       "iso2": "LS",
       "name": "Lesotho",
       "index": 1.0,
@@ -43387,6 +43370,12 @@ window.WTI_DATA = {
     {
       "iso2": "TM",
       "name": "Turkmenistan",
+      "index": 1.0,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "BD",
+      "name": "Bangladesh",
       "index": 1.0,
       "status": "STABLE"
     },
@@ -43505,12 +43494,6 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "ID",
-      "name": "Indonesia",
-      "index": 1.0,
-      "status": "STABLE"
-    },
-    {
       "iso2": "LV",
       "name": "Latvia",
       "index": 1.0,
@@ -43547,14 +43530,14 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "CO",
-      "name": "Colombia",
+      "iso2": "FM",
+      "name": "Micronesia",
       "index": 1.0,
       "status": "STABLE"
     },
     {
-      "iso2": "FM",
-      "name": "Micronesia",
+      "iso2": "IL",
+      "name": "Israel",
       "index": 1.0,
       "status": "STABLE"
     },
@@ -43565,14 +43548,20 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
-      "iso2": "LB",
-      "name": "Lebanon",
+      "iso2": "MA",
+      "name": "Morocco",
       "index": 1.0,
       "status": "STABLE"
     },
     {
       "iso2": "MR",
       "name": "Mauritania",
+      "index": 1.0,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "NG",
+      "name": "Nigeria",
       "index": 1.0,
       "status": "STABLE"
     },
@@ -43601,8 +43590,20 @@ window.WTI_DATA = {
       "status": "STABLE"
     },
     {
+      "iso2": "DZ",
+      "name": "Algeria",
+      "index": 1.0,
+      "status": "STABLE"
+    },
+    {
       "iso2": "FR",
       "name": "France",
+      "index": 1.0,
+      "status": "STABLE"
+    },
+    {
+      "iso2": "IN",
+      "name": "India",
       "index": 1.0,
       "status": "STABLE"
     },
